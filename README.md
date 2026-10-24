@@ -41,17 +41,19 @@ El proyecto está construido con tecnologías web estándar (HTML5, CSS3, JS Van
 
 ### Pantalla temporal de construcción
 
-`en-construccion.html` es la portada temporal, con estilos en `css/en-construccion.css`.
-Se puede abrir directamente para revisarla. `index.html` y `proveedores.html`
-cargan `js/construction-gate.js` al principio: en un dominio público redirigen a
-esa portada; al abrir los archivos directamente o servirlos desde `localhost`,
-`127.0.0.1` o `[::1]`, muestran el sitio en desarrollo. El desarrollo local
-requiere JavaScript; sin él se muestra la portada temporal.
+`index.html` muestra siempre el sitio institucional completo. Los enlaces a la
+vitrina del menú de escritorio, del menú móvil y de la sección de rubros apuntan
+por ahora a `en-construccion.html`, que permite volver al inicio.
 
-Para publicar este modo, incluir los tres archivos nuevos junto con ambos HTML.
-Para finalizarlo, cambiar `constructionEnabled` a `false` en
-`js/construction-gate.js` y quitar el bloque `<noscript>` de redirección de ambos
-HTML. Esta portada es un aviso visual, no un control de acceso a los archivos.
+`proveedores.html` conserva la vitrina en desarrollo: al abrirla directamente
+en local (archivo, `localhost`, `127.0.0.1` o `[::1]`) se puede seguir trabajando.
+En un dominio público, `js/construction-gate.js` redirige únicamente esa página
+al aviso de construcción; también tiene una alternativa sin JavaScript.
+
+Para abrir la vitrina al público, restaurar sus enlaces a `proveedores.html`
+en `index.html`, cambiar `constructionEnabled` a `false` en
+`js/construction-gate.js` y quitar el bloque `<noscript>` de redirección de
+`proveedores.html`. El aviso es visual, no un control de acceso a los archivos.
 
 El proyecto no requiere de ningún servidor, framework de desarrollo (build step) ni compilador para visualizarse.
 Para ejecutarlo, simplemente abre el archivo `index.html` en tu navegador web preferido (Chrome, Safari, Firefox, Edge) haciendo doble clic sobre él.
