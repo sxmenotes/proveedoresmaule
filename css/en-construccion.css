@@ -6,33 +6,13 @@
   background: var(--color-bg);
 }
 
-.construction-page * { box-sizing: border-box; }
-
-.construction-header,
-.construction-footer {
-  width: min(100% - 2 * var(--margin-desktop), 1200px);
-  margin-inline: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-}
-
-.construction-header { padding-block: 24px; }
-.construction-logo {
-  width: 150px;
-  height: 84px;
-  padding: 8px 12px;
-  object-fit: contain;
-  background: var(--color-neutral);
-  border-radius: 8px;
-}
+.construction-main, .construction-main * { box-sizing: border-box; }
 
 .construction-main {
   flex: 1;
   width: min(100% - 2 * var(--margin-desktop), 760px);
   margin-inline: auto;
-  padding: 48px 0 80px;
+  padding: 160px 0 80px;
   text-align: center;
   align-content: center;
 }
@@ -65,20 +45,14 @@
 .construction-contact { font-size: 16px; margin: 0 0 24px; }
 .construction-actions { display: flex; align-items: center; justify-content: center; gap: 24px; flex-wrap: wrap; }
 .construction-actions a { gap: 8px; text-align: center; }
-.construction-instagram { color: var(--color-neutral); font-size: 14px; text-underline-offset: 5px; line-height: 1.6; padding-block: 12px; }
-.construction-instagram span { margin-left: 8px; }
 .construction-page a:focus-visible { outline: 2px solid var(--color-neutral); outline-offset: 5px; }
 
-.construction-footer { border-top: 1px solid rgba(124, 148, 115, 0.2); padding-block: 24px; font-size: 14px; line-height: 1.6; }
 
 @media (max-width: 768px) {
-  .construction-header, .construction-main, .construction-footer { width: calc(100% - 2 * var(--margin-mobile)); }
-  .construction-header { justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-block: 16px; }
-  .construction-logo { width: 130px; height: 72px; }
-  .construction-main { padding: 32px 0 64px; }
+  .construction-main { width: calc(100% - 2 * var(--margin-mobile)); }
+  .construction-main { padding: calc(var(--header-height) + 48px) 0 64px; }
   .construction-illustration { width: 112px; height: 112px; margin-bottom: 24px; }
   .construction-actions { flex-direction: column; gap: 16px; }
-  .construction-footer { flex-direction: column; gap: 4px; text-align: center; padding-block: 24px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

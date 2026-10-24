@@ -14,10 +14,38 @@
     <link rel="stylesheet" href="css/en-construccion.css">
 </head>
 <body class="construction-page">
-    <header class="construction-header">
-        <img src="assets/logo.png" alt="Red de Proveedores del Maule" class="construction-logo" width="180" height="100">
-        <a class="construction-instagram" href="index.html#inicio"><span aria-hidden="true">←</span> Volver al inicio</a>
-    </header>
+    <nav class="navbar glass-nav">
+        <div class="nav-content">
+            <a href="index.html#inicio" class="nav-brand">Proveedores del Maule</a>
+
+            <div class="nav-links">
+                <a href="index.html#inicio">Inicio</a>
+                <a href="index.html#nosotros">Nosotros</a>
+                <a href="index.html#rubros">Nuestros Rubros</a>
+                <a href="en-construccion.html" class="active" aria-current="page">Proveedores</a>
+                <a href="index.html#eventos">Tardes de Novios</a>
+                <a href="index.html#galeria">Galería</a>
+                <a href="index.html#instagram">Instagram</a>
+                <a href="index.html#contacto">Contacto</a>
+            </div>
+
+            <button class="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false"
+                aria-controls="mobile-nav">
+                <div class="mobile-icon"></div>
+            </button>
+        </div>
+
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="index.html#inicio">Inicio</a>
+            <a href="index.html#nosotros">Nosotros</a>
+            <a href="index.html#rubros">Nuestros Rubros</a>
+            <a href="en-construccion.html" class="active" aria-current="page">Proveedores</a>
+            <a href="index.html#eventos">Tardes de Novios</a>
+            <a href="index.html#galeria">Galería</a>
+            <a href="index.html#instagram">Instagram</a>
+            <a href="index.html#contacto">Contacto</a>
+        </div>
+    </nav>
 
     <main class="construction-main">
         <div class="construction-illustration" aria-hidden="true">
@@ -40,9 +68,16 @@
         </div>
     </main>
 
-    <footer class="construction-footer">
-        <span>Hecho con dedicación, desde el Maule.</span>
-        <span>© 2026 Red de Proveedores del Maule</span>
+    <footer
+        style="background-color: var(--color-neutral); color: var(--color-bg); padding: 64px var(--margin-desktop); text-align: center;">
+        <div class="section-container" style="padding: 0;">
+            <img src="assets/logo.png" alt="Proveedores del Maule" loading="lazy" class="footer-logo-img"
+                style="margin-bottom: 24px; display: block;">
+            <p style="font-size: 14px; opacity: 0.7;">© 2026 Red de Proveedores del Maule. Todos los derechos
+                reservados.</p>
+        </div>
     </footer>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
