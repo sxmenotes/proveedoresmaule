@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Sitemaps para ambas versiones del dominio (con y sin www)
+Sitemap: https://www.redproveedoresdelmaule.cl/sitemap.xml
+Sitemap: https://redproveedoresdelmaule.cl/sitemap.xml

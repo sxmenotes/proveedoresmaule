@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="js/construction-gate.js"></script>
+    <noscript><meta http-equiv="refresh" content="0; url=en-construccion.html"></noscript>
+    <title>Muestrario de Proveedores | Red de Proveedores del Maule</title>
+    <meta name="description"
+        content="Encuentra y contacta a los proveedores de bodas y eventos del Maule por rubro: locaciones, banquetería, fotografía, música, decoración y más.">
+    <meta name="author" content="Red de Proveedores del Maule">
+    <link rel="canonical" href="https://www.redproveedoresdelmaule.cl/proveedores.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.redproveedoresdelmaule.cl/proveedores.html">
+    <meta property="og:title" content="Muestrario de Proveedores | Red de Proveedores del Maule">
+    <meta property="og:description" content="Vitrina de proveedores de bodas y eventos del Maule, organizada por rubro.">
+    <meta property="og:image" content="https://www.redproveedoresdelmaule.cl/assets/inicio-group.jpeg">
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/proveedores.css">
+</head>
+
+<body>
+
+    <div class="pv-watermark" aria-hidden="true">
+        <span>DEMO v1 S.V Web Design</span>
+    </div>
+
+    <nav class="navbar glass-nav">
+        <div class="nav-content">
+            <a href="index.html#inicio" class="nav-brand">Proveedores del Maule</a>
+
+            <div class="nav-links">
+                <a href="index.html#inicio">Inicio</a>
+                <a href="index.html#nosotros">Nosotros</a>
+                <a href="index.html#rubros">Nuestros Rubros</a>
+                <a href="proveedores.html" class="active" aria-current="page">Proveedores</a>
+                <a href="index.html#eventos">Tardes de Novios</a>
+                <a href="index.html#galeria">Galería</a>
+                <a href="index.html#instagram">Instagram</a>
+                <a href="index.html#contacto">Contacto</a>
+            </div>
+
+            <button class="mobile-menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false"
+                aria-controls="mobile-nav">
+                <div class="mobile-icon"></div>
+            </button>
+        </div>
+
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="index.html#inicio">Inicio</a>
+            <a href="index.html#nosotros">Nosotros</a>
+            <a href="index.html#rubros">Nuestros Rubros</a>
+            <a href="proveedores.html" class="active" aria-current="page">Proveedores</a>
+            <a href="index.html#eventos">Tardes de Novios</a>
+            <a href="index.html#galeria">Galería</a>
+            <a href="index.html#instagram">Instagram</a>
+            <a href="index.html#contacto">Contacto</a>
+        </div>
+    </nav>
+
+    <!-- Vista 1: rubros -->
+    <div id="pv-view-home">
+        <header class="section-container pv-hero fade-in-up">
+            <span class="label-sm" style="color: var(--color-primary); display: block; margin-bottom: 16px;">Vitrina
+                de la Red</span>
+            <h1>Muestrario de <span>Proveedores</span></h1>
+            <p>Elige un rubro para conocer a los profesionales de nuestra red y contactarlos directamente, sin
+                intermediarios.</p>
+        </header>
+        <section class="pv-main" style="padding-top: 24px;">
+            <div class="grid-3" id="pv-rubros-grid"></div>
+        </section>
+    </div>
+
+    <!-- Vista 2: proveedores de un rubro -->
+    <div id="pv-view-rubro" hidden>
+        <header class="section-container pv-hero pv-hero-rubro">
+            <h1 id="pv-rubro-title"></h1>
+            <p id="pv-rubro-desc"></p>
+        </header>
+
+        <div class="pv-toolbar">
+            <div class="pv-toolbar-inner">
+                <a href="#" class="pv-back">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                        <path d="M19 12H5m7-7-7 7 7 7" />
+                    </svg>
+                    Volver a rubros
+                </a>
+                <div class="pv-filters-row">
+                    <div class="pv-search">
+                        <input type="search" id="pv-search" placeholder="Buscar en este rubro..."
+                            aria-label="Buscar proveedor">
+                    </div>
+                    <div class="pv-node">
+                        <select id="pv-node" aria-label="Filtrar por ciudad">
+                            <option value="">Toda la región</option>
+                        </select>
+                    </div>
+                    <div class="pv-node">
+                        <select id="pv-sort" aria-label="Ordenar">
+                            <option value="az">Orden alfabético (A–Z)</option>
+                            <option value="za">Orden alfabético (Z–A)</option>
+                        </select>
+                    </div>
+                    <span class="label-sm pv-count" id="pv-result-count"></span>
+                </div>
+            </div>
+        </div>
+
+        <main class="pv-main">
+            <div id="pv-container"></div>
+
+            <div class="pv-empty" id="pv-empty">
+                <h3>No encontramos proveedores con ese criterio</h3>
+                <p style="opacity: 0.8; margin-bottom: 24px;">Prueba con otra búsqueda o ciudad.</p>
+                <button class="btn-secondary" id="pv-reset">Limpiar filtros</button>
+            </div>
+        </main>
+    </div>
+
+    <section class="pv-main" style="padding-top: 0;">
+        <div class="pv-cta fade-in-up">
+            <h2>¿Eres proveedor? <span style="font-style: normal; font-weight: 600;">¡Súmate!</span></h2>
+            <p>Forma parte de la red gremial líder del Maule y muestra tu trabajo en esta vitrina.</p>
+            <a href="https://wa.me/56932140127" target="_blank" rel="noopener" class="btn-primary">Escríbenos por
+                WhatsApp</a>
+        </div>
+    </section>
+
+    <footer
+        style="background-color: var(--color-neutral); color: var(--color-bg); padding: 64px var(--margin-desktop); text-align: center;">
+        <div class="section-container" style="padding: 0;">
+            <img src="assets/logo.png" alt="Proveedores del Maule" loading="lazy" class="footer-logo-img"
+                style="margin-bottom: 24px; display: block;">
+            <p style="font-size: 14px; opacity: 0.7;">© 2026 Red de Proveedores del Maule. Todos los derechos
+                reservados.</p>
+        </div>
+    </footer>
+
+    <div class="pv-modal" id="pv-modal" hidden role="dialog" aria-modal="true" aria-labelledby="pv-modal-title">
+        <div class="pv-modal-card">
+            <button class="pv-close" aria-label="Cerrar">&times;</button>
+            <div class="pv-modal-body" id="pv-modal-body"></div>
+        </div>
+    </div>
+
+    <script src="js/vendor/gsap.min.js"></script>
+    <script src="js/vendor/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/proveedores-data.js"></script>
+    <script src="js/proveedores.js"></script>
+
+    <a href="https://wa.me/56932140127" class="whatsapp-float" target="_blank" rel="noopener"
+        aria-label="Escríbenos por WhatsApp">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785a9.87 9.87 0 01-5.031-1.378l-3.741.982.998-3.648a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 5.45 0 9.885 4.434 9.882 9.884-.003 5.45-4.437 9.884-9.886 9.884" />
+        </svg>
+    </a>
+</body>
+
+</html>

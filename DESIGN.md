@@ -23,7 +23,7 @@ La jerarquía tipográfica se basa en una tensión de alto contraste entre una f
 *   **Labels (Etiquetas):** `Montserrat` en mayúsculas (uppercase) con un "tracking" (letter-spacing) muy generoso para mantener una apariencia moderna y organizada.
 
 ## 4. Component Stylings
-*   **Buttons (Botones):** 
+*   **Buttons (Botones):**
     *   *Primarios:* Forma de píldora (rounded-full), fondo Sage Green (`#7C9473`) con texto en Dark Moss.
     *   *Secundarios:* Transparentes con borde de 1px en Sage Green y texto espaciado.
     *   *Interacción:* En estado 'hover', los botones se elevan sutilmente aumentando su sombra en lugar de cambiar agresivamente de color.
