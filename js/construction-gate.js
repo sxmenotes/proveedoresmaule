@@ -1,6 +1,6 @@
-// Cambiar a false cuando la vitrina esté lista para abrir al público.
+// Cambiar a true si se requiere activar temporalmente la pantalla en construcción.
 (() => {
-    const constructionEnabled = true;
+    const constructionEnabled = false;
     const localHosts = ['localhost', '127.0.0.1', '[::1]'];
     const isLocal = location.protocol === 'file:' || localHosts.includes(location.hostname);
 

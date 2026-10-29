@@ -33,11 +33,57 @@
   margin-bottom: 20px;
 }
 .pv-hero h1 span { font-style: normal; font-weight: 600; }
+/* El título recibe foco para anunciar la vista, sin el marco nativo del navegador. */
+.pv-hero h1[tabindex="-1"]:focus { outline: none; }
 .pv-hero p {
   max-width: 560px;
   margin: 0 auto;
   font-size: 17px;
   opacity: 0.85;
+}
+
+/* Aviso editorial integrado al sistema visual */
+.pv-update-banner {
+  max-width: 900px;
+  margin: 40px auto 0;
+  padding: 28px 32px;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 32px;
+  text-align: left;
+  background-color: rgba(124, 148, 115, 0.07);
+  border-top: 1px solid rgba(124, 148, 115, 0.3);
+  border-bottom: 1px solid rgba(124, 148, 115, 0.3);
+}
+.pv-update-heading .label-sm {
+  display: block;
+  font-family: var(--font-body);
+  color: var(--color-neutral);
+  font-size: 9px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+.pv-update-heading h2 {
+  margin: 0;
+  color: var(--color-primary);
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 500;
+  font-style: italic;
+}
+.pv-update-banner .pv-update-text {
+  max-width: none;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--color-neutral);
+  opacity: 1;
+}
+@media (max-width: 700px) {
+  .pv-update-banner { grid-template-columns: 1fr; padding: 24px; gap: 16px; }
+  .pv-update-heading h2 { font-size: 28px; }
 }
 
 /* Toolbar */
@@ -272,8 +318,8 @@
 .pv-close:hover { background: var(--color-primary); color: #fff; }
 
 /* Slider */
-.pv-slider { position: relative; background: var(--color-secondary); min-height: 420px; }
-.pv-slider-empty { display: flex; align-items: center; justify-content: center; }
+.pv-slider { position: relative; background: #1e271b; min-height: 420px; overflow: hidden; }
+.pv-slider-empty { display: flex; align-items: center; justify-content: center; background: var(--color-secondary); }
 .pv-track {
   display: flex;
   height: 100%;
@@ -282,12 +328,40 @@
   scrollbar-width: none;
 }
 .pv-track::-webkit-scrollbar { display: none; }
-.pv-slide { flex: 0 0 100%; scroll-snap-align: center; height: 100%; }
-.pv-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pv-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pv-slide::before {
+  content: '';
+  position: absolute;
+  inset: -24px;
+  background-image: var(--slide-bg);
+  background-size: cover;
+  background-position: center;
+  filter: blur(22px) brightness(0.62);
+  transform: scale(1.08);
+  z-index: 0;
+}
+.pv-slide img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
 .pv-arrow {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
+  z-index: 3;
   width: 42px;
   height: 42px;
   border-radius: 50%;
@@ -307,6 +381,7 @@
   bottom: 16px;
   left: 0;
   right: 0;
+  z-index: 3;
   display: flex;
   justify-content: center;
   gap: 8px;
@@ -329,34 +404,68 @@
   align-items: flex-start;
   gap: 8px;
 }
-.pv-logo {
-  position: absolute;
-  top: 16px;
-  left: 16px;
-  z-index: 4;
-  width: 64px;
-  height: 64px;
+.pv-info h2 { font-size: 38px; color: var(--color-primary); margin: 4px 0 8px; }
+.pv-desc-long { width: 100%; margin-bottom: 12px; }
+.pv-desc-long .pv-desc-p {
+  opacity: 0.88;
+  margin: 0 0 12px;
+  font-size: 14.5px;
+  line-height: 1.65;
+  white-space: pre-line;
+}
+.pv-desc-long .pv-desc-p:last-child { margin-bottom: 0; }
+.pv-modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  margin-top: auto;
+}
+.pv-modal-actions .pv-btn-wa {
+  width: 100%;
   box-sizing: border-box;
-  padding: 4px;
-  border-radius: 50%;
-  background: #fff;
-  border: 3px solid var(--color-bg);
-  box-shadow: 0 4px 16px rgba(63, 81, 56, 0.2);
-  overflow: hidden;
+  gap: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  padding: 13px 24px;
+}
+.pv-modal-actions .pv-btn-wa svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.pv-social-icons {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 24px;
-  color: var(--color-primary);
+  gap: 12px;
+  flex-wrap: wrap;
+  width: 100%;
 }
-.pv-logo img { width: 100%; height: 100%; object-fit: contain; border-radius: 50%; }
-.pv-info h2 { font-size: 40px; color: var(--color-primary); margin: 4px 0 8px; }
-.pv-info p { opacity: 0.85; margin: 0 0 20px; font-size: 15px; }
-.pv-modal-actions { display: flex; flex-direction: column; gap: 12px; width: 100%; margin-top: auto; }
-.pv-modal-actions a { gap: 10px; width: 100%; box-sizing: border-box; }
-.pv-modal-actions svg { width: 16px; height: 16px; flex-shrink: 0; }
+.pv-social-icons .pv-icon-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid rgba(124, 148, 115, 0.55);
+  background-color: #fff;
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+.pv-social-icons .pv-icon-btn:hover {
+  background-color: var(--color-primary);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -6px rgba(63, 81, 56, 0.25);
+}
+.pv-social-icons .pv-icon-btn svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
 
 /* Móvil: hoja inferior */
 @media (max-width: 768px) {
@@ -370,14 +479,14 @@
   }
   .pv-modal-body { grid-template-columns: 1fr; max-height: none; }
   .pv-slider { min-height: 0; aspect-ratio: 4/3; }
-  .pv-logo { top: 14px; left: 14px; width: 56px; height: 56px; font-size: 21px; }
-  .pv-info { padding: 28px 24px 32px; overflow: visible; }
+    .pv-info { padding: 28px 24px 32px; overflow: visible; }
   .pv-info h2 { font-size: 32px; }
   .pv-arrow { width: 36px; height: 36px; }
 }
 
 /* Vista de rubros */
 a.pv-rubro-card { text-decoration: none; color: inherit; cursor: pointer; }
+.pv-rubro-card .rubro-image { position: relative; overflow: hidden; }
 .pv-rubro-count {
   margin-top: auto;
   padding-top: 20px;
@@ -386,6 +495,83 @@ a.pv-rubro-card { text-decoration: none; color: inherit; cursor: pointer; }
 .pv-rubro-count span { display: inline-block; transition: transform 0.3s ease; }
 .pv-rubro-card:hover .pv-rubro-count span { transform: translateX(6px); }
 .pv-rubro-card:focus-visible { outline: 2px solid var(--color-tertiary); outline-offset: 3px; }
+
+/* Rubros "Muy pronto" (sin proveedores aún) */
+.pv-rubro-card.is-soon {
+  position: relative;
+  background-color: rgba(255, 255, 255, 0.86);
+}
+.pv-rubro-card.is-soon:hover {
+  transform: translateY(-4px);
+}
+.pv-rubro-card.is-soon .rubro-image img {
+  filter: saturate(0.75) brightness(0.92);
+  transform: scale(1.03);
+  transition: transform 0.5s ease;
+}
+.pv-rubro-card.is-soon:hover .rubro-image img {
+  transform: scale(1.06);
+}
+.pv-rubro-veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, rgba(63, 81, 56, 0.55), rgba(63, 81, 56, 0.38));
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  gap: 10px;
+}
+.pv-soon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(251, 248, 242, 0.94);
+  color: var(--color-neutral);
+  border: 1px solid rgba(217, 192, 139, 0.7);
+  border-radius: 9999px;
+  padding: 6px 16px;
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
+}
+.pv-soon-text {
+  margin: 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 20px;
+  line-height: 1.25;
+  color: var(--color-bg);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  max-width: 240px;
+}
+.pv-rubro-soon-link {
+  margin-top: auto;
+  padding-top: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.pv-rubro-soon-link svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+.pv-rubro-soon-link:hover {
+  color: var(--color-neutral);
+  text-decoration: underline;
+}
 
 /* Vista de un rubro */
 .pv-hero-rubro { padding-bottom: 32px; }
@@ -414,27 +600,12 @@ a.pv-rubro-card { text-decoration: none; color: inherit; cursor: pointer; }
 #pv-view-rubro[hidden], #pv-view-home[hidden] { display: none; }
 @media (max-width: 768px) { .pv-count { margin-left: 0; width: 100%; padding-bottom: 0; } }
 
-/* Tarjeta: logo y "Ver más" */
-.pv-card-logo {
-  position: absolute;
-  right: 16px;
-  bottom: -28px;
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  overflow: hidden;
-  border: 3px solid #fff;
-  background: #fff;
-  box-shadow: 0 8px 20px -6px rgba(63, 81, 56, 0.3);
-  z-index: 2;
-}
-.pv-card-logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* Tarjeta: "Ver más" */
 .pv-cover { overflow: visible; }
 .pv-cover > img { border-radius: 0; }
 .pv-more { margin-top: auto; color: var(--color-primary); }
 .pv-more span { display: inline-block; transition: transform 0.3s ease; }
 .pv-card:hover .pv-more span { transform: translateX(6px); }
-.pv-card .pv-body { padding-top: 36px; }
 .pv-card { overflow: visible; }
 .pv-cover { border-radius: 0.5rem 0.5rem 0 0; }
 .pv-cover > img { border-radius: 0.5rem 0.5rem 0 0; }
@@ -463,7 +634,15 @@ a.pv-rubro-card { text-decoration: none; color: inherit; cursor: pointer; }
   box-shadow: 0 0 0 3px rgba(217, 192, 139, 0.25);
 }
 .pv-card .pv-services { margin-bottom: 24px; }
-.pv-card .pv-body > p { flex-grow: 0; margin-bottom: 16px; }
+.pv-card .pv-body > p { flex-grow: 1; margin-bottom: 24px; line-height: 1.65; }
+.pv-card-cta {
+  margin-top: auto;
+  align-self: stretch;
+  gap: 8px;
+  padding: 12px 24px;
+}
+.pv-card-cta span { display: inline-block; transition: transform 0.3s ease; }
+.pv-card:hover .pv-card-cta span { transform: translateX(5px); }
 
 /* El modal se anima con GSAP: se anulan las transiciones CSS previas */
 .pv-modal { opacity: 1; transition: none; }
@@ -489,3 +668,6 @@ a.pv-rubro-card { text-decoration: none; color: inherit; cursor: pointer; }
   .pv-modal-card { overscroll-behavior: contain; }
   .pv-info { padding-bottom: 40px; }
 }
+
+/* El cambio de vista controla el scroll; no conservar anclas de la grilla oculta. */
+#pv-view-home, #pv-view-rubro { overflow-anchor: none; }

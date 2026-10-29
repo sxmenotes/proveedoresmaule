@@ -19,41 +19,61 @@
 ## Descripción del proyecto
 Este proyecto es la página de aterrizaje (Landing Page One-Page) oficial para la "Red de Proveedores del Maule", la primera red de profesionales del rubro de bodas y eventos. El objetivo del sitio es comunicar la propuesta de valor de la asociación gremial, dirigir tráfico calificado hacia sus canales oficiales (Instagram y línea de atención) y fomentar tanto a parejas buscando proveedores de calidad como a nuevos proveedores a unirse a la red. El diseño emplea una estética elegante, luminosa y orgánica (estilo "Exhale").
 
+## Actualización editorial de la landing
+
+La portada da paso al previo fotográfico de proveedores, seguido de la presentación
+institucional, Tardes de Novios, galería, testimonios, Instagram y contacto. La
+paleta y las fuentes originales se mantienen; `css/landing.css` reúne la adaptación
+editorial y sus tamaños para móvil. El menú y el botón principal de inicio abren
+la vitrina directamente.
+
+`js/animations.js` coordina las entradas sin animar simultáneamente bloques y
+sus descendientes. Usa `gsap.matchMedia` para adaptar la distancia de aparición
+y respetar cambios de la preferencia de movimiento reducido. Las entradas se
+reproducen una sola vez, sin parallax ni seguimiento del puntero. La API `Anim`
+sigue disponible para las fichas y vistas de proveedores.
+
+La galería mantiene un solo temporizador y carga la siguiente imagen antes del
+fundido. Cambia una foto aproximadamente cada 1,4 segundos (900 ms de espera y
+450 ms de transición, más el tiempo de carga). Sus cambios se detienen fuera de pantalla, con la pestaña oculta o con
+movimiento reducido. El video también se pausa fuera de pantalla y dispone de
+controles de reproducción y sonido. Su marco recupera los 500 px de alto y las
+esquinas redondeadas de la versión anterior a la reforma, con el video cubriendo el contenedor. Los testimonios cambian manualmente y
+reservan su altura para evitar saltos.
+
 ## Estructura de archivos
 El proyecto está construido con tecnologías web estándar (HTML5, CSS3, JS Vanilla) para máxima mantenibilidad:
 
 ```
 .
-├── index.html          # Estructura semántica principal y contenido de las 6 secciones.
+├── index.html          # Estructura y contenido de las 8 secciones de la landing.
 ├── css/
+│   ├── landing.css     # Adaptación editorial de la landing.
 │   └── styles.css      # Estilos CSS3 empleando Custom Properties para variables de diseño.
 ├── js/
-│   └── main.js         # Lógica de frontend: navegación suave, menú móvil, interacciones y validación de formulario.
+│   ├── main.js         # Menú, anclas, testimonios, galería y controles del video.
+│   └── animations.js   # Entradas GSAP y API compartida de animación.
 ├── assets/             # Directorio destinado a alojar fotografías reales, ilustraciones e íconos.
 ├── DESIGN.md           # Sistema de diseño extraído desde Stitch.
 ├── README.md           # Documentación del proyecto.
 ├── sitemap.xml         # Mapa del sitio para indexación en buscadores.
-├── robots.txt          # Archivo de configuración para rastreadores web.
-└── LICENSE             # Archivo legal de derechos de autor.
+└── robots.txt          # Archivo de configuración para rastreadores web.
 ```
 
 ## Cómo verlo en local
 
 ### Pantalla temporal de construcción
 
-`index.html` muestra siempre el sitio institucional completo. Los enlaces a la
-vitrina del menú de escritorio, del menú móvil y de la sección de rubros apuntan
-por ahora a `en-construccion.html`, que permite volver al inicio.
+`index.html` muestra el sitio institucional completo. La sección «Nuestros
+proveedores» presenta una composición fotográfica de Arriendo Clásicos Colchagua, Edo
+Gonzalez y Batucada Euforia como adelanto de la vitrina y un botón
+«Explorar la vitrina» que lleva a `proveedores.html`. El menú
+usa una única entrada «Proveedores», que lleva directamente a `proveedores.html`
+tanto en escritorio como en móvil y aparece activa dentro de la vitrina.
 
-`proveedores.html` conserva la vitrina en desarrollo: al abrirla directamente
-en local (archivo, `localhost`, `127.0.0.1` o `[::1]`) se puede seguir trabajando.
-En un dominio público, `js/construction-gate.js` redirige únicamente esa página
-al aviso de construcción; también tiene una alternativa sin JavaScript.
-
-Para abrir la vitrina al público, restaurar sus enlaces a `proveedores.html`
-en `index.html`, cambiar `constructionEnabled` a `false` en
-`js/construction-gate.js` y quitar el bloque `<noscript>` de redirección de
-`proveedores.html`. El aviso es visual, no un control de acceso a los archivos.
+La vitrina está habilitada (`constructionEnabled = false` en
+`js/construction-gate.js`). `en-construccion.html` se conserva como página
+temporal para usos futuros.
 
 El proyecto no requiere de ningún servidor, framework de desarrollo (build step) ni compilador para visualizarse.
 Para ejecutarlo, simplemente abre el archivo `index.html` en tu navegador web preferido (Chrome, Safari, Firefox, Edge) haciendo doble clic sobre él.

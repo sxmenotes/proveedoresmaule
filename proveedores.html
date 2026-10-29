@@ -5,7 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="js/construction-gate.js"></script>
-    <noscript><meta http-equiv="refresh" content="0; url=en-construccion.html"></noscript>
     <title>Muestrario de Proveedores | Red de Proveedores del Maule</title>
     <meta name="description"
         content="Encuentra y contacta a los proveedores de bodas y eventos del Maule por rubro: locaciones, banquetería, fotografía, música, decoración y más.">
@@ -29,19 +28,15 @@
 
 <body>
 
-    <div class="pv-watermark" aria-hidden="true">
-        <span>DEMO v1 S.V Web Design</span>
-    </div>
-
     <nav class="navbar glass-nav">
         <div class="nav-content">
             <a href="index.html#inicio" class="nav-brand">Proveedores del Maule</a>
 
             <div class="nav-links">
                 <a href="index.html#inicio">Inicio</a>
-                <a href="index.html#nosotros">Nosotros</a>
-                <a href="index.html#rubros">Nuestros Rubros</a>
                 <a href="proveedores.html" class="active" aria-current="page">Proveedores</a>
+
+                <a href="index.html#nosotros">Nosotros</a>
                 <a href="index.html#eventos">Tardes de Novios</a>
                 <a href="index.html#galeria">Galería</a>
                 <a href="index.html#instagram">Instagram</a>
@@ -56,9 +51,9 @@
 
         <div class="mobile-nav" id="mobile-nav">
             <a href="index.html#inicio">Inicio</a>
-            <a href="index.html#nosotros">Nosotros</a>
-            <a href="index.html#rubros">Nuestros Rubros</a>
             <a href="proveedores.html" class="active" aria-current="page">Proveedores</a>
+
+            <a href="index.html#nosotros">Nosotros</a>
             <a href="index.html#eventos">Tardes de Novios</a>
             <a href="index.html#galeria">Galería</a>
             <a href="index.html#instagram">Instagram</a>
@@ -71,9 +66,18 @@
         <header class="section-container pv-hero fade-in-up">
             <span class="label-sm" style="color: var(--color-primary); display: block; margin-bottom: 16px;">Vitrina
                 de la Red</span>
-            <h1>Muestrario de <span>Proveedores</span></h1>
+            <h1 tabindex="-1">Muestrario de <span>Proveedores</span></h1>
             <p>Elige un rubro para conocer a los profesionales de nuestra red y contactarlos directamente, sin
                 intermediarios.</p>
+
+            <aside class="pv-update-banner" aria-labelledby="pv-update-title">
+                <div class="pv-update-heading">
+                    <span class="label-sm">Nuevos encuentros, más posibilidades</span>
+                    <h2 id="pv-update-title">Nuestra vitrina sigue creciendo</h2>
+                </div>
+                <p class="pv-update-text">Estamos incorporando nuevos profesionales de la red.
+                    Vuelve pronto y descubre más propuestas para tu celebración.</p>
+            </aside>
         </header>
         <section class="pv-main" style="padding-top: 24px;">
             <div class="grid-3" id="pv-rubros-grid"></div>
@@ -83,7 +87,7 @@
     <!-- Vista 2: proveedores de un rubro -->
     <div id="pv-view-rubro" hidden>
         <header class="section-container pv-hero pv-hero-rubro">
-            <h1 id="pv-rubro-title"></h1>
+            <h1 id="pv-rubro-title" tabindex="-1"></h1>
             <p id="pv-rubro-desc"></p>
         </header>
 
@@ -102,11 +106,6 @@
                             aria-label="Buscar proveedor">
                     </div>
                     <div class="pv-node">
-                        <select id="pv-node" aria-label="Filtrar por ciudad">
-                            <option value="">Toda la región</option>
-                        </select>
-                    </div>
-                    <div class="pv-node">
                         <select id="pv-sort" aria-label="Ordenar">
                             <option value="az">Orden alfabético (A–Z)</option>
                             <option value="za">Orden alfabético (Z–A)</option>
@@ -122,7 +121,7 @@
 
             <div class="pv-empty" id="pv-empty">
                 <h3>No encontramos proveedores con ese criterio</h3>
-                <p style="opacity: 0.8; margin-bottom: 24px;">Prueba con otra búsqueda o ciudad.</p>
+                <p style="opacity: 0.8; margin-bottom: 24px;">Prueba con otra búsqueda.</p>
                 <button class="btn-secondary" id="pv-reset">Limpiar filtros</button>
             </div>
         </main>

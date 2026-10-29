@@ -1,23 +1,22 @@
 /*
  * DATOS DEL MUESTRARIO DE PROVEEDORES
  * -----------------------------------
- * ⚠️ Los proveedores de abajo son de FANTASÍA (logos, fotos, textos y contactos). Reemplázalos por los reales.
- *
  * Para agregar un proveedor, añade un objeto a PROVEEDORES:
  *   {
+ *     id:       'uid-del-proveedor',       // opcional, identificador de origen
  *     nombre:   'Nombre del negocio',
- *     rubro:    'id-del-rubro',          // debe existir en RUBROS
- *     nodo:     'Talca' | 'Curicó' | 'Linares',
- *     desc:     'Breve descripción (1-2 líneas)',
- *     logo:     'assets/proveedores/logo.png',     // opcional, se ve en la ficha
- *     fotos:    ['ruta1.jpg', 'ruta2.jpg'],      // opcional, hasta 4 fotos para el slider de la ficha
- *     servicios:['Servicio 1','Servicio 2'],   // opcional, máx. 5 viñetas (se ven en la tarjeta y en la ficha)
- *     descLarga:'Descripción más extensa',   // opcional, se muestra en la ficha
- *     imagen:   'assets/proveedores/archivo.jpg',   // opcional (logo o foto). Si falta, se usan iniciales
- *     whatsapp: '56912345678',           // opcional, sin + ni espacios
- *     instagram:'usuario',               // opcional, sin @
- *     web:      'https://...',           // opcional
- *     email:    'correo@dominio.cl'      // opcional
+ *     rubro:    'id-del-rubro',            // debe existir en RUBROS
+ *     desc:     'Breve descripción para el previo de la tarjeta',
+ *     descLarga:'Descripción completa para la ficha (admite saltos de línea \\n\\n)',
+ *     imagen:   'assets/proveedores/...',  // opcional, foto de portada en la tarjeta (si falta, usa fotos[0])
+ *     fotos:    ['ruta1.jpg', ...],        // hasta 10 fotos para el carrusel de la ficha
+ *     servicios:['Servicio 1', ...],       // máx. 5 viñetas clave (se muestran al abrir la vitrina)
+ *     whatsapp: '56912345678',             // opcional, sin + ni espacios; el mensaje personalizado se genera automáticamente
+ *     instagram:'usuario',                 // opcional, sin @ ni URL
+ *     facebook: 'https://...',             // opcional, URL completa
+ *     tiktok:   'https://...',             // opcional, URL completa
+ *     web:      'https://...',             // opcional, URL completa
+ *     email:    'correo@dominio.cl'        // opcional
  *   }
  */
 const RUBROS = [
@@ -33,22 +32,117 @@ const RUBROS = [
 ];
 
 const PROVEEDORES = [
-  {"nombre": "Casona Los Aromos", "rubro": "infraestructura", "nodo": "Talca", "desc": "Casona patrimonial con jardines para ceremonias y recepciones al aire libre.", "descLarga": "Una casona de 1920 rodeada de aromos y jardines centenarios, restaurada con cariño para celebrar bodas íntimas y recepciones de hasta 150 invitados. Incluye salón principal, patio de ceremonia, suite nupcial y estacionamiento privado. Nuestro equipo coordina junto a ti cada detalle del montaje para que solo te preocupes de disfrutar.", "logo": "assets/proveedores/logos/casona-los-aromos.svg", "fotos": ["assets/proveedores/fotos/casona-los-aromos-1.jpg", "assets/proveedores/fotos/casona-los-aromos-2.jpg", "assets/proveedores/fotos/casona-los-aromos-3.jpg", "assets/proveedores/fotos/casona-los-aromos-4.jpg"], "whatsapp": "56910000000", "instagram": "casonalosaromos", "web": "https://www.ejemplo.cl", "email": "contacto@casonalosaromos.cl", "servicios": ["Ceremonias al aire libre", "Salón de recepción hasta 150 personas", "Suite nupcial", "Montaje y coordinación", "Estacionamiento privado"]},
-  {"nombre": "Viña Lomas del Maule", "rubro": "infraestructura", "nodo": "Curicó", "desc": "Bodas de destino entre viñedos, con capacidad hasta 200 invitados.", "descLarga": "Celebra rodeado de hileras de parras, atardeceres dorados y cata de vinos de la casa. Contamos con terraza panorámica, bodega-salón para recepción y alojamiento para los novios. Ofrecemos paquetes todo incluido con ceremonia, cóctel y banquete, además de visitas guiadas para conocer el lugar antes de decidir.", "logo": "assets/proveedores/logos/vi-a-lomas-del-maule.svg", "fotos": ["assets/proveedores/fotos/vina-lomas-del-maule-1.jpg", "assets/proveedores/fotos/vina-lomas-del-maule-2.jpg", "assets/proveedores/fotos/vina-lomas-del-maule-3.jpg", "assets/proveedores/fotos/vina-lomas-del-maule-4.jpg"], "whatsapp": "56911111111", "instagram": "vinalomasdelmaule", "servicios": ["Terraza de ceremonia entre viñedos", "Recepción en bodega de barricas", "Cata de vinos para invitados", "Alojamiento para los novios", "Paquetes todo incluido"]},
-  {"nombre": "Atelier Alba", "rubro": "moda", "nodo": "Talca", "desc": "Vestidos de novia a medida y ajustes de alta costura.", "descLarga": "Diseñamos vestidos de novia únicos, hechos a mano con encajes, sedas y tules seleccionados. Desde la primera reunión hasta la última prueba, acompañamos a cada novia para lograr un look que refleje su personalidad. También realizamos ajustes, arreglos de último minuto y trajes de damas de honor.", "logo": "assets/proveedores/logos/atelier-alba.svg", "fotos": ["assets/proveedores/fotos/atelier-alba-1.jpg", "assets/proveedores/fotos/atelier-alba-2.jpg", "assets/proveedores/fotos/atelier-alba-3.jpg", "assets/proveedores/fotos/atelier-alba-4.jpg"], "whatsapp": "56912222222", "instagram": "atelier.alba", "servicios": ["Vestidos de novia a medida", "Ajustes y arreglos", "Trajes de damas de honor", "Pruebas personalizadas", "Velos y accesorios"]},
-  {"nombre": "Orfebrería Raíz", "rubro": "moda", "nodo": "Linares", "desc": "Argollas y joyería fina artesanal en oro y plata.", "descLarga": "Taller familiar de orfebrería con más de 20 años de trayectoria. Creamos argollas personalizadas, anillos de compromiso y joyas para el gran día en oro, plata y piedras naturales. Puedes grabar una frase, una fecha o un símbolo que solo ustedes entiendan. Cada pieza se entrega en un estuche artesanal.", "logo": "assets/proveedores/logos/orfebreria-raiz.svg", "fotos": ["assets/proveedores/fotos/orfebreria-raiz-1.jpg", "assets/proveedores/fotos/orfebreria-raiz-2.jpg", "assets/proveedores/fotos/orfebreria-raiz-3.jpg", "assets/proveedores/fotos/orfebreria-raiz-4.jpg"], "whatsapp": "56913333333", "instagram": "orfebreriaraiz", "web": "https://www.ejemplo.cl", "servicios": ["Argollas personalizadas", "Anillos de compromiso", "Grabado de frases y fechas", "Joyas para novia y cortejo", "Estuche artesanal incluido"]},
-  {"nombre": "Sonido Aurora", "rubro": "produccion", "nodo": "Curicó", "desc": "Amplificación, iluminación y pistas LED para tu protocolo.", "descLarga": "Producción técnica integral para bodas y eventos: sonido profesional para ceremonia y fiesta, iluminación arquitectónica, pistas LED y efectos especiales. Nuestro equipo realiza visita técnica previa al lugar, montaje, operación durante todo el evento y desmontaje. Trabajamos con DJ propios o coordinamos con tu banda favorita.", "logo": "assets/proveedores/logos/sonido-aurora.svg", "fotos": ["assets/proveedores/fotos/sonido-aurora-1.jpg", "assets/proveedores/fotos/sonido-aurora-2.jpg", "assets/proveedores/fotos/sonido-aurora-3.jpg", "assets/proveedores/fotos/sonido-aurora-4.jpg"], "whatsapp": "56914444444", "instagram": "sonidoaurora", "email": "contacto@sonidoaurora.cl", "servicios": ["Sonido para ceremonia y fiesta", "Iluminación arquitectónica", "Pistas LED", "DJ propio", "Visita técnica previa"]},
-  {"nombre": "Luz & Escena", "rubro": "produccion", "nodo": "Talca", "desc": "Iluminación ambiental, pantallas y escenografía para eventos memorables.", "descLarga": "Transformamos cualquier espacio con luz cálida, guirnaldas, iluminación de pista y proyecciones. Diseñamos la atmósfera del evento según tu paleta de colores y estilo, desde un cóctel íntimo hasta un salón de 300 personas. Contamos con técnicos en terreno durante toda la celebración.", "logo": "assets/proveedores/logos/luz-escena.svg", "fotos": ["assets/proveedores/fotos/luz-escena-1.jpg", "assets/proveedores/fotos/luz-escena-2.jpg", "assets/proveedores/fotos/luz-escena-3.jpg", "assets/proveedores/fotos/luz-escena-4.jpg"], "whatsapp": "56915555555", "instagram": "luzyescena", "servicios": ["Iluminación de pista y salón", "Guirnaldas y luz cálida", "Pantallas y proyecciones", "Escenografía", "Técnicos en terreno"]},
-  {"nombre": "Lente Dorado", "rubro": "audiovisual", "nodo": "Talca", "desc": "Fotografía documental y videografía cinematográfica con tomas aéreas.", "descLarga": "Contamos tu historia con una mirada natural y emotiva. Cobertura completa desde los preparativos hasta el último baile, con fotografía documental, video cinematográfico y tomas aéreas con dron. Entregamos galería online privada en 3 semanas, teaser en 7 días y un álbum fotográfico de edición fina.", "logo": "assets/proveedores/logos/lente-dorado.svg", "fotos": ["assets/proveedores/fotos/lente-dorado-1.jpg", "assets/proveedores/fotos/lente-dorado-2.jpg", "assets/proveedores/fotos/lente-dorado-3.jpg", "assets/proveedores/fotos/lente-dorado-4.jpg"], "whatsapp": "56916666666", "instagram": "lentedorado", "web": "https://www.ejemplo.cl", "servicios": ["Fotografía documental", "Video cinematográfico", "Tomas aéreas con dron", "Galería online privada", "Álbum fotográfico"]},
-  {"nombre": "Frame & Vows", "rubro": "audiovisual", "nodo": "Linares", "desc": "Fotorreportaje artístico y películas de boda.", "descLarga": "Un equipo de dos fotógrafos y un videógrafo que captura lo íntimo y lo espontáneo. Sesión pre-boda incluida, fotorreportaje artístico, película de boda de 8 a 12 minutos y entrega de todas las imágenes editadas en alta resolución. Viajamos a cualquier comuna del Maule sin costo adicional.", "logo": "assets/proveedores/logos/frame-vows.svg", "fotos": ["assets/proveedores/fotos/frame-vows-1.jpg", "assets/proveedores/fotos/frame-vows-2.jpg", "assets/proveedores/fotos/frame-vows-3.jpg", "assets/proveedores/fotos/frame-vows-4.jpg"], "whatsapp": "56917777777", "instagram": "frameandvows", "servicios": ["Sesión pre-boda", "Fotorreportaje artístico", "Película de boda de 8 a 12 min", "Todas las imágenes editadas", "Traslados en todo el Maule"]},
-  {"nombre": "Estudio Pétalo", "rubro": "diseno", "nodo": "Talca", "desc": "Papelería fina, diseño editorial y decoración floral sustentable.", "descLarga": "Diseñamos la identidad completa de tu boda: invitaciones, menús, señalética, libro de firmas y detalles para tus invitados, impresos en papeles de algodón y tintas ecológicas. Además creamos ambientaciones florales con flores de temporada y de productores locales para reducir el impacto ambiental.", "logo": "assets/proveedores/logos/estudio-petalo.svg", "fotos": ["assets/proveedores/fotos/estudio-petalo-1.jpg", "assets/proveedores/fotos/estudio-petalo-2.jpg", "assets/proveedores/fotos/estudio-petalo-3.jpg", "assets/proveedores/fotos/estudio-petalo-4.jpg"], "whatsapp": "56918888888", "instagram": "estudiopetalo", "email": "contacto@estudiopetalo.cl", "servicios": ["Invitaciones y papelería", "Menús y señalética", "Libro de firmas", "Ambientación floral", "Detalles para invitados"]},
-  {"nombre": "Jardín de Papel", "rubro": "diseno", "nodo": "Curicó", "desc": "Ambientación y decoración con flores secas, papel y madera.", "descLarga": "Ambientaciones románticas y duraderas con flores secas, papel artesanal, velas y madera recuperada. Montamos altares, centros de mesa, arcos y rincones fotográficos con estilo boho o clásico. Todo el material es reutilizable y lo retiramos al finalizar el evento.", "logo": "assets/proveedores/logos/jardin-de-papel.svg", "fotos": ["assets/proveedores/fotos/jardin-de-papel-1.jpg", "assets/proveedores/fotos/jardin-de-papel-2.jpg", "assets/proveedores/fotos/jardin-de-papel-3.jpg", "assets/proveedores/fotos/jardin-de-papel-4.jpg"], "whatsapp": "56919999999", "instagram": "jardindepapel", "web": "https://www.ejemplo.cl", "servicios": ["Altares y arcos", "Centros de mesa", "Flores secas y papel artesanal", "Rincones fotográficos", "Retiro del material al finalizar"]},
-  {"nombre": "Banquetería Terruño", "rubro": "gastronomia", "nodo": "Curicó", "desc": "Menús de alta gama con productos locales y barra de coctelería.", "descLarga": "Cocina de autor con ingredientes de productores del Maule. Ofrecemos cóctel de bienvenida, menú de tres tiempos, estaciones de comida, torta nupcial y barra de coctelería con barmans profesionales. Adaptamos el menú a dietas vegetarianas, veganas y alergias, y realizamos degustación previa para los novios.", "logo": "assets/proveedores/logos/banqueteria-terru-o.svg", "fotos": ["assets/proveedores/fotos/banqueteria-terruno-1.jpg", "assets/proveedores/fotos/banqueteria-terruno-2.jpg", "assets/proveedores/fotos/banqueteria-terruno-3.jpg", "assets/proveedores/fotos/banqueteria-terruno-4.jpg"], "whatsapp": "56921111110", "instagram": "banqueteriaterruno", "servicios": ["Cóctel de bienvenida", "Menú de tres tiempos", "Estaciones de comida", "Barra de coctelería", "Degustación previa"]},
-  {"nombre": "Dulce Vendimia", "rubro": "gastronomia", "nodo": "Talca", "desc": "Tortas de novia, mesas de dulces y catas de vino.", "descLarga": "Pastelería artesanal para el día más dulce: tortas de novia de varios pisos, mesas de postres, macarons, alfajores y cupcakes personalizados. También organizamos catas de vino maridadas con quesos y chocolates locales para tus invitados.", "logo": "assets/proveedores/logos/dulce-vendimia.svg", "fotos": ["assets/proveedores/fotos/dulce-vendimia-1.jpg", "assets/proveedores/fotos/dulce-vendimia-2.jpg", "assets/proveedores/fotos/dulce-vendimia-3.jpg", "assets/proveedores/fotos/dulce-vendimia-4.jpg"], "whatsapp": "56922222221", "instagram": "dulcevendimia", "servicios": ["Tortas de novia", "Mesas de postres", "Macarons y alfajores", "Cupcakes personalizados", "Catas de vino y chocolate"]},
-  {"nombre": "Clásicos del Sur", "rubro": "traslados", "nodo": "Linares", "desc": "Autos clásicos y transporte de lujo para novios e invitados.", "descLarga": "Llega a tu ceremonia en un auto clásico impecable, conducido por chofer de traje. Contamos con una flota de modelos de colección, decoración con cintas y flores incluida y servicio de traslado para invitados en minivan o bus. Cubrimos todo el Maule con horarios puntuales.", "logo": "assets/proveedores/logos/clasicos-del-sur.svg", "fotos": ["assets/proveedores/fotos/clasicos-del-sur-1.jpg", "assets/proveedores/fotos/clasicos-del-sur-2.jpg", "assets/proveedores/fotos/clasicos-del-sur-3.jpg", "assets/proveedores/fotos/clasicos-del-sur-4.jpg"], "whatsapp": "56923333332", "instagram": "clasicosdelsur", "web": "https://www.ejemplo.cl", "email": "contacto@clasicosdelsur.cl", "servicios": ["Autos clásicos con chofer", "Decoración con cintas y flores", "Traslado de invitados", "Minivan y bus", "Cobertura en todo el Maule"]},
-  {"nombre": "Ruta Nupcial", "rubro": "traslados", "nodo": "Talca", "desc": "Transporte ejecutivo para novios, familia e invitados.", "descLarga": "Servicio de vans y buses ejecutivos con conductores profesionales para trasladar a tus invitados entre ceremonia, recepción y hoteles. Planificamos rutas y horarios contigo, ofrecemos seguimiento por WhatsApp y retorno seguro al finalizar la fiesta.", "logo": "assets/proveedores/logos/ruta-nupcial.svg", "fotos": ["assets/proveedores/fotos/ruta-nupcial-1.jpg", "assets/proveedores/fotos/ruta-nupcial-2.jpg", "assets/proveedores/fotos/ruta-nupcial-3.jpg", "assets/proveedores/fotos/ruta-nupcial-4.jpg"], "whatsapp": "56924444443", "instagram": "rutanupcial", "servicios": ["Vans y buses ejecutivos", "Traslado ceremonia-recepción", "Retorno seguro", "Seguimiento por WhatsApp", "Planificación de rutas"]},
-  {"nombre": "Cabina Destello", "rubro": "animacion", "nodo": "Talca", "desc": "Cabinas fotográficas, plataforma 360 y shows en vivo.", "descLarga": "Diversión asegurada para tus invitados: cabina fotográfica con props, plataforma 360 con cámara lenta, shows de chispas frías y animación de pista. Los invitados reciben sus fotos y videos al instante en un código QR. Incluye anfitrión profesional y diseño de marco personalizado.", "logo": "assets/proveedores/logos/cabina-destello.svg", "fotos": ["assets/proveedores/fotos/cabina-destello-1.jpg", "assets/proveedores/fotos/cabina-destello-2.jpg", "assets/proveedores/fotos/cabina-destello-3.jpg", "assets/proveedores/fotos/cabina-destello-4.jpg"], "whatsapp": "56925555554", "instagram": "cabinadestello", "servicios": ["Cabina fotográfica con props", "Plataforma 360", "Chispas frías", "Fotos al instante con QR", "Anfitrión profesional"]},
-  {"nombre": "Ritmo & Fiesta", "rubro": "animacion", "nodo": "Curicó", "desc": "Animación de pista, DJ y dinámicas para que todos bailen.", "descLarga": "Animadores y DJ que leen el ambiente y mantienen la pista llena. Preparamos listas musicales a medida, hora loca con accesorios, juegos para novios e invitados y show de cierre. Trabajamos con todos los estilos, desde cumbia y pop hasta clásicos de los 80.", "logo": "assets/proveedores/logos/ritmo-fiesta.svg", "fotos": ["assets/proveedores/fotos/ritmo-fiesta-1.jpg", "assets/proveedores/fotos/ritmo-fiesta-2.jpg", "assets/proveedores/fotos/ritmo-fiesta-3.jpg", "assets/proveedores/fotos/ritmo-fiesta-4.jpg"], "whatsapp": "56926666665", "instagram": "ritmoyfiesta", "web": "https://www.ejemplo.cl", "servicios": ["DJ y animación de pista", "Listas musicales a medida", "Hora loca", "Juegos para novios e invitados", "Show de cierre"]},
-  {"nombre": "Voces del Sí", "rubro": "ceremonias", "nodo": "Curicó", "desc": "Maestros de ceremonia y rituales personalizados para uniones simbólicas.", "descLarga": "Creamos ceremonias simbólicas únicas, laicas o espirituales, con votos escritos junto a ustedes. Incluimos rituales como la ceremonia de la arena, el nudo de manos o el árbol de la vida, y acompañamos con música y lectura de textos. Oficiamos en jardines, playas, viñas o cualquier lugar especial.", "logo": "assets/proveedores/logos/voces-del-si.svg", "fotos": ["assets/proveedores/fotos/voces-del-si-1.jpg", "assets/proveedores/fotos/voces-del-si-2.jpg", "assets/proveedores/fotos/voces-del-si-3.jpg", "assets/proveedores/fotos/voces-del-si-4.jpg"], "whatsapp": "56927777776", "instagram": "vocesdelsi", "email": "contacto@vocesdelsi.cl", "servicios": ["Ceremonias laicas o espirituales", "Votos escritos con ustedes", "Ceremonia de la arena", "Nudo de manos", "Música y lecturas"]},
-  {"nombre": "Ritual de Luna", "rubro": "ceremonias", "nodo": "Linares", "desc": "Ceremonias simbólicas íntimas al aire libre y renovación de votos.", "descLarga": "Ceremonias a pequeña escala, cálidas y emotivas, para parejas que buscan algo íntimo y significativo. También realizamos renovaciones de votos, bendiciones de pareja y compromisos simbólicos. Tú eliges el lugar y los símbolos; nosotros diseñamos el guion y conducimos con calidez.", "logo": "assets/proveedores/logos/ritual-de-luna.svg", "fotos": ["assets/proveedores/fotos/ritual-de-luna-1.jpg", "assets/proveedores/fotos/ritual-de-luna-2.jpg", "assets/proveedores/fotos/ritual-de-luna-3.jpg", "assets/proveedores/fotos/ritual-de-luna-4.jpg"], "whatsapp": "56928888887", "instagram": "rituallunar", "servicios": ["Ceremonias íntimas", "Renovación de votos", "Bendición de pareja", "Guion personalizado", "Símbolos a elección"]}
+  {
+    id: 'XK2jokTLLJWyEKvpHuDpLiZ4vCg2',
+    nombre: 'ANTü enfermería integral',
+    rubro: 'moda',
+    desc: 'Una experiencia de joyería en vivo para tu boda: estación de Piercing Party con perforación humanizada y enfoque clínico para regalar a tus invitados un recuerdo para toda la vida.',
+    descLarga: 'ANTÜ enfermería integral lleva innovación y experiencias únicas a tu matrimonio. Dirigido por Paola Tello Daziano, enfermera con diplomado en manejo del dolor y especialista en perforación humanizada con enfoque clínico.\n\n💍✨ PIERCING PARTY by ANTÜ\n¿Te imaginas ir a un matrimonio y salir con un piercing? Una experiencia innovadora donde tus invitados podrán elegir sus aros y vivir un momento diferente, entretenido y lleno de estilo.\n\nLa experiencia es realizada por una enfermera profesional capacitada en perforación humanizada de orejas, utilizando sistemas de aplicación manual a presión y cumpliendo con estrictas medidas de higiene y seguridad durante todo el servicio.',
+    imagen: 'assets/proveedores/fotos/antu-enfermeria-integral-3.jpg',
+    fotos: [
+      'assets/proveedores/fotos/antu-enfermeria-integral-3.jpg',
+      'assets/proveedores/fotos/antu-enfermeria-integral-1.jpg',
+      'assets/proveedores/fotos/antu-enfermeria-integral-2.jpg',
+      'assets/proveedores/fotos/antu-enfermeria-integral-4.jpg',
+      'assets/proveedores/fotos/antu-enfermeria-integral-5.jpg',
+      'assets/proveedores/fotos/antu-enfermeria-integral-6.jpg'
+    ],
+    servicios: [
+      'Piercing Party en vivo para invitados',
+      'Selección de aros delicados y joyería',
+      'Atención por enfermera especialista',
+      'Perforación humanizada a presión manual',
+      'Protocolos clínicos de higiene y seguridad'
+    ],
+    whatsapp: '56965849326',
+    instagram: 'antu_enfermeria_integral',
+    facebook: 'https://www.facebook.com/enfermerapaolatellodaziano'
+  },
+  {
+    id: 'o3scm7dW6BVOMa90tmYBnABFZKV2',
+    nombre: 'Arriendo Clásicos Colchagua',
+    rubro: 'traslados',
+    desc: 'Elegancia atemporal sobre ruedas: colección original de autos Ford Modelo A de los años 30, con chofer de etiqueta y brindis de espumante para un traslado de novios inolvidable.',
+    descLarga: 'Contamos con una hermosa colección de autos clásicos de los años 30 de la marca Ford, modelo A en sus distintas versiones. Todos los vehículos se mantienen originales y en impecable estado, conducidos por profesionales capacitados para brindar un servicio de primer nivel.\n\nLos novios pueden elegir el auto por fotografías o coordinando una visita presencial a toda la colección. El día del evento el vehículo se presenta al menos una hora antes con su conductor vestido de etiqueta, traslada a la novia junto a su padrino hacia la ceremonia y, al salir los recién casados, se les recibe con un brindis de espumante rumbo a la recepción, con opción de parada en ruta para sesión fotográfica.\n\nPartner oficial de www.llegolanovia.cl — Lo hacemos con amor.',
+    imagen: 'assets/proveedores/fotos/arriendo-clasicos-colchagua-5.jpg',
+    fotos: [
+      'assets/proveedores/fotos/arriendo-clasicos-colchagua-5.jpg',
+      'assets/proveedores/fotos/arriendo-clasicos-colchagua-1.jpg',
+      'assets/proveedores/fotos/arriendo-clasicos-colchagua-2.jpg',
+      'assets/proveedores/fotos/arriendo-clasicos-colchagua-3.jpg',
+      'assets/proveedores/fotos/arriendo-clasicos-colchagua-4.jpg',
+      'assets/proveedores/fotos/arriendo-clasicos-colchagua-6.jpg',
+      'assets/proveedores/fotos/arriendo-clasicos-colchagua-7.jpg'
+    ],
+    servicios: [
+      'Colección original Ford Modelo A (años 30)',
+      'Chofer profesional vestido de etiqueta',
+      'Traslado de la novia y padrino a la ceremonia',
+      'Brindis con espumante para los recién casados',
+      'Parada en ruta para sesión fotográfica'
+    ],
+    whatsapp: '56988077451',
+    web: 'https://www.llegolanovia.cl'
+  },
+  {
+    id: '2L86sDTifQMkZO0uXmuoNSEeci33',
+    nombre: 'Batucada Euforia',
+    rubro: 'animacion',
+    desc: 'Toda la energía y el color del carnaval brasileño en vivo: más de 18 años encendiendo fiestas de matrimonio con percusión, bailarines, capoeira, zanquistas y shows interactivos.',
+    descLarga: 'En Batucada Euforia contamos con más de 18 años de trayectoria en el rubro del entretenimiento y los espectáculos en vivo, transformando celebraciones en experiencias llenas de energía, ritmo, color y alegría.\n\nNos especializamos en llevar el espíritu del verdadero carnaval brasileño a matrimonios, centros de eventos, fiestas privadas y celebraciones corporativas. Nuestra propuesta artística integra batucada en vivo, mulatas y bailarines de carnaval, capoeira, malabaristas, zanquistas y animación festiva de cotillón, adaptándonos a la esencia de cada evento para sorprender a los novios y sus invitados.',
+    imagen: 'assets/proveedores/fotos/batucada-euforia-3.jpg',
+    fotos: [
+      'assets/proveedores/fotos/batucada-euforia-3.jpg',
+      'assets/proveedores/fotos/batucada-euforia-2.jpg',
+      'assets/proveedores/fotos/batucada-euforia-4.jpg',
+      'assets/proveedores/fotos/batucada-euforia-5.jpg',
+      'assets/proveedores/fotos/batucada-euforia-6.jpg',
+      'assets/proveedores/fotos/batucada-euforia-7.jpg',
+      'assets/proveedores/fotos/batucada-euforia-8.jpg',
+      'assets/proveedores/fotos/batucada-euforia-9.jpg',
+      'assets/proveedores/fotos/batucada-euforia-10.jpg',
+      'assets/proveedores/fotos/batucada-euforia-1.jpg'
+    ],
+    servicios: [
+      'Batucada en vivo y percusión brasileña',
+      'Mulatas y bailarines de carnaval',
+      'Espectáculo de capoeira y acrobacias',
+      'Malabaristas y personajes zanquistas',
+      'Show de cotillón y animación interactiva'
+    ],
+    whatsapp: '56983980801',
+    instagram: 'euforiatalca',
+    tiktok: 'https://www.tiktok.com/@euforiabatucada'
+  },
+  {
+    id: 'Ob31ezBi2LdhSaw6DMtAyRWaSM33',
+    nombre: 'Edo Gonzalez',
+    rubro: 'audiovisual',
+    desc: 'Fotografía documental de bodas con más de 10 años de trayectoria: retratamos cada emoción desde los preparativos hasta el último baile con un estilo natural y sin poses forzadas.',
+    descLarga: 'Edo Gonzalez es fotógrafo de bodas con más de 10 años de experiencia retratando historias con un estilo natural y auténtico, sin poses forzadas.\n\nAcompañamos a los novios desde los primeros preparativos, la ceremonia y la sesión de pareja hasta el último baile. Ofrecemos sesiones pre-boda y post-boda, entrega de todas las fotografías en alta resolución sin marcas de agua en formato digital y opción de álbum físico.',
+    imagen: 'assets/proveedores/fotos/edo-gonzalez-7.jpg',
+    fotos: [
+      'assets/proveedores/fotos/edo-gonzalez-7.jpg',
+      'assets/proveedores/fotos/edo-gonzalez-1.jpg',
+      'assets/proveedores/fotos/edo-gonzalez-2.jpg',
+      'assets/proveedores/fotos/edo-gonzalez-3.jpg',
+      'assets/proveedores/fotos/edo-gonzalez-4.jpg',
+      'assets/proveedores/fotos/edo-gonzalez-5.jpg',
+      'assets/proveedores/fotos/edo-gonzalez-6.jpg',
+      'assets/proveedores/fotos/edo-gonzalez-8.jpg',
+      'assets/proveedores/fotos/edo-gonzalez-9.jpg',
+      'assets/proveedores/fotos/edo-gonzalez-10.jpg'
+    ],
+    servicios: [
+      'Cobertura completa de boda (preparativos a fiesta)',
+      'Sesiones pre-boda y post-boda disponibles',
+      'Fotografías en alta resolución sin marcas de agua',
+      'Entrega digital y opción de álbum físico',
+      'Disponibilidad nacional e internacional'
+    ],
+    whatsapp: '56999736143',
+    instagram: 'edogonzalez.cl',
+    facebook: 'https://www.facebook.com/share/1LxUsrq616/',
+    web: 'https://edogonzalez.cl'
+  }
 ];

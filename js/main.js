@@ -1,14 +1,6 @@
-// 0. Force scroll to top on reload
-if ('scrollRestoration' in history) {
-  history.scrollRestoration = 'manual';
-}
-window.onload = function() {
-  setTimeout(function() {
-    window.scrollTo(0, 0);
-  }, 10);
-};
-
 document.addEventListener('DOMContentLoaded', () => {
+    const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+
     // 1. Mobile Menu Toggle
     const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
     const mobileNav = document.querySelector('.mobile-nav');
@@ -50,7 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (targetElement) {
                 e.preventDefault();
                 targetElement.scrollIntoView({
-                    behavior: 'smooth'
+                    behavior: motionQuery.matches ? 'instant' : 'smooth'
                 });
             }
         });
@@ -59,9 +51,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // 3. Fade-in on Scroll Animation
     const fadeElements = document.querySelectorAll('.fade-in-up');
 
-    if ('IntersectionObserver' in window && !window.gsap) {
+    if ('IntersectionObserver' in window && !window.gsap && !motionQuery.matches) {
         // Only hide elements if observer is supported
-        fadeElements.forEach(el => el.classList.add('scroll-hidden'));
+        fadeElements.forEach(el => el.classList.add('scroll-hidden', 'scroll-fallback'));
 
         const observerOptions = {
             root: null,
@@ -83,147 +75,142 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 4. Form Validation Simulation
-    const contactForm = document.getElementById('contact-form');
-    if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
+    // Si cambia la preferencia, el fallback deja visibles los bloques pendientes.
+    motionQuery.addEventListener('change', () => {
+        if (motionQuery.matches) fadeElements.forEach(el => el.classList.remove('scroll-hidden'));
+    });
 
-            const btn = contactForm.querySelector('button[type="submit"]');
-            const originalText = btn.textContent;
-
-            // Basic frontend validation
-            const name = document.getElementById('name').value.trim();
-            const type = document.getElementById('type').value;
-            const message = document.getElementById('message').value.trim();
-
-            if (!name || !type || !message) {
-                alert('Por favor, completa todos los campos requeridos.');
-                return;
-            }
-
-            // Simulate sending
-            btn.textContent = 'Enviando...';
-            btn.style.opacity = '0.7';
-            btn.disabled = true;
-
-            setTimeout(() => {
-                btn.textContent = 'Mensaje Enviado';
-                btn.style.backgroundColor = '#3F5138';
-                btn.style.color = '#fff';
-                btn.style.opacity = '1';
-
-                // Note: The prompt requires us to simulate the send or use mailto, and leave a note.
-                // We're simulating success here for the demo.
-                alert('Gracias por tu mensaje. Nos contactaremos pronto.\n\n(Nota Técnica: Esta es una simulación del envío. En producción, este formulario debe conectarse a un servicio real.)');
-
-                contactForm.reset();
-
-                setTimeout(() => {
-                    btn.textContent = originalText;
-                    btn.style.backgroundColor = '';
-                    btn.style.color = '';
-                    btn.disabled = false;
-                }, 3000);
-            }, 1500);
-        });
-    }
-
-    // 5. Dynamic Live Gallery (Mosaico Vivo)
-    const galleryContainer = document.getElementById('live-gallery');
-    if (galleryContainer) {
-        const totalImages = 159;
-        const totalSlots = 10;
-
-        // Generate array of image paths
-        const allImages = Array.from({length: totalImages}, (_, i) => `assets/gallery/gal-${i+1}.jpg`);
-
-        // Track currently displayed images to avoid duplicates
-        let displayedImages = new Set();
-
-        // Initialize the first 10 images (since HTML already has gal-1 to gal-10)
-        for (let i = 0; i < totalSlots; i++) {
-            displayedImages.add(allImages[i]);
-        }
-
-        const getRandomImage = () => {
-            const available = allImages.filter(img => !displayedImages.has(img));
-            if (available.length === 0) return null;
-            const randomIndex = Math.floor(Math.random() * available.length);
-            return available[randomIndex];
+    // 4. Testimonios: cambio manual, sin temporizadores ni saltos de altura.
+    const carousel = document.querySelector('.testimonial-carousel');
+    if (carousel) {
+        const slides = [...carousel.querySelectorAll('.testimonial-slide')];
+        const counter = document.getElementById('testimonial-count');
+        let current = 0;
+        const move = direction => {
+            const previous = slides[current];
+            if (window.gsap) gsap.killTweensOf(previous);
+            previous.hidden = true;
+            previous.classList.remove('active');
+            previous.style.removeProperty('opacity');
+            previous.style.removeProperty('transform');
+            current = (current + direction + slides.length) % slides.length;
+            const next = slides[current];
+            next.hidden = false;
+            next.classList.add('active');
+            counter.textContent = `${String(current + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+            if (window.Anim) Anim.reveal(next, { y: 8, duration: 0.35 });
         };
-
-        // Setup intervals for each slot
-        for (let i = 0; i < totalSlots; i++) {
-            const slot = document.getElementById(`slot-${i}`);
-            if (!slot) continue;
-
-            // Random interval between 2500ms and 4500ms for each slot
-            const interval = 2500 + Math.random() * 2000;
-
-            setInterval(() => {
-                // Find the current top-most visible image
-                const images = slot.querySelectorAll('img');
-                const oldImg = images[images.length - 1];
-                const oldSrc = oldImg ? oldImg.getAttribute('src') : null;
-
-                const newSrc = getRandomImage();
-                if (!newSrc) return;
-
-                // Update tracking
-                if (oldSrc) displayedImages.delete(oldSrc);
-                displayedImages.add(newSrc);
-
-                // Create new image for cross-fade
-                const newImg = document.createElement('img');
-                newImg.src = newSrc;
-                newImg.alt = "Evento";
-                newImg.style.opacity = '0';
-
-                slot.appendChild(newImg);
-
-                // Trigger reflow to ensure transition runs
-                void newImg.offsetWidth;
-
-                // Fade in
-                newImg.style.opacity = '1';
-
-                // Cleanup: Remove all but the newest image after transition completes
-                setTimeout(() => {
-                    const currentImages = slot.querySelectorAll('img');
-                    if (currentImages.length > 1) {
-                        for (let j = 0; j < currentImages.length - 1; j++) {
-                            currentImages[j].remove();
-                        }
-                    }
-                }, 1000); // 1s matches the CSS transition time
-
-            }, interval);
-        }
+        carousel.querySelector('.prev').addEventListener('click', () => move(-1));
+        carousel.querySelector('.next').addEventListener('click', () => move(1));
     }
-    // 6. Tardes de Novios Video Control
-    const video = document.getElementById('tardes-video');
-    const unmuteBtn = document.getElementById('unmute-btn');
-    const muteIcon = document.getElementById('mute-icon');
 
-    if (video && unmuteBtn) {
-        unmuteBtn.addEventListener('click', () => {
-            if (video.muted) {
-                video.muted = false;
-                // Icono de volumen activo
-                muteIcon.innerHTML = `
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
-                `;
-            } else {
-                video.muted = true;
-                // Icono de mute
-                muteIcon.innerHTML = `
-                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-                    <line x1="23" y1="9" x2="17" y2="15"></line>
-                    <line x1="17" y1="9" x2="23" y2="15"></line>
-                `;
+    // 5. Un solo cambio de foto a la vez, únicamente con la galería visible.
+    const gallery = document.getElementById('live-gallery');
+    if (gallery && 'IntersectionObserver' in window) {
+        const slots = [...gallery.querySelectorAll('.collage-slot')];
+        const allImages = Array.from({ length: 159 }, (_, i) => `assets/gallery/gal-${i + 1}.jpg`);
+        const displayed = new Set(slots.map(slot => slot.querySelector('img').getAttribute('src')));
+        let inView = false;
+        let timer = null;
+        let pending = false;
+        let slotIndex = 0;
+        const active = () => inView && !document.hidden && !motionQuery.matches;
+        const schedule = () => {
+            clearTimeout(timer);
+            timer = null;
+            if (active() && !pending) timer = setTimeout(replaceImage, 900);
+        };
+        const replaceImage = async () => {
+            if (!active() || pending || !slots.length) return;
+            pending = true;
+            const available = allImages.filter(src => !displayed.has(src));
+            const src = available[Math.floor(Math.random() * available.length)];
+            const slot = slots[slotIndex++ % slots.length];
+            const previous = slot.querySelector('img');
+            const image = new Image();
+            image.alt = 'Encuentro de proveedores y parejas en un evento de la red';
+            image.decoding = 'async';
+            image.src = src;
+            try {
+                await image.decode();
+                if (!active()) return;
+                image.style.opacity = '0';
+                slot.appendChild(image);
+                displayed.delete(previous.getAttribute('src'));
+                displayed.add(src);
+                if (window.gsap) {
+                    await new Promise(resolve => {
+                        gsap.to(image, { opacity: 1, duration: 0.45, ease: 'power1.inOut', onComplete: resolve });
+                    });
+                } else {
+                    image.style.opacity = '1';
+                }
+                previous.remove();
+                image.style.removeProperty('opacity');
+            } catch {
+                // Una imagen fallida conserva la fotografía anterior y permite otro intento.
+            } finally {
+                pending = false;
+                schedule();
             }
+        };
+        const observer = new IntersectionObserver(entries => {
+            inView = entries[0].isIntersecting;
+            schedule();
+        }, { threshold: 0 });
+        observer.observe(gallery);
+        document.addEventListener('visibilitychange', schedule);
+        motionQuery.addEventListener('change', schedule);
+        window.addEventListener('pagehide', () => clearTimeout(timer));
+        window.addEventListener('pageshow', schedule);
+    }
+
+    // 6. El video descansa fuera de pantalla y permite pausar o activar el sonido.
+    const video = document.getElementById('tardes-video');
+    const playButton = document.getElementById('video-play-btn');
+    const soundButton = document.getElementById('unmute-btn');
+    const muteIcon = document.getElementById('mute-icon');
+    if (video && playButton && soundButton) {
+        let inView = false;
+        let wantsPlayback = !motionQuery.matches;
+        const syncPlayback = () => {
+            if (inView && !document.hidden && wantsPlayback) video.play().catch(() => {});
+            else video.pause();
+        };
+        const syncButton = () => {
+            playButton.textContent = video.paused ? 'Reproducir' : 'Pausar';
+            playButton.setAttribute('aria-label', video.paused ? 'Reproducir video' : 'Pausar video');
+        };
+        video.addEventListener('play', syncButton);
+        video.addEventListener('pause', syncButton);
+        playButton.addEventListener('click', () => {
+            wantsPlayback = video.paused;
+            syncPlayback();
         });
+        soundButton.addEventListener('click', () => {
+            video.muted = !video.muted;
+            soundButton.setAttribute('aria-label', video.muted ? 'Activar sonido' : 'Silenciar video');
+            soundButton.setAttribute('aria-pressed', String(!video.muted));
+            muteIcon.innerHTML = '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>' +
+                (video.muted
+                    ? '<line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line>'
+                    : '<path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>');
+        });
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(entries => {
+                inView = entries[0].isIntersecting;
+                syncPlayback();
+            }, { threshold: 0.15 }).observe(video);
+        } else {
+            inView = true;
+            syncPlayback();
+        }
+        document.addEventListener('visibilitychange', syncPlayback);
+        motionQuery.addEventListener('change', () => {
+            wantsPlayback = !motionQuery.matches;
+            syncPlayback();
+        });
+        window.addEventListener('pagehide', () => video.pause());
+        window.addEventListener('pageshow', syncPlayback);
     }
 });

@@ -56,9 +56,10 @@
         rel="stylesheet">
 
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/landing.css">
 </head>
 
-<body>
+<body class="landing">
 
     <!-- Navigation -->
     <nav class="navbar glass-nav">
@@ -67,9 +68,8 @@
 
             <div class="nav-links">
                 <a href="#inicio">Inicio</a>
+                <a href="proveedores.html">Proveedores</a>
                 <a href="#nosotros">Nosotros</a>
-                <a href="#rubros">Nuestros Rubros</a>
-                <a href="en-construccion.html">Proveedores</a>
                 <a href="#eventos">Tardes de Novios</a>
                 <a href="#galeria">Galería</a>
                 <a href="#instagram">Instagram</a>
@@ -84,9 +84,8 @@
 
         <div class="mobile-nav" id="mobile-nav">
             <a href="#inicio">Inicio</a>
+            <a href="proveedores.html">Proveedores</a>
             <a href="#nosotros">Nosotros</a>
-            <a href="#rubros">Nuestros Rubros</a>
-            <a href="en-construccion.html">Proveedores</a>
             <a href="#eventos">Tardes de Novios</a>
             <a href="#galeria">Galería</a>
             <a href="#instagram">Instagram</a>
@@ -95,556 +94,209 @@
     </nav>
 
     <main>
-        <!-- 1. Inicio -->
-        <section id="inicio" class="section-container"
-            style="padding-top: 160px; padding-bottom: 80px; display: flex; align-items: center; position: relative;">
-            <div class="grid-hero fade-in-up">
-                <div style="z-index: 2;">
-                    <h1
-                        style="font-size: clamp(42px, 5vw, 64px); color: var(--color-primary); font-style: italic; margin-bottom: 24px;">
-                        Los Mejores Profesionales para tu <span style="font-style: normal; font-weight: 600;">Gran
-                            Día</span>
-                    </h1>
-                    <p
-                        style="font-size: 18px; color: var(--color-neutral); margin-bottom: 40px; max-width: 450px; border-left: 2px solid rgba(124, 148, 115, 0.2); padding-left: 24px;">
-                        Somos la red más prestigiosa de proveedores de bodas y eventos de la región del Maule.
-                        Garantizamos excelencia, confianza y un sello de calidad insuperable para que tu celebración sea
-                        perfecta.
-                    </p>
-                    <div style="display: flex; gap: 16px; flex-wrap: wrap;">
-                        <a href="#rubros" class="btn-primary">¡Novios! Conozcan nuestros rubros</a>
-                        <a href="#contacto" class="btn-secondary">¿Proveedor? ¡Súmate!</a>
+        <section id="inicio" class="section-container hero-section" aria-labelledby="inicio-title">
+            <div class="grid-hero">
+                <div class="hero-copy">
+                    <span class="label-sm section-eyebrow">Bodas y eventos · Región del Maule</span>
+                    <h1 id="inicio-title">Los mejores profesionales para tu <em>gran día</em></h1>
+                    <p class="hero-intro">Somos la Red de Proveedores del Maule. Conectamos tu celebración con
+                        profesionales que comparten un sello de calidad, confianza y pasión por los detalles.</p>
+                    <div class="hero-actions">
+                        <a href="proveedores.html" class="btn-primary">Encuentra tu proveedor <span aria-hidden="true">↗</span></a>
+                        <a href="#contacto" class="btn-secondary">¿Proveedor? Súmate</a>
                     </div>
-                    <div style="margin-top: 48px; display: flex; gap: 32px;">
-                        <div>
-                            <span
-                                style="display: block; font-family: var(--font-display); font-size: 32px; color: var(--color-primary);">+70</span>
-                            <span class="label-sm" style="color: var(--color-neutral); opacity: 0.7;">Proveedores</span>
-                        </div>
-                        <div>
-                            <span
-                                style="display: block; font-family: var(--font-display); font-size: 32px; color: var(--color-primary);">6</span>
-                            <span class="label-sm" style="color: var(--color-neutral); opacity: 0.7;">Nodos
-                                Especializados</span>
-                        </div>
+                    <div class="hero-facts" aria-label="Nuestra red">
+                        <div><span class="hero-fact-value">+70</span><span class="label-sm">Proveedores</span></div>
+                        <div><span class="hero-fact-value">6</span><span class="label-sm">Nodos especializados</span></div>
                     </div>
                 </div>
-                <!-- Fotografía Oficial de Inicio -->
-                <div
-                    style="position: relative; width: 100%; height: 600px; display: flex; justify-content: flex-end; align-items: center;">
-                    <img src="assets/inicio-group.jpeg" alt="Proveedores del Maule" loading=\"lazy\"
-                        style="width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: 40px 0 40px 0;"
-                        class="ambient-shadow">
-                </div>
+                <figure class="hero-media">
+                    <div class="editorial-image"><img src="assets/inicio-group.jpeg" alt="Profesionales de la Red de Proveedores del Maule reunidos"
+                        fetchpriority="high" decoding="async"></div>
+                    <figcaption>Una red de talento local, unida para celebrar contigo.</figcaption>
+                </figure>
             </div>
         </section>
 
-        <!-- 2. Quiénes Somos -->
-        <section id="nosotros" class="section-container"
-            style="background-color: #fff; padding-top: 120px; padding-bottom: 120px;">
-            <div class="grid-2 fade-in-up">
-                <div style="display: flex; justify-content: center;">
-                    <!-- Fotografía de la Fundadora -->
-                    <div style="width: 100%; max-width: 400px; aspect-ratio: 1/1; border-radius: 50%; overflow: hidden; display: flex; align-items: center; justify-content: center; position: relative;"
-                        class="ambient-shadow">
-                        <img src="assets/marjorie.jpeg" alt="Marjorie Díaz, Fundadora" loading=\"lazy\"
-                            style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
-                    </div>
+        <!-- Vitrina de proveedores -->
+        <section id="rubros" class="section-container" aria-labelledby="proveedores-title">
+            <div class="providers-preview">
+                <div class="providers-preview-copy fade-in-up">
+                    <span class="label-sm">El talento detrás de cada celebración</span>
+                    <h2 id="proveedores-title">Nuestros<br><em>proveedores</em></h2>
+                    <p>Personas que crean, acompañan y hacen de tu gran día una historia única.</p>
+                    <p class="providers-preview-detail">Conoce su trabajo, encuentra lo que imaginas para tu celebración
+                        y conecta directamente con los profesionales de nuestra red.</p>
+                    <a href="proveedores.html" class="btn-primary">Explorar la vitrina <span aria-hidden="true">↗</span></a>
+                    <span class="providers-preview-note">Bodas y eventos · Región del Maule</span>
                 </div>
-                <div>
-                    <span class="label-sm"
-                        style="color: var(--color-primary); display: block; margin-bottom: 16px;">Nuestra Fundación y
-                        Propósito</span>
-                    <h2 style="font-size: 48px; color: var(--color-primary); margin-bottom: 32px; font-style: italic;">
-                        Misión y <span style="font-style: normal; font-weight: 600;">Visión</span>
-                    </h2>
-                    <p style="margin-bottom: 24px; opacity: 0.9; line-height: 1.7;">
+                <div class="providers-preview-gallery" aria-label="Una mirada al trabajo de nuestros proveedores">
+                    <figure class="fade-in-up providers-photo providers-photo-main">
+                        <div class="providers-photo-frame"><img src="assets/proveedores/fotos/arriendo-clasicos-colchagua-5.jpg"
+                            alt="Novios junto a un auto clásico al atardecer" loading="lazy" width="1600" height="1066"></div>
+                        <figcaption><span>Arriendo Clásicos Colchagua</span><span>Autos y traslados</span></figcaption>
+                    </figure>
+                    <figure class="fade-in-up providers-photo">
+                        <div class="providers-photo-frame"><img src="assets/proveedores/fotos/edo-gonzalez-7.jpg"
+                            alt="Fotografía de una familia de novios en el interior de un auto, por Edo Gonzalez" loading="lazy" width="1600" height="1066"></div>
+                        <figcaption><span>Edo Gonzalez</span><span>Fotografía</span></figcaption>
+                    </figure>
+                    <figure class="fade-in-up providers-photo providers-photo-party">
+                        <div class="providers-photo-frame"><img src="assets/proveedores/fotos/batucada-euforia-3.jpg"
+                            alt="Bailarines y percusionistas de Batucada Euforia durante un espectáculo" loading="lazy" width="1286" height="857"></div>
+                        <figcaption><span>Batucada Euforia</span><span>Entretenimiento</span></figcaption>
+                    </figure>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="nosotros" class="section-container about-section" aria-labelledby="nosotros-title">
+            <div class="editorial-split">
+                <figure class="founder-media fade-in-up">
+                    <div class="editorial-image"><img src="assets/marjorie.jpeg" alt="Marjorie Díaz, fundadora y vocera de la red" loading="lazy" decoding="async"></div>
+                    <figcaption>Marjorie Díaz <span>Fundadora y vocera</span></figcaption>
+                </figure>
+                <div class="editorial-copy fade-in-up">
+                    <span class="label-sm section-eyebrow">Nuestra fundación y propósito</span>
+                    <h2 id="nosotros-title">Una región,<br><em>muchas formas de crear</em></h2>
+                    <p>
                         <strong>Nuestra Misión</strong> es fomentar el comercio circular e intercomunal mediante un
                         sello de calidad local certificada, permitiendo la reactivación económica y el crecimiento
                         sostenido de las micro, pequeñas y medianas empresas (Mipymes) del rubro de eventos
                         particulares.
                     </p>
-                    <p style="margin-bottom: 32px; opacity: 0.9; line-height: 1.7;">
+                    <p>
                         <strong>Nuestra Visión</strong> es consolidarnos como la red gremial líder y de mayor confianza
                         en el Maule. Originados como una red de apoyo mutuo, hemos expandido nuestra presencia abarcando
                         con orgullo los nodos de Talca, Curicó y Linares, conectando comercialmente a toda la región
                         bajo un mismo estándar de excelencia.
                     </p>
 
-                    <!-- Cita de Marjorie Díaz -->
-                    <blockquote
-                        style="border-left: 2px solid var(--color-primary); padding-left: 24px; margin-top: 32px;">
-                        <p
-                            style="font-family: var(--font-display); font-size: 20px; font-style: italic; color: var(--color-primary); margin-bottom: 12px; line-height: 1.4;">
+                    <blockquote class="founder-quote">
+                        <p>
                             "Siempre anhelé que una gran cantidad de las pymes del Maule estuvieran unidas... Creo que
                             somos agentes de cambios generando mucho empleo, lo que a su vez produce un impacto a nivel
                             económico de muchas familias y mejoramos el comercio circular."
                         </p>
-                        <cite
-                            style="font-size: 14px; font-weight: 600; color: var(--color-neutral); opacity: 0.8; font-style: normal;">—
+                        <cite>—
                             Marjorie Díaz, Fundadora y Vocera</cite>
                     </blockquote>
                 </div>
             </div>
         </section>
 
-        <!-- 3. Nuestros Rubros -->
-        <section id="rubros" class="section-container">
-            <div style="text-align: center; margin-bottom: 80px;" class="fade-in-up">
-                <span class="label-sm"
-                    style="color: var(--color-primary); display: block; margin-bottom: 16px;">Profesionales
-                    Certificados</span>
-                <h2 style="font-size: 48px; color: var(--color-primary);">Nuestros Rubros</h2>
-            </div>
-
-            <div class="grid-3">
-                <!-- Nodo A -->
-                <div class="rubro-card fade-in-up">
-                    <div class="rubro-image"><img src="assets/infraestructura.jpeg" alt="Infraestructura" loading=\"lazy\"
-                            style="width: 100%; height: 100%; object-fit: cover;"></div>
-                    <div class="rubro-content">
-                        <svg class="rubro-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4">
-                            </path>
-                        </svg>
-                        <h3 class="rubro-title">Infraestructura y Locaciones</h3>
-                        <p class="rubro-desc">Centros de eventos urbanos, casonas históricas y viñedos adaptados para
-                            bodas de destino campestres.</p>
-                    </div>
+        <section id="eventos" class="section-container events-section" aria-labelledby="eventos-title">
+            <div class="editorial-split">
+                <div class="editorial-copy fade-in-up">
+                    <span class="label-sm section-eyebrow">Del primer encuentro al gran día</span>
+                    <h2 id="eventos-title">Tardes de <em>Novios</em></h2>
+                    <p class="section-lead">Conoce a quienes harán realidad tu celebración. En persona, con tiempo y con confianza.</p>
+                    <p>Nuestra feria expositiva reúne a parejas y profesionales de la red en una experiencia de
+                        degustaciones, desfiles y propuestas para bodas. Un espacio para inspirarte, conocer su trabajo
+                        y conversar directamente con cada proveedor.</p>
+                    <p>Hemos compartido esta experiencia en el Centro de Eventos Quijote, el Centro de Eventos
+                        Olimpo y el Centro de Eventos Flores de Unihue.</p>
+                    <a href="https://www.instagram.com/proveedores_delmaule/" target="_blank" rel="noopener noreferrer" class="btn-secondary">Descubre las próximas ediciones <span aria-hidden="true">↗</span></a>
+                    <p class="editorial-note">Fechas, sedes e inscripción gratuita para novios en nuestro Instagram.</p>
                 </div>
-
-                <!-- Nodo B -->
-                <div class="rubro-card fade-in-up" style="transition-delay: 0.1s;">
-                    <div class="rubro-image"><img src="assets/moda.jpeg" alt="Moda y Estética" loading=\"lazy\"
-                            style="width: 100%; height: 100%; object-fit: cover; object-position: center;"></div>
-                    <div class="rubro-content">
-                        <svg class="rubro-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z">
-                            </path>
-                        </svg>
-                        <h3 class="rubro-title">Moda, Estética y Joyería Fina</h3>
-                        <p class="rubro-desc">Alta costura, trajes de sastre, orfebrería en argollas, estilismo de
-                            maquillaje y peinado profesional.</p>
-                    </div>
-                </div>
-
-                <!-- Nodo C -->
-                <div class="rubro-card fade-in-up" style="transition-delay: 0.2s;">
-                    <div class="rubro-image"><img src="assets/gallery/gal-76.jpg" alt="Producción Técnica y Audio" loading=\"lazy\"
-                            style="width: 100%; height: 100%; object-fit: cover;"></div>
-                    <div class="rubro-content">
-                        <svg class="rubro-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3">
-                            </path>
-                        </svg>
-                        <h3 class="rubro-title">Producción Técnica y Audio</h3>
-                        <p class="rubro-desc">Amplificación, iluminación perimetral, pistas LED y música en
-                            vivo para el protocolo.</p>
-                    </div>
-                </div>
-
-                <!-- Nodo D -->
-                <div class="rubro-card fade-in-up">
-                    <div class="rubro-image"><img src="assets/audiovisual.jpeg" alt="Diseño y Decoración" loading=\"lazy\"
-                            style="width: 100%; height: 100%; object-fit: cover;"></div>
-                    <div class="rubro-content">
-                        <svg class="rubro-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z">
-                            </path>
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path>
-                        </svg>
-                        <h3 class="rubro-title">Registro Audiovisual</h3>
-                        <p class="rubro-desc">Fotografía documental, fotorreportaje artístico, videografía
-                            cinematográfica y tomas aéreas.</p>
-                    </div>
-                </div>
-
-                <!-- Nodo E -->
-                <div class="rubro-card fade-in-up" style="transition-delay: 0.1s;">
-                    <div class="rubro-image"><img src="assets/diseno.jpeg" alt="Música y Animación" loading=\"lazy\"
-                            style="width: 100%; height: 100%; object-fit: cover;"></div>
-                    <div class="rubro-content">
-                        <svg class="rubro-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M12 15a3 3 0 1 0 0-6 3 3 0 1 0 0 6z" />
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M12 9a3 3 0 1 0 0-6 3 3 0 1 0 0 6z" />
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M12 21a3 3 0 1 0 0-6 3 3 0 1 0 0 6z" />
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M9 12a3 3 0 1 0-6 0 3 3 0 1 0 6 0z" />
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M21 12a3 3 0 1 0-6 0 3 3 0 1 0 6 0z" />
-                        </svg>
-                        <h3 class="rubro-title">Diseño y Ambientación</h3>
-                        <p class="rubro-desc">Diseño editorial, papelería fina, y decoración ecológica o floral
-                            sustentable.</p>
-                    </div>
-                </div>
-
-                <!-- Nodo F -->
-                <div class="rubro-card fade-in-up" style="transition-delay: 0.2s;">
-                    <div class="rubro-image"><img src="assets/gallery/gal-77.jpg" alt="Gastronomía y Vitivinicultura" loading=\"lazy\"
-                            style="width: 100%; height: 100%; object-fit: cover;"></div>
-                    <div class="rubro-content">
-                        <svg class="rubro-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M21 15.546c-.523 0-1.046.151-1.5.454a2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.701 2.701 0 00-1.5-.454M9 6v2m3-2v2m3-2v2M9 3h.01M12 3h.01M15 3h.01M21 21v-7a2 2 0 00-2-2H5a2 2 0 00-2 2v7h18zm-3-9v-2a2 2 0 00-2-2H8a2 2 0 00-2 2v2h12z">
-                            </path>
-                        </svg>
-                        <h3 class="rubro-title">Gastronomía y Vitivinicultura</h3>
-                        <p class="rubro-desc">Banquetería de alta gama, barras móviles de coctelería premium y viñedos
-                            locales para catas.</p>
-                    </div>
-                </div>
-
-                <!-- Nodo G -->
-                <div class="rubro-card fade-in-up">
-                    <div class="rubro-image"><img src="assets/gallery/gal-78.jpg" alt="Autos y Traslados" loading=\"lazy\"
-                            style="width: 100%; height: 100%; object-fit: cover;"></div>
-                    <div class="rubro-content">
-                        <svg class="rubro-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" />
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M7 14h.01" />
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 14h.01" />
-                            <rect width="18" height="8" x="3" y="10" rx="2" stroke-width="1.5" stroke-linecap="round"
-                                stroke-linejoin="round" />
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 18v2" />
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 18v2" />
-                        </svg>
-                        <h3 class="rubro-title">Autos y Traslados</h3>
-                        <p class="rubro-desc">Vehículos clásicos, modernos y transporte de lujo para una llegada
-                            espectacular a la ceremonia o el traslado seguro de los invitados.</p>
-                    </div>
-                </div>
-
-                <!-- Nodo H -->
-                <div class="rubro-card fade-in-up" style="transition-delay: 0.1s;">
-                    <div class="rubro-image"><img src="assets/gallery/gal-37.jpg" alt="Animación y Entretenimiento" loading=\"lazy\"
-                            style="width: 100%; height: 100%; object-fit: cover;"></div>
-                    <div class="rubro-content">
-                        <svg class="rubro-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z">
-                            </path>
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
-                            </path>
-                        </svg>
-                        <h3 class="rubro-title">Animación y Entretenimiento</h3>
-                        <p class="rubro-desc">Cabinas fotográficas, shows en vivo, plataformas 360 y dinámicas
-                            interactivas para asegurar que cada momento sea inolvidable.</p>
-                    </div>
-                </div>
-
-                <!-- Nodo I -->
-                <div class="rubro-card fade-in-up" style="transition-delay: 0.2s;">
-                    <div class="rubro-image"><img src="assets/gallery/gal-79.jpg" alt="Ceremonias Simbólicas" loading=\"lazy\"
-                            style="width: 100%; height: 100%; object-fit: cover;"></div>
-                    <div class="rubro-content">
-                        <svg class="rubro-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"
-                            xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
-                                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
-                            </path>
-                        </svg>
-                        <h3 class="rubro-title">Ceremonias Simbólicas</h3>
-                        <p class="rubro-desc">Maestros de ceremonia, oficios personalizados y rituales significativos
-                            para celebrar uniones con un profundo toque espiritual y emocional.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div style="text-align: center; margin-top: 64px;" class="fade-in-up">
-                <a href="en-construccion.html" class="btn-primary">Conoce a
-                    todos nuestros proveedores miembros</a>
-            </div>
-
-            <!-- Micro-testimonios (Social Proof) -->
-            <div style="margin-top: 80px; padding-top: 48px; border-top: 1px solid rgba(124, 148, 115, 0.2);"
-                class="fade-in-up">
-                <h2 style="font-size: 42px; color: var(--color-primary); text-align: center; margin-bottom: 40px;">Lo
-                    que dicen de nosotros</h2>
-                <style>
-                    .testimonial-carousel {
-                        position: relative;
-                        max-width: 700px;
-                        margin: 0 auto;
-                        overflow: hidden;
-                        padding: 20px 60px;
-                    }
-
-                    .testimonial-slide {
-                        display: none;
-                        padding: 20px 40px;
-                        text-align: center;
-                        background: transparent;
-                        animation: fadeIn 0.4s ease-in-out;
-                    }
-
-                    .testimonial-slide.active {
-                        display: block;
-                    }
-
-                    .carousel-btn {
-                        position: absolute;
-                        top: 50%;
-                        transform: translateY(-50%);
-                        background: var(--color-primary);
-                        color: white;
-                        border: none;
-                        width: 48px;
-                        height: 48px;
-                        border-radius: 50%;
-                        cursor: pointer;
-                        display: flex;
-                        align-items: center;
-                        justify-content: center;
-                        z-index: 10;
-                        transition: opacity 0.3s, background-color 0.3s;
-                    }
-
-                    .carousel-btn:hover {
-                        opacity: 0.9;
-                        background-color: #5a6d51;
-                        /* Darker green shade for hover if applicable */
-                    }
-
-                    .carousel-btn.prev {
-                        left: 0;
-                    }
-
-                    .carousel-btn.next {
-                        right: 0;
-                    }
-
-                    @keyframes fadeIn {
-                        from {
-                            opacity: 0;
-                            transform: translateY(10px);
-                        }
-
-                        to {
-                            opacity: 1;
-                            transform: translateY(0);
-                        }
-                    }
-                </style>
-                <div class="testimonial-carousel">
-                    <button class="carousel-btn prev" onclick="moveSlide(-1)">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
-                            viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path>
-                        </svg>
-                    </button>
-
-                    <div class="testimonial-slide active">
-                        <p
-                            style="font-style: italic; margin-bottom: 24px; font-size: 24px; color: var(--color-primary); line-height: 1.6; font-family: var(--font-display);">
-                            "La tranquilidad de saber que todos los proveedores son de excelencia garantizada. Fue la
-                            mejor decisión para nuestro gran día."</p>
-                        <strong
-                            style="font-size: 14px; color: var(--color-neutral); letter-spacing: 1px; text-transform: uppercase;">Camila
-                            & Diego</strong>
-                    </div>
-
-                    <div class="testimonial-slide">
-                        <p
-                            style="font-style: italic; margin-bottom: 24px; font-size: 24px; color: var(--color-primary); line-height: 1.6; font-family: var(--font-display);">
-                            "Tardes de Novios nos ayudó a encontrar a nuestro equipo perfecto sin ningún estrés. Todo
-                            fluyó increíblemente."</p>
-                        <strong
-                            style="font-size: 14px; color: var(--color-neutral); letter-spacing: 1px; text-transform: uppercase;">Valentina
-                            & José</strong>
-                    </div>
-
-                    <div class="testimonial-slide">
-                        <p
-                            style="font-style: italic; margin-bottom: 24px; font-size: 24px; color: var(--color-primary); line-height: 1.6; font-family: var(--font-display);">
-                            "Profesionalismo y dedicación en cada detalle. 100% recomendados si buscas calidad de primer
-                            nivel."</p>
-                        <strong
-                            style="font-size: 14px; color: var(--color-neutral); letter-spacing: 1px; text-transform: uppercase;">Andrea
-                            & Matías</strong>
-                    </div>
-
-                    <button class="carousel-btn next" onclick="moveSlide(1)">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
-                            viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
-                        </svg>
-                    </button>
-                </div>
-
-                <script>
-                    let currentSlide = 0;
-                    function moveSlide(direction) {
-                        const slides = document.querySelectorAll('.testimonial-slide');
-                        slides[currentSlide].classList.remove('active');
-                        currentSlide = (currentSlide + direction + slides.length) % slides.length;
-                        slides[currentSlide].classList.add('active');
-                    }
-                </script>
-            </div>
-        </section>
-
-        <!-- 4. Tardes de Novios -->
-        <section id="eventos" class="section-container"
-            style="background-color: var(--color-secondary); border-radius: 40px; margin-top: 80px; margin-bottom: 80px; padding-top: 80px; padding-bottom: 80px;">
-            <div class="grid-2 fade-in-up">
-                <div>
-                    <span class="label-sm"
-                        style="color: var(--color-neutral); display: block; margin-bottom: 16px;">Donde todos nos
-                        lucimos para ti</span>
-                    <h2 style="font-size: 48px; color: var(--color-neutral); margin-bottom: 32px; font-style: italic;">
-                        Tardes de <span style="font-style: normal; font-weight: 600;">Novios</span>
-                    </h2>
-                    <p style="margin-bottom: 24px; opacity: 0.9; color: var(--color-neutral); line-height: 1.8;">
-                        Tardes de Novios es nuestra vitrina interactiva estrella. Es una feria expositiva inmersiva
-                        diseñada para conectar a parejas directamente con creadores y servicios de alta gama, eliminando
-                        intermediarios y fomentando la confianza cara a cara en un ambiente distendido y elegante.
-                    </p>
-                    <p style="margin-bottom: 40px; opacity: 0.9; color: var(--color-neutral); line-height: 1.8;">
-                        Hemos llevado la experiencia a distintos puntos de la región, celebrando exitosas ediciones en
-                        lugares icónicos como el <strong>Centro de Eventos Quijote</strong>, el <strong>Centro de
-                            Eventos Olimpo</strong> y el <strong>Centro de Eventos Flores de Unihue</strong>. Cada
-                        edición reúne a los profesionales más destacados, mostrando degustaciones, desfiles y las
-                        últimas tendencias en bodas.
-                    </p>
-
-                    <div style="background-color: var(--color-bg); border-radius: 12px; padding: 24px; display: flex; align-items: flex-start; gap: 16px; margin-top: 32px;"
-                        class="ambient-shadow">
-                        <svg style="width: 24px; height: 24px; color: var(--color-primary); flex-shrink: 0;" fill="none"
-                            stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-                        </svg>
-                        <div>
-                            <h4
-                                style="color: var(--color-primary); font-size: 16px; font-weight: 600; margin-bottom: 8px; font-family: var(--font-display);">
-                                ¡Acompáñanos en la próxima edición!</h4>
-                            <p
-                                style="color: var(--color-neutral); font-size: 14px; opacity: 0.9; margin: 0; line-height: 1.6;">
-                                Visita nuestro <a href="https://www.instagram.com/proveedores_delmaule/" target="_blank"
-                                    style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">Instagram
-                                    oficial</a> para estar al tanto de las futuras fechas, sedes y asegurar tu
-                                inscripción gratuita como novios. ¡Te esperamos!
-                            </p>
+                <figure class="event-media fade-in-up">
+                    <span class="label-sm section-eyebrow">Revive nuestra última edición</span>
+                    <div id="eventos-video" class="event-video">
+                        <video id="tardes-video" src="assets/tarde_de_novios.mp4" poster="assets/gallery/gal-1.jpg" width="1080" height="720" preload="none" loop muted playsinline
+                            aria-label="Registro de Expobodas Talca en el Centro de Eventos Quijote"></video>
+                        <div class="video-controls">
+                            <button id="video-play-btn" type="button" aria-label="Reproducir video">Reproducir</button>
+                            <button id="unmute-btn" type="button" aria-label="Activar sonido" aria-pressed="false">
+                                <svg id="mute-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                    <line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line>
+                                </svg>
+                            </button>
                         </div>
                     </div>
+                    <figcaption>Expobodas Talca · 01 de agosto de 2026<br>Centro de Eventos Quijote</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="galeria" class="section-container gallery-section" aria-labelledby="galeria-title">
+            <div class="section-heading fade-in-up">
+                <div><span class="label-sm section-eyebrow">Momentos compartidos</span>
+                    <h2 id="galeria-title">Así se vive <em>la red</em></h2></div>
+                <p>Encuentros, detalles y celebraciones que nos inspiran a seguir creando juntos.</p>
+            </div>
+            <div class="dynamic-collage-grid" id="live-gallery" aria-label="Fotografías de los eventos de la red">
+                <div class="collage-slot slot-0 fade-in-up" id="slot-0"><img src="assets/gallery/gal-1.jpg" alt="Encuentro de proveedores y parejas en un evento de la red" loading="lazy" decoding="async"></div>
+                <div class="collage-slot slot-1 fade-in-up" id="slot-1"><img src="assets/gallery/gal-2.jpg" alt="Encuentro de proveedores y parejas en un evento de la red" loading="lazy" decoding="async"></div>
+                <div class="collage-slot slot-2 fade-in-up" id="slot-2"><img src="assets/gallery/gal-3.jpg" alt="Encuentro de proveedores y parejas en un evento de la red" loading="lazy" decoding="async"></div>
+                <div class="collage-slot slot-3 fade-in-up" id="slot-3"><img src="assets/gallery/gal-4.jpg" alt="Encuentro de proveedores y parejas en un evento de la red" loading="lazy" decoding="async"></div>
+                <div class="collage-slot slot-4 fade-in-up" id="slot-4"><img src="assets/gallery/gal-5.jpg" alt="Encuentro de proveedores y parejas en un evento de la red" loading="lazy" decoding="async"></div>
+                <div class="collage-slot slot-5 fade-in-up" id="slot-5"><img src="assets/gallery/gal-6.jpg" alt="Encuentro de proveedores y parejas en un evento de la red" loading="lazy" decoding="async"></div>
+                <div class="collage-slot slot-6 fade-in-up" id="slot-6"><img src="assets/gallery/gal-7.jpg" alt="Encuentro de proveedores y parejas en un evento de la red" loading="lazy" decoding="async"></div>
+                <div class="collage-slot slot-7 fade-in-up" id="slot-7"><img src="assets/gallery/gal-8.jpg" alt="Encuentro de proveedores y parejas en un evento de la red" loading="lazy" decoding="async"></div>
+                <div class="collage-slot slot-8 fade-in-up" id="slot-8"><img src="assets/gallery/gal-9.jpg" alt="Encuentro de proveedores y parejas en un evento de la red" loading="lazy" decoding="async"></div>
+                <div class="collage-slot slot-9 fade-in-up" id="slot-9"><img src="assets/gallery/gal-10.jpg" alt="Encuentro de proveedores y parejas en un evento de la red" loading="lazy" decoding="async"></div>
+            </div>
+        </section>
+
+        <section id="testimonios" class="section-container testimonials-section" aria-labelledby="testimonios-title">
+            <div class="testimonial-layout">
+                <div class="editorial-copy fade-in-up">
+                    <span class="label-sm section-eyebrow">Historias que nos unen</span>
+                    <h2 id="testimonios-title">Lo que dicen<br><em>de nosotros</em></h2>
                 </div>
-                <!-- Columna derecha: Banner y Video -->
-                <div style="display: flex; flex-direction: column; gap: 24px; min-width: 0;">
-                    <!-- Banner antes del video -->
-                    <div style="background-color: var(--color-bg); border-radius: 12px; padding: 24px; text-align: center;" class="ambient-shadow">
-                        <h4 style="color: var(--color-primary); font-family: var(--font-display); font-size: 18px; margin: 0; font-weight: 600;">
-                            Mientras esperas, ¡Te invitamos a revivir nuestra última edición!
-                        </h4>
+                <div class="testimonial-carousel fade-in-up" role="region" aria-roledescription="carrusel" aria-label="Testimonios de parejas">
+                    <div class="testimonial-slides" aria-live="polite" aria-atomic="true">
+                        <figure class="testimonial-slide active">
+                            <blockquote>“La tranquilidad de saber que todos los proveedores son de excelencia garantizada. Fue la mejor decisión para nuestro gran día.”</blockquote>
+                            <figcaption>Camila &amp; Diego</figcaption>
+                        </figure>
+                        <figure class="testimonial-slide" hidden>
+                            <blockquote>“Tardes de Novios nos ayudó a encontrar a nuestro equipo perfecto sin ningún estrés. Todo fluyó increíblemente.”</blockquote>
+                            <figcaption>Valentina &amp; José</figcaption>
+                        </figure>
+                        <figure class="testimonial-slide" hidden>
+                            <blockquote>“Profesionalismo y dedicación en cada detalle. 100% recomendados si buscas calidad de primer nivel.”</blockquote>
+                            <figcaption>Andrea &amp; Matías</figcaption>
+                        </figure>
                     </div>
-
-                    <!-- Video para Tardes de Novios -->
-                    <div id="eventos-video"
-                        style="background-color: var(--color-bg); height: 500px; border-radius: 20px; position: relative; overflow: hidden; width: 100%;"
-                        class="ambient-shadow">
-                        <video id="tardes-video" src="assets/tarde_de_novios.mp4"
-                            style="width: 100%; height: 100%; object-fit: cover; position: absolute; top: 0; left: 0;"
-                            autoplay loop muted playsinline>
-                        </video>
-                        <!-- Controles para desmutear -->
-                        <button id="unmute-btn" style="position: absolute; bottom: 20px; right: 20px; background: var(--color-primary); color: var(--color-bg); border: none; padding: 10px; border-radius: 50%; cursor: pointer; z-index: 10; display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; transition: opacity 0.3s;" aria-label="Desmutear video">
-                            <svg id="mute-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-                                <line x1="23" y1="9" x2="17" y2="15"></line>
-                                <line x1="17" y1="9" x2="23" y2="15"></line>
-                            </svg>
-                        </button>
-                    </div>
-
-                    <!-- Banner después del video (créditos) -->
-                    <div style="background-color: var(--color-bg); border-radius: 8px; padding: 12px 16px; text-align: center;" class="ambient-shadow">
-                        <p style="color: var(--color-neutral); font-size: 13px; margin: 0; opacity: 0.9; line-height: 1.4;">
-                            Registro de "Expobodas Talca" realizado el 01 de agosto de 2026 en Centro de Eventos Quijote
-                        </p>
+                    <div class="testimonial-controls">
+                        <span class="label-sm" id="testimonial-count">01 / 03</span>
+                        <button class="carousel-btn prev" type="button" aria-label="Testimonio anterior">←</button>
+                        <button class="carousel-btn next" type="button" aria-label="Testimonio siguiente">→</button>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 5. Galería -->
-        <section id="galeria" class="section-container">
-            <div style="text-align: center; margin-bottom: 64px;" class="fade-in-up">
-                <span class="label-sm"
-                    style="color: var(--color-primary); display: block; margin-bottom: 16px;">Momentos Mágicos</span>
-                <h2 style="font-size: 48px; color: var(--color-primary);">Galería de Eventos</h2>
+        <section id="instagram" class="section-container instagram-section" aria-labelledby="instagram-title">
+            <div class="section-heading fade-in-up">
+                <div><span class="label-sm section-eyebrow">@proveedores_delmaule</span>
+                    <h2 id="instagram-title">La red, <em>día a día</em></h2>
+                    <p>Nuevos talentos, inspiración y las próximas novedades de nuestra comunidad.</p></div>
+                <a href="https://www.instagram.com/proveedores_delmaule/" target="_blank" rel="noopener noreferrer" class="btn-secondary">Síguenos en Instagram <span aria-hidden="true">↗</span></a>
             </div>
-
-            <!-- Mosaico Vivo -->
-            <div class="dynamic-collage-grid fade-in-up" id="live-gallery">
-                <div class="collage-slot slot-0" id="slot-0"><img src="assets/gallery/gal-1.jpg" alt="Evento" loading=\"lazy\"></div>
-                <div class="collage-slot slot-1" id="slot-1"><img src="assets/gallery/gal-2.jpg" alt="Evento" loading=\"lazy\"></div>
-                <div class="collage-slot slot-2" id="slot-2"><img src="assets/gallery/gal-3.jpg" alt="Evento" loading=\"lazy\"></div>
-                <div class="collage-slot slot-3" id="slot-3"><img src="assets/gallery/gal-4.jpg" alt="Evento" loading=\"lazy\"></div>
-                <div class="collage-slot slot-4" id="slot-4"><img src="assets/gallery/gal-5.jpg" alt="Evento" loading=\"lazy\"></div>
-                <div class="collage-slot slot-5" id="slot-5"><img src="assets/gallery/gal-6.jpg" alt="Evento" loading=\"lazy\"></div>
-                <div class="collage-slot slot-6" id="slot-6"><img src="assets/gallery/gal-7.jpg" alt="Evento" loading=\"lazy\"></div>
-                <div class="collage-slot slot-7" id="slot-7"><img src="assets/gallery/gal-8.jpg" alt="Evento" loading=\"lazy\"></div>
-                <div class="collage-slot slot-8" id="slot-8"><img src="assets/gallery/gal-9.jpg" alt="Evento" loading=\"lazy\"></div>
-                <div class="collage-slot slot-9" id="slot-9"><img src="assets/gallery/gal-10.jpg" alt="Evento" loading=\"lazy\"></div>
-            </div>
-        </section>
-
-        <!-- 6. Instagram -->
-        <section id="instagram" class="section-container">
-            <div style="text-align: center; margin-bottom: 64px;" class="fade-in-up">
-                <span class="label-sm"
-                    style="color: var(--color-primary); display: block; margin-bottom: 16px;">Síguenos y Descubre</span>
-                <h2 style="font-size: 40px; color: var(--color-primary); margin-bottom: 24px;">@proveedores_delmaule
-                </h2>
-                <a href="https://www.instagram.com/proveedores_delmaule/" target="_blank" class="btn-secondary">Ir a
-                    Instagram</a>
-            </div>
-
-            <!-- Elfsight Instagram Feed | Untitled Instagram Feed -->
-            <div class="fade-in-up" style="width: 100%; margin-top: 32px;">
+            <div class="instagram-feed">
                 <script src="https://elfsightcdn.com/platform.js" async></script>
                 <div class="elfsight-app-cee6d63f-8b4c-4050-870f-4d8a6ae956cd" data-elfsight-app-lazy></div>
             </div>
         </section>
 
-        <!-- 6. Contacto -->
-        <section id="contacto" class="section-container"
-            style="background-color: #fff; border-top: 1px solid rgba(124, 148, 115, 0.1); text-align: center;">
-            <div class="fade-in-up"
-                style="max-width: 600px; margin: 0 auto; background-color: var(--color-bg); padding: 48px; border-radius: 20px;"
-                class="ambient-shadow">
-                <h2 style="font-size: 48px; color: var(--color-primary); margin-bottom: 24px;">Contáctanos</h2>
-                <p style="margin-bottom: 40px; opacity: 0.8; font-size: 18px; color: var(--color-neutral);">
-                    ¿Estás planeando tu boda soñada o eres un profesional de excelencia buscando unirte a nuestra red?
-                    Escríbenos directamente, ¡nos encantaría conocerte!
-                </p>
-                <div style="display: flex; flex-direction: column; gap: 16px; align-items: center;">
-                    <a href="https://wa.me/56932140127" target="_blank" class="btn-primary"
-                        style="width: 100%; max-width: 320px; display: flex; justify-content: center;">WhatsApp (+56 9
-                        3214 0127)</a>
-                    <a href="https://www.instagram.com/proveedores_delmaule/" target="_blank" class="btn-secondary"
-                        style="width: 100%; max-width: 320px; display: flex; justify-content: center;">Instagram
-                        Oficial</a>
-                    <a href="https://www.facebook.com/tardedenoviosolimpo/" target="_blank" class="btn-secondary"
-                        style="width: 100%; max-width: 320px; display: flex; justify-content: center;">Facebook</a>
+        <section id="contacto" class="section-container contact-section" aria-labelledby="contacto-title">
+            <div class="contact-panel">
+                <div class="editorial-copy fade-in-up">
+                    <span class="label-sm section-eyebrow">Sigamos conectando</span>
+                    <h2 id="contacto-title">Tu próxima historia<br><em>empieza aquí</em></h2>
+                    <p>¿Planeas tu celebración o quieres formar parte de la red? Nos encantará conocerte.</p>
+                </div>
+                <div class="contact-actions fade-in-up">
+                    <a href="https://wa.me/56932140127" target="_blank" rel="noopener noreferrer" class="btn-primary">Conversemos por WhatsApp <span aria-hidden="true">↗</span></a>
+                    <p class="editorial-note">+56 9 3214 0127</p>
+                    <div class="contact-socials">
+                        <a href="https://www.instagram.com/proveedores_delmaule/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+                        <a href="https://www.facebook.com/tardedenoviosolimpo/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -653,7 +305,7 @@
     <footer
         style="background-color: var(--color-neutral); color: var(--color-bg); padding: 64px var(--margin-desktop); text-align: center;">
         <div class="section-container" style="padding: 0;">
-            <img src="assets/logo.png" alt="Proveedores del Maule" loading=\"lazy\" class="footer-logo-img"
+            <img src="assets/logo.png" alt="Proveedores del Maule" loading="lazy" class="footer-logo-img"
                 style="margin-bottom: 24px; display: block;">
             <p style="font-size: 14px; opacity: 0.7;">© 2026 Red de Proveedores del Maule. Todos los derechos
                 reservados.</p>
