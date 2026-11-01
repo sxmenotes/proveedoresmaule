@@ -99,7 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const rubro = RUBROS.find(r => r.id === state.rubro);
     viewHome.hidden = !!rubro;
     viewRubro.hidden = !rubro;
-    document.title = (rubro ? rubro.nombre + ' | ' : 'Muestrario de Proveedores | ') + 'Red de Proveedores del Maule';
+    document.title = (rubro ? rubro.nombre + ' | ' : 'Guía de Proveedores | ') + 'Red de Proveedores del Maule';
 
     if (!rubro) {
       homeGrid.innerHTML = RUBROS.map(rubroCard).join('');

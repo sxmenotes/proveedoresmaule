@@ -1,6 +1,6 @@
 /*
- * DATOS DEL MUESTRARIO DE PROVEEDORES
- * -----------------------------------
+ * DATOS DE LA GUÍA DE PROVEEDORES
+ * -------------------------------
  * Para agregar un proveedor, añade un objeto a PROVEEDORES:
  *   {
  *     id:       'uid-del-proveedor',       // opcional, identificador de origen
@@ -8,10 +8,11 @@
  *     rubro:    'id-del-rubro',            // debe existir en RUBROS
  *     desc:     'Breve descripción para el previo de la tarjeta',
  *     descLarga:'Descripción completa para la ficha (admite saltos de línea \\n\\n)',
+ *     logo:     'assets/proveedores/...',  // opcional, insignia circular en tarjeta y ficha
  *     imagen:   'assets/proveedores/...',  // opcional, foto de portada en la tarjeta (si falta, usa fotos[0])
  *     fotos:    ['ruta1.jpg', ...],        // hasta 10 fotos para el carrusel de la ficha
  *     servicios:['Servicio 1', ...],       // máx. 5 viñetas clave (se muestran al abrir la vitrina)
- *     whatsapp: '56912345678',             // opcional, sin + ni espacios; el mensaje personalizado se genera automáticamente
+ *     whatsapp: '56912345678',             // opcional, sin + ni espacios
  *     instagram:'usuario',                 // opcional, sin @ ni URL
  *     facebook: 'https://...',             // opcional, URL completa
  *     tiktok:   'https://...',             // opcional, URL completa
@@ -90,6 +91,7 @@ const PROVEEDORES = [
     rubro: 'animacion',
     desc: 'Toda la energía y el color del carnaval brasileño en vivo: más de 18 años encendiendo fiestas de matrimonio con percusión, bailarines, capoeira, zanquistas y shows interactivos.',
     descLarga: 'En Batucada Euforia contamos con más de 18 años de trayectoria en el rubro del entretenimiento y los espectáculos en vivo, transformando celebraciones en experiencias llenas de energía, ritmo, color y alegría.\n\nNos especializamos en llevar el espíritu del verdadero carnaval brasileño a matrimonios, centros de eventos, fiestas privadas y celebraciones corporativas. Nuestra propuesta artística integra batucada en vivo, mulatas y bailarines de carnaval, capoeira, malabaristas, zanquistas y animación festiva de cotillón, adaptándonos a la esencia de cada evento para sorprender a los novios y sus invitados.',
+    logo: 'assets/proveedores/fotos/batucada-euforia-1.jpg',
     imagen: 'assets/proveedores/fotos/batucada-euforia-3.jpg',
     fotos: [
       'assets/proveedores/fotos/batucada-euforia-3.jpg',
@@ -113,6 +115,30 @@ const PROVEEDORES = [
     whatsapp: '56983980801',
     instagram: 'euforiatalca',
     tiktok: 'https://www.tiktok.com/@euforiabatucada'
+  },
+  {
+    id: 'ervJzXVALMOQD79ST9uyapbCIUF2',
+    nombre: 'CeleDress',
+    rubro: 'moda',
+    desc: 'Moda circular para brillar en cada evento: arriendo de vestidos de fiesta y novia civil en tallas XS a XXL, accesorios completos y asesoría personalizada con test de colorimetría.',
+    descLarga: 'CeleDress es un emprendimiento que impulsa la moda circular, creado por Constanza Corveleyn en 2024 con la misión de ayudar a las mujeres a brillar ahorrándoles tiempo, dinero y estrés.\n\nOfrecemos arriendo de vestidos y conjuntos formales y semiformales para invitadas y novias civiles en tallas desde la XS hasta la XXL, junto con todos los complementos necesarios —tapados, kimonos, capas, carteras, calzado, aros de fiesta y corbatas o corbatines para hacer match en pareja— encontrando el look completo en un solo lugar.\n\nCada prueba en nuestro showroom es sin costo e incluye asesoría personalizada y test de colorimetría básica para encontrar tu tono ideal.',
+    imagen: 'assets/proveedores/fotos/celedress-3.jpg',
+    fotos: [
+      'assets/proveedores/fotos/celedress-1.jpg',
+      'assets/proveedores/fotos/celedress-2.jpg',
+      'assets/proveedores/fotos/celedress-5.jpg',
+      'assets/proveedores/fotos/celedress-3.jpg',
+      'assets/proveedores/fotos/celedress-4.jpg'
+    ],
+    servicios: [
+      'Arriendo de vestidos y conjuntos de invitada y novia civil (XS a XXL)',
+      'Complementos: tapados, kimonos, capas, carteras y zapatos',
+      'Arriendo de corbatas y corbatines para match en pareja',
+      'Venta de aros de fiesta y accesorios',
+      'Showroom sin costo con asesoría y test de colorimetría básica'
+    ],
+    instagram: 'cele.dress',
+    web: 'https://calendar.app.google/9U5mZ2zy6AZUbMmS6'
   },
   {
     id: 'Ob31ezBi2LdhSaw6DMtAyRWaSM33',
@@ -144,5 +170,31 @@ const PROVEEDORES = [
     instagram: 'edogonzalez.cl',
     facebook: 'https://www.facebook.com/share/1LxUsrq616/',
     web: 'https://edogonzalez.cl'
+  },
+  {
+    id: 'HsyRWLOnLHagX7tZ1xeOWSZuzuP2',
+    nombre: 'Relojería y Joyería Neny',
+    rubro: 'moda',
+    desc: 'Joyería y relojería con dedicación por los detalles: argollas de matrimonio, anillos de compromiso, ilusiones y accesorios finos con una atención cercana y personalizada.',
+    descLarga: 'Relojería y Joyería Neny es una marca creada con esfuerzo, dedicación y amor por los detalles, nacida con el sueño de ofrecer un espacio cercano y confiable donde cada pareja y cliente encuentre esa joya, argolla o reloj especial para celebrar los momentos más importantes de su vida.\n\nNos caracteriza el compromiso, la responsabilidad y el cariño en cada asesoría, construyendo relaciones basadas en la confianza y entregando alternativas de calidad en argollas de matrimonio, anillos de compromiso, ilusiones, cadenas, aros, pulseras y relojes Festina.',
+    imagen: 'assets/proveedores/fotos/relojeria-joyeria-neny-4.jpg',
+    fotos: [
+      'assets/proveedores/fotos/relojeria-joyeria-neny-4.jpg',
+      'assets/proveedores/fotos/relojeria-joyeria-neny-3.jpg',
+      'assets/proveedores/fotos/relojeria-joyeria-neny-1.jpg',
+      'assets/proveedores/fotos/relojeria-joyeria-neny-2.jpg',
+      'assets/proveedores/fotos/relojeria-joyeria-neny-5.jpg'
+    ],
+    servicios: [
+      'Argollas de matrimonio y anillos de compromiso',
+      'Anillos de ilusión y diseños juveniles',
+      'Cadenas con dije, pulseras y aros finos',
+      'Relojes marca Festina',
+      'Atención personalizada y asesoría cercana'
+    ],
+    whatsapp: '56996234090',
+    instagram: 'relojeriayjoyerianeny',
+    facebook: 'https://www.facebook.com/joyasneny',
+    web: 'https://www.joyeriayrelojerianeny.cl'
   }
 ];
