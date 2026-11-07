@@ -21,7 +21,7 @@
  *   }
  */
 const RUBROS = [
-  { id: 'infraestructura', img: 'assets/infraestructura.jpeg', desc: 'Centros de eventos urbanos, casonas históricas y viñedos adaptados para bodas de destino campestres.', nombre: 'Infraestructura y Locaciones', icon: 'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4' },
+  { id: 'infraestructura', img: 'assets/infraestructura.jpeg', desc: 'Centros de eventos, viñedos, producción integral, wedding planners y arriendo de carpas y mobiliario.', nombre: 'Producción, Locaciones e Implementación', icon: 'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4' },
   { id: 'moda', img: 'assets/moda.jpeg', desc: 'Alta costura, trajes de sastre, orfebrería en argollas, estilismo de maquillaje y peinado profesional.', nombre: 'Moda, Estética y Joyería', icon: 'M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z' },
   { id: 'produccion', img: 'assets/gallery/gal-76.jpg', desc: 'Amplificación, iluminación perimetral, pistas LED y música en vivo para el protocolo.', nombre: 'Producción Técnica y Audio', icon: 'M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3' },
   { id: 'audiovisual', img: 'assets/audiovisual.jpeg', desc: 'Fotografía documental, fotorreportaje artístico, videografía cinematográfica y tomas aéreas.', nombre: 'Registro Audiovisual', icon: 'M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9zM15 13a3 3 0 11-6 0 3 3 0 016 0z' },
@@ -33,6 +33,32 @@ const RUBROS = [
 ];
 
 const PROVEEDORES = [
+  {
+    id: 'qdC4lSChhoT86MlkFhq8JU0OpQF2',
+    nombre: 'Agencia de Bodas',
+    rubro: 'infraestructura',
+    desc: 'Más de 12 años de experiencia en Wedding Planning: organización integral, coordinación del gran día, ceremonias simbólicas personalizadas, asistencia a la novia y niñera de bodas.',
+    descLarga: 'Somos Wedding Planners con más de 12 años de experiencia haciendo realidad bodas llenas de amor, dedicación y detalles inolvidables. Acompañamos a cada pareja con asesoría profesional y soluciones integrales para que vivan su matrimonio con total tranquilidad y confianza.\n\nOfrecemos desde la organización integral de principio a fin y la coordinación completa del día del evento, hasta ceremonias simbólicas personalizadas, asistente personal exclusiva para la novia, servicio de niñera de bodas y producción de bodas petit y de destino.',
+    imagen: 'assets/proveedores/fotos/agencia-de-bodas-4.jpg',
+    fotos: [
+      'assets/proveedores/fotos/agencia-de-bodas-4.jpg',
+      'assets/proveedores/fotos/agencia-de-bodas-5.jpg',
+      'assets/proveedores/fotos/agencia-de-bodas-1.jpg',
+      'assets/proveedores/fotos/agencia-de-bodas-3.jpg',
+      'assets/proveedores/fotos/agencia-de-bodas-2.jpg'
+    ],
+    servicios: [
+      'Organización integral y asesoría de Wedding Planner',
+      'Coordinación del día del matrimonio y bodas de destino',
+      'Ceremonias simbólicas personalizadas con maestro de ceremonia',
+      'Asistente personal exclusiva para la novia',
+      'Servicio de niñera de bodas para invitados'
+    ],
+    whatsapp: '56972392225',
+    instagram: 'agenciadebodas',
+    facebook: 'https://facebook.com/agenciadebodas',
+    tiktok: 'https://www.tiktok.com/@agencia_debodas'
+  },
   {
     id: 'XK2jokTLLJWyEKvpHuDpLiZ4vCg2',
     nombre: 'ANTü enfermería integral',
@@ -170,6 +196,55 @@ const PROVEEDORES = [
     instagram: 'edogonzalez.cl',
     facebook: 'https://www.facebook.com/share/1LxUsrq616/',
     web: 'https://edogonzalez.cl'
+  },
+  {
+    id: 'uu6B9X2I3WcNtP8Vh2mn2sHyqyq2',
+    nombre: 'Gacitúa Producciones y Eventos',
+    rubro: 'infraestructura',
+    desc: 'Producción integral, banquetería y arriendo de implementación para matrimonios: carpas, mobiliario, vajilla y cristalería con planificación completa de principio a fin.',
+    descLarga: 'Gacitúa Producciones y Eventos SpA ofrece soluciones integrales para la realización de matrimonios y celebraciones, acompañando a cada pareja desde la planificación inicial hasta el montaje y ejecución completa del evento.\n\nContamos con tres líneas de servicio que pueden contratarse de forma integrada o independiente: organización y producción completa del evento, servicio de banquetería de alta gastronomía y arriendo de implementación (carpas, mesas de madera y vestidas, sillas, vajilla, cristalería y equipamiento completo para eventos).',
+    imagen: 'assets/proveedores/fotos/gacitua-producciones-1.jpg',
+    fotos: [
+      'assets/proveedores/fotos/gacitua-producciones-1.jpg',
+      'assets/proveedores/fotos/gacitua-producciones-4.jpg',
+      'assets/proveedores/fotos/gacitua-producciones-2.jpg',
+      'assets/proveedores/fotos/gacitua-producciones-5.jpg',
+      'assets/proveedores/fotos/gacitua-producciones-3.jpg'
+    ],
+    servicios: [
+      'Organización, planificación y producción integral de eventos',
+      'Servicio de banquetería, asados y mesas de postres',
+      'Arriendo de carpas y montaje de salones',
+      'Arriendo de mobiliario (mesas rústicas, vestidas y sillas)',
+      'Arriendo de vajilla, cristalería y mantelería completa'
+    ],
+    whatsapp: '56959088421',
+    instagram: 'gacituaproduccionesyeventos'
+  },
+  {
+    id: 'e803xTJNIteJKg9eDlvvnalDf9z1',
+    nombre: 'Paola Herbust',
+    rubro: 'diseno',
+    desc: 'Diseño floral de autor, ambientación de ceremonias y recepciones, y papelería personalizada para bodas con propuestas elegantes y llenas de armonía.',
+    descLarga: 'Paola Herbust se especializa en transformar cada celebración a través del diseño floral, la ambientación de espacios y los detalles gráficos personalizados, creando atmósferas únicas que reflejan la esencia de los novios.\n\nDesarrollamos propuestas integrales que abarcan desde el ramo de novia, tocados y boutonnières en flores naturales, hasta la decoración de iglesias y altares de ceremonia, centros de mesa, ambientación de buffet de postres con flores naturales y diseño de papelería para eventos (seating plan, menús, números de mesa y señalética).',
+    imagen: 'assets/proveedores/fotos/paola-herbust-3.jpg',
+    fotos: [
+      'assets/proveedores/fotos/paola-herbust-3.jpg',
+      'assets/proveedores/fotos/paola-herbust-1.jpg',
+      'assets/proveedores/fotos/paola-herbust-2.jpg',
+      'assets/proveedores/fotos/paola-herbust-5.jpg',
+      'assets/proveedores/fotos/paola-herbust-4.jpg'
+    ],
+    servicios: [
+      'Ramos de novia, tocados y boutonnières en flores naturales',
+      'Decoración floral de iglesias, altares y ceremonias',
+      'Ambientación integral de bodas, salones y centros de mesa',
+      'Montaje y decoración floral en buffet de postres',
+      'Papelería de bodas (seating plan, menús y señalética)'
+    ],
+    whatsapp: '56972024715',
+    instagram: 'paola.herbust',
+    facebook: 'https://www.facebook.com/paola.herbust.7'
   },
   {
     id: 'HsyRWLOnLHagX7tZ1xeOWSZuzuP2',

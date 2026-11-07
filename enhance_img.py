@@ -7,15 +7,15 @@ def enhance_image(input_path, output_path):
             # Increase resolution (e.g., 2x)
             new_size = (img.width * 2, img.height * 2)
             img_resized = img.resize(new_size, Image.LANCZOS)
-
+            
             # Enhance sharpness
             enhancer = ImageEnhance.Sharpness(img_resized)
             img_sharpened = enhancer.enhance(1.5) # 1.5x sharpness
-
+            
             # Enhance contrast slightly to make it pop
             enhancer = ImageEnhance.Contrast(img_sharpened)
             img_final = enhancer.enhance(1.1)
-
+            
             img_final.save(output_path, quality=95)
             print(f"Successfully enhanced and saved to {output_path}")
     except Exception as e:
