@@ -1,5 +1,9 @@
 User-agent: *
 Allow: /
+Allow: /index.html
+Allow: /proveedores.html
+Allow: /assets/
+Disallow: /en-construccion.html
 
 # Sitemaps para ambas versiones del dominio (con y sin www)
 Sitemap: https://www.redproveedoresdelmaule.cl/sitemap.xml

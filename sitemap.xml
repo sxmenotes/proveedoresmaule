@@ -1,23 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Versión principal (www) -->
+  <!-- Página Principal (www) -->
   <url>
     <loc>https://www.redproveedoresdelmaule.cl/</loc>
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>always</changefreq>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  <!-- Versión secundaria (sin www) -->
-  <url>
-    <loc>https://redproveedoresdelmaule.cl/</loc>
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>always</changefreq>
-    <priority>1.0</priority>
-  </url>
+
+  <!-- Guía de Proveedores / Vitrina Virtual (www) -->
   <url>
     <loc>https://www.redproveedoresdelmaule.cl/proveedores.html</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Categorías / Rubros de la Guía de Proveedores -->
+  <url>
+    <loc>https://www.redproveedoresdelmaule.cl/proveedores.html?rubro=infraestructura</loc>
+    <lastmod>2026-11-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.redproveedoresdelmaule.cl/proveedores.html?rubro=moda</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.redproveedoresdelmaule.cl/proveedores.html?rubro=audiovisual</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.redproveedoresdelmaule.cl/proveedores.html?rubro=diseno</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.redproveedoresdelmaule.cl/proveedores.html?rubro=traslados</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.redproveedoresdelmaule.cl/proveedores.html?rubro=animacion</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.redproveedoresdelmaule.cl/proveedores.html?rubro=produccion</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.redproveedoresdelmaule.cl/proveedores.html?rubro=gastronomia</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.redproveedoresdelmaule.cl/proveedores.html?rubro=ceremonias</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Versiones secundarias sin www -->
+  <url>
+    <loc>https://redproveedoresdelmaule.cl/</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://redproveedoresdelmaule.cl/proveedores.html</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
 </urlset>

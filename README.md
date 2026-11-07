@@ -1,87 +1,187 @@
-# Red de Proveedores del Maule — Landing Page
+# Red de Proveedores del Maule — Plataforma Oficial & Guía de Proveedores
 
-## Historial de Versiones
+Sitio web institucional y **Guía de Proveedores (Vitrina Virtual)** oficial de la **Red de Proveedores del Maule**, la primera asociación gremial de profesionales del rubro de bodas, matrimonios y eventos de la Región del Maule, Chile.
 
-### v1.2.0
-- **SEO Técnico Completo:** Implementación de metadatos avanzados para motores de búsqueda.
-- **Archivos de Indexación:** Creación de `sitemap.xml` y `robots.txt` para guiar a los rastreadores web.
-- **Open Graph y Twitter Cards:** Integración de meta etiquetas para enriquecer la previsualización de enlaces al compartir en redes sociales (WhatsApp, Instagram, Facebook).
-- **Datos Estructurados (JSON-LD):** Inserción de Schema Markup tipo "Organization" para mejorar el posicionamiento local y el panel de conocimiento de Google.
-- **Optimización de Rendimiento (Lazy Loading):** Adición del atributo `loading="lazy"` a todas las imágenes secundarias (galería y rubros) para mejorar la velocidad de carga inicial.
-- **SEO On-Page:** Agregado de etiqueta `canonical`, `keywords` y optimización de descripción.
+🌐 **Producción:** [https://www.redproveedoresdelmaule.cl/](https://www.redproveedoresdelmaule.cl/)  
+📸 **Instagram oficial:** [@proveedores_delmaule](https://www.instagram.com/proveedores_delmaule/)
 
-### v1.1.1
-- **Sección Tardes de Novios actualizada:** Se reemplazó el fader de imágenes por un reproductor de video en bucle (`tarde_de_novios.mp4`).
-- **Control de Audio:** Inclusión de un control interactivo (botón flotante) manejado por JavaScript para activar y desactivar el sonido del video.
-- **Diseño Adaptativo (Layout):** Corrección estructural del contenedor del video mediante flexbox y CSS nativo para mantener correctamente la relación de aspecto (16:9) sin romper la cuadrícula y preservando la altura alineada al bloque de texto.
-- **Banners Informativos:** Adición de dos banners utilizando las variables de diseño de la web (colores y tipografía). Uno superior ("Mientras esperas...") y uno inferior (créditos del video).
+---
 
-## Descripción del proyecto
-Este proyecto es la página de aterrizaje (Landing Page One-Page) oficial para la "Red de Proveedores del Maule", la primera red de profesionales del rubro de bodas y eventos. El objetivo del sitio es comunicar la propuesta de valor de la asociación gremial, dirigir tráfico calificado hacia sus canales oficiales (Instagram y línea de atención) y fomentar tanto a parejas buscando proveedores de calidad como a nuevos proveedores a unirse a la red. El diseño emplea una estética elegante, luminosa y orgánica (estilo "Exhale").
+## 1. Propósito del Proyecto
 
-## Actualización editorial de la landing
+El proyecto conecta de forma directa —sin intermediarios y bajo un sello de calidad certificada— a parejas y organizadores de celebraciones con empresas locales del Maule. Su arquitectura combina dos experiencias complementarias:
 
-La portada da paso al previo fotográfico de proveedores, seguido de la presentación
-institucional, Tardes de Novios, galería, testimonios, Instagram y contacto. La
-paleta y las fuentes originales se mantienen; `css/landing.css` reúne la adaptación
-editorial y sus tamaños para móvil. El menú y el botón principal de inicio abren
-la vitrina directamente.
+1. **Landing Institucional Editorial (`index.html`):** Presenta el propósito gremial de la red, su historia y liderazgo, la feria expositiva **«Tardes de Novios»**, una galería viva de eventos reales, testimonios de novios, feed de Instagram en tiempo real y canales de contacto directo.
+2. **Guía de Proveedores (`proveedores.html`):** Un directorio interactivo y curado donde los visitantes exploran los **9 rubros oficiales** de una celebración, filtran en tiempo real, previsualizan cada marca y abren su **vitrina modal** con carrusel fotográfico, historia, listado de servicios y contacto directo vía WhatsApp y redes sociales.
 
-`js/animations.js` coordina las entradas sin animar simultáneamente bloques y
-sus descendientes. Usa `gsap.matchMedia` para adaptar la distancia de aparición
-y respetar cambios de la preferencia de movimiento reducido. Las entradas se
-reproducen una sola vez, sin parallax ni seguimiento del puntero. La API `Anim`
-sigue disponible para las fichas y vistas de proveedores.
+---
 
-La galería mantiene un solo temporizador y carga la siguiente imagen antes del
-fundido. Cambia una foto aproximadamente cada 1,4 segundos (900 ms de espera y
-450 ms de transición, más el tiempo de carga). Sus cambios se detienen fuera de pantalla, con la pestaña oculta o con
-movimiento reducido. El video también se pausa fuera de pantalla y dispone de
-controles de reproducción y sonido. Su marco recupera los 500 px de alto y las
-esquinas redondeadas de la versión anterior a la reforma, con el video cubriendo el contenedor. Los testimonios cambian manualmente y
-reservan su altura para evitar saltos.
+## 2. Sistema de Diseño: *«Exhale Maule»*
 
-## Estructura de archivos
-El proyecto está construido con tecnologías web estándar (HTML5, CSS3, JS Vanilla) para máxima mantenibilidad:
+El lenguaje visual responde al sistema de diseño editorial **«Exhale Maule»** (documentado en [`DESIGN.md`](DESIGN.md)), concebido como una revista nupcial impresa: luminosa, cálida, orgánica y libre de saturación visual.
 
-```
+| Token CSS | Valor | Rol Visual |
+| :--- | :--- | :--- |
+| `--color-bg` | `#FBF9F5` | Alabastro cálido — lienzo principal del sitio |
+| `--color-surface` | `#F4EFEA` | Arena suave — tarjetas, banners y contenedores secundarios |
+| `--color-primary` | `#9E7B66` | Terracota / Taupe — acentos editoriales, etiquetas y bordes |
+| `--color-secondary` | `#D4AF37` | Champagne — destellos sutiles y detalles de distinción |
+| `--color-neutral` | `#2C2623` | Carbón — tipografía principal y botones primarios |
+| `--color-neutral-light` | `#6E655F` | Piedra — textos descriptivos y metadatos |
+
+- **Tipografía de titulares (`--font-heading`):** *Cormorant Garamond* (Serif editorial con énfasis en cursivas expresivas).
+- **Tipografía de lectura e interfaz (`--font-body`):** *Montserrat* (Sans-serif geométrica limpia para cuerpo, etiquetas y botones).
+
+---
+
+## 3. Arquitectura del Proyecto
+
+El sitio está construido íntegramente con **HTML5 semántico, CSS3 moderno (Custom Properties, Grid, Flexbox) y JavaScript Vanilla (ES6+)**, sin dependencias de compilación (*zero-build*) para garantizar máxima velocidad de carga, longevidad y facilidad de mantenimiento.
+
+```text
 .
-├── index.html          # Estructura y contenido de las 8 secciones de la landing.
+├── index.html                  # Landing institucional con 7 secciones editoriales
+├── proveedores.html            # Guía de Proveedores (Vitrina Virtual interactiva)
+├── en-construccion.html        # Pantalla temporal de mantenimiento (uso opcional)
+├── DESIGN.md                   # Especificación completa del sistema de diseño "Exhale Maule"
+├── README.md                   # Documentación general y guía de mantenimiento
+├── sitemap.xml                 # Mapa XML para indexación en motores de búsqueda
+├── robots.txt                  # Reglas para rastreadores web
 ├── css/
-│   ├── landing.css     # Adaptación editorial de la landing.
-│   └── styles.css      # Estilos CSS3 empleando Custom Properties para variables de diseño.
+│   ├── styles.css              # Variables globales, reset, tipografía, navbar y componentes base
+│   ├── landing.css             # Composición editorial de la portada y responsividad móvil
+│   └── proveedores.css         # Estilos de la Guía de Proveedores, tarjetas, filtros y modal
 ├── js/
-│   ├── main.js         # Menú, anclas, testimonios, galería y controles del video.
-│   └── animations.js   # Entradas GSAP y API compartida de animación.
-├── assets/             # Directorio destinado a alojar fotografías reales, ilustraciones e íconos.
-├── DESIGN.md           # Sistema de diseño extraído desde Stitch.
-├── README.md           # Documentación del proyecto.
-├── sitemap.xml         # Mapa del sitio para indexación en buscadores.
-└── robots.txt          # Archivo de configuración para rastreadores web.
+│   ├── main.js                 # Navbar móvil, carrusel de testimonios, galería viva y control de video
+│   ├── animations.js           # Motor de animaciones con GSAP + ScrollTrigger y soporte a11y
+│   ├── proveedores-data.js     # Base de datos declarativa de RUBROS y PROVEEDORES
+│   ├── proveedores.js          # Lógica de filtrado, búsqueda, URL params, tarjetas y vitrina modal
+│   └── construction-gate.js    # Interruptor opcional para redirigir la vitrina a mantenimiento
+└── assets/
+    ├── gallery/                # Fotografías reales de encuentros y ferias de la red (gal-1 .. gal-79)
+    ├── proveedores/
+    │   └── fotos/              # Fotografías optimizadas de cada proveedor (portadas, galerías y logos)
+    ├── tarde_de_novios.mp4     # Registro audiovisual de Expobodas / Tardes de Novios
+    └── ...                     # Logotipos, íconos y portadas de rubros
 ```
 
-## Cómo verlo en local
+---
 
-### Pantalla temporal de construcción
+## 4. Guía de Proveedores (`proveedores.html`)
 
-`index.html` muestra el sitio institucional completo. La sección «Nuestros
-proveedores» presenta una composición fotográfica de Arriendo Clásicos Colchagua, Edo
-Gonzalez y Batucada Euforia como adelanto de la vitrina y un botón
-«Explorar la vitrina» que lleva a `proveedores.html`. El menú
-usa una única entrada «Proveedores», que lleva directamente a `proveedores.html`
-tanto en escritorio como en móvil y aparece activa dentro de la vitrina.
+### 4.1. Los 9 Rubros Oficiales (`RUBROS`)
+Definidos en [`js/proveedores-data.js`](js/proveedores-data.js):
 
-La vitrina está habilitada (`constructionEnabled = false` en
-`js/construction-gate.js`). `en-construccion.html` se conserva como página
-temporal para usos futuros.
+1. **`infraestructura`** — *Producción, Locaciones e Implementación*: Centros de eventos, viñedos, producción integral, *wedding planners* y arriendo de carpas y mobiliario.
+2. **`moda`** — *Moda, Estética y Joyería*: Alta costura, arriendo de vestidos, orfebrería en argollas, estilismo y experiencias de joyería en vivo.
+3. **`produccion`** — *Producción Técnica y Audio*: Amplificación, iluminación perimetral, pistas LED y música en vivo para el protocolo.
+4. **`audiovisual`** — *Registro Audiovisual*: Fotografía documental, fotorreportaje artístico, videografía cinematográfica y tomas aéreas.
+5. **`diseno`** — *Diseño y Ambientación*: Diseño floral de autor, ambientación de ceremonias/salones y papelería fina para bodas.
+6. **`gastronomia`** — *Gastronomía y Vitivinicultura*: Banquetería de alta gama, barras móviles de coctelería premium y viñedos locales.
+7. **`traslados`** — *Autos y Traslados*: Vehículos clásicos, modernos y transporte de etiqueta para los novios.
+8. **`animacion`** — *Animación y Entretenimiento*: Shows de carnaval y batucada en vivo, cabinas fotográficas, plataformas 360 y dinámicas interactivas.
+9. **`ceremonias`** — *Ceremonias Simbólicas*: Maestros de ceremonia, oficios personalizados y rituales significativos.
 
-El proyecto no requiere de ningún servidor, framework de desarrollo (build step) ni compilador para visualizarse.
-Para ejecutarlo, simplemente abre el archivo `index.html` en tu navegador web preferido (Chrome, Safari, Firefox, Edge) haciendo doble clic sobre él.
+> **Estado automático «✦ Muy pronto»:** Cualquier rubro que aún tenga `0` proveedores registrados en `PROVEEDORES` se muestra automáticamente con un velo translúcido editorial (`.pv-rubro-card.is-soon`) indicando *«✦ Muy pronto»*, sin requerir configuración manual. En cuanto se agrega el primer proveedor a ese rubro, la tarjeta se desbloquea sola.
 
-## Fuente de la información institucional
-Toda la información institucional (nombres de los nodos, misión, origen, contacto) ha sido provista y estructurada en base al informe técnico oficial proporcionado por la organización:
-*   **Fuente primaria:** Documento "Informe_Red_Proveedores_del_Maule.pdf".
-*   **Verificación pública:** Cuentas oficiales de Instagram `@proveedores_delmaule` y Facebook `@tardedenoviosolimpo`.
+### 4.2. Proveedores Activos Actualmente
+| Proveedor | Rubro (`id`) | Especialidad Principal |
+| :--- | :--- | :--- |
+| **Agencia de Bodas** | `infraestructura` | *Wedding Planner*, coordinación del gran día, ceremonias simbólicas, asistente de novia y niñera de bodas |
+| **Gacitúa Producciones y Eventos** | `infraestructura` | Organización y producción integral de eventos, banquetería y arriendo de carpas, mobiliario y vajilla |
+| **ANTü enfermería integral** | `moda` | Estación de *Piercing Party* en vivo con perforación humanizada y enfoque clínico |
+| **CeleDress** | `moda` | Moda circular: arriendo de vestidos de fiesta y novia civil (XS a XXL), accesorios y colorimetría |
+| **Relojería y Joyería Neny** | `moda` | Argollas de matrimonio, anillos de compromiso, ilusiones, joyas finas y relojería |
+| **Edo Gonzalez** | `audiovisual` | Fotografía documental de bodas sin poses forzadas, pre-boda y post-boda |
+| **Paola Herbust** | `diseno` | Diseño floral para novias, decoración de iglesias/altares, ambientación de bodas y papelería |
+| **Arriendo Clásicos Colchagua** | `traslados` | Colección original de autos Ford Modelo A (años 30) con chofer de etiqueta y brindis |
+| **Batucada Euforia** | `animacion` | Espectáculo de carnaval brasileño en vivo: percusión, bailarines, capoeira y zanquistas |
 
-## Créditos
-Diseñado y desarrollado a través del estudio de Antigravity utilizando el entorno de Google Stitch para la ideación del sistema visual ("Exhale Maule" - Variante Editorial Serif) y tecnologías web nativas para la implementación final.
+### 4.3. Lineamientos de Diseño de las Vitrinas
+Para mantener una experiencia limpia y consistente en todas las tarjetas:
+- **Sin etiquetas geográficas:** No se muestran etiquetas de ciudad o nodo en las tarjetas ni en las fichas modales.
+- **Tarjeta de vista previa (`.pv-card`):** Muestra únicamente la fotografía de portada (con insignia de logo opcional), el rubro, el nombre del proveedor, una **descripción breve curada (`desc`)** y el llamado a la acción `Abrir vitrina →`.
+- **Ficha Modal (`.pv-modal`):** Al abrir la vitrina se despliega:
+  - Carrusel interactivo con miniaturas (hasta 10 fotos, navegable por clic o teclado `←` / `→`).
+  - Historia y propuesta completa del proveedor (`descLarga`).
+  - Lista de hasta **5 servicios clave (`servicios`)**.
+  - Botón principal **«Cotizar por WhatsApp»** + **botones circulares solo-ícono (`.pv-icon-btn`)** para redes sociales (`instagram`, `facebook`, `tiktok`, `web`, `email`), evitando desbordes de texto.
+
+---
+
+## 5. Cómo Agregar o Actualizar un Proveedor
+
+Cuando un proveedor entrega su archivo `.json` de registro:
+
+1. **Descargar y optimizar sus fotografías:**
+   - Guardar las imágenes en `assets/proveedores/fotos/<slug-proveedor>-1.jpg`, `-2.jpg`, etc.
+   - Aplicar rotación EXIF automática, convertir a RGB, redimensionar a un máximo de `1600px` en su lado mayor y comprimir en JPEG (`quality: 82`).
+2. **Registrar el objeto en [`js/proveedores-data.js`](js/proveedores-data.js):**
+
+```javascript
+{
+  id: 'uid-del-json',
+  nombre: 'Nombre del Proveedor',
+  rubro: 'diseno', // ID de uno de los 9 rubros en RUBROS
+  desc: 'Descripción breve y atractiva (1 párrafo corto) para la tarjeta previa.',
+  descLarga: 'Descripción completa en primera o tercera persona.\n\nSepara párrafos con doble salto de línea.',
+  logo: 'assets/proveedores/fotos/slug-logo.jpg', // Opcional
+  imagen: 'assets/proveedores/fotos/slug-portada.jpg', // Foto horizontal o destacada para la tarjeta
+  fotos: [
+    'assets/proveedores/fotos/slug-1.jpg',
+    'assets/proveedores/fotos/slug-2.jpg'
+  ],
+  servicios: [
+    'Servicio destacado 1',
+    'Servicio destacado 2',
+    'Servicio destacado 3',
+    'Servicio destacado 4',
+    'Servicio destacado 5'
+  ],
+  whatsapp: '56912345678',                 // Opcional, solo dígitos con código de país
+  instagram: 'usuario_sin_arroba',         // Opcional
+  facebook: 'https://www.facebook.com/...',// Opcional
+  tiktok: 'https://www.tiktok.com/@...',   // Opcional
+  web: 'https://...',                      // Opcional
+  email: 'contacto@dominio.cl'             // Opcional
+}
+```
+
+---
+
+## 6. Características Técnicas Destacadas
+
+- **Animaciones conscientes y accesibles (`js/animations.js`):** Implementadas con `GSAP` y `ScrollTrigger` usando `gsap.matchMedia`. Respeta automáticamente la preferencia del sistema operativo `prefers-reduced-motion: reduce`, desactivando desplazamientos y transiciones innecesarias.
+- **Galería Dinámica Inteligente (`#live-gallery`):** Mosaico de 10 ranuras que rota fotografías de eventos reales precargando la imagen entrante antes del fundido. Se pausa automáticamente cuando la sección sale del *viewport* (`IntersectionObserver`) o cuando la pestaña del navegador está en segundo plano (`visibilitychange`).
+- **Reproductor «Tardes de Novios»:** Video HTML5 con controles personalizados de reproducción/sonido y pausa automática fuera de pantalla.
+- **Rutas compartibles en la Guía:** La vitrina sincroniza el estado con la URL (`proveedores.html?rubro=moda`), permitiendo compartir enlaces directos a una categoría específica y navegar con los botones Atrás/Adelante del navegador (`popstate`).
+- **SEO & Metadatos enriquecidos:** Incluye datos estructurados `Schema.org (Organization)` en formato JSON-LD, etiquetas *Open Graph*, *Twitter Cards*, `sitemap.xml` y `robots.txt`.
+
+---
+
+## 7. Ejecución en Entorno Local
+
+El proyecto no requiere `npm`, bundlers ni servidores backend:
+
+```bash
+# Opción 1: Abrir directamente en el navegador
+open index.html
+
+# Opción 2: Servir localmente con Python para probar rutas y URL params
+python3 -m http.server 8080
+# Luego visita http://localhost:8080
+```
+
+---
+
+## 8. Historial de Versiones
+
+- **v2.0.0 — Lanzamiento de la Guía de Proveedores (Actual):**
+  - Construcción e integración de la **Guía de Proveedores (`proveedores.html`)** conectada al catálogo real de profesionales de la red.
+  - Incorporación de los primeros 9 proveedores verificados con sus galerías optimizadas localmente (`Agencia de Bodas`, `ANTü enfermería integral`, `Arriendo Clásicos Colchagua`, `Batucada Euforia`, `CeleDress`, `Edo Gonzalez`, `Gacitúa Producciones y Eventos`, `Paola Herbust` y `Relojería y Joyería Neny`).
+  - Redefinición del rubro `infraestructura` a **«Producción, Locaciones e Implementación»** para abarcar productoras integrales, *wedding planners* y arriendo de carpas/mobiliario.
+  - Tarjetas de vista previa con resumen editorial + botón de acción, botones circulares solo-ícono para redes sociales en el modal, velo automático *«✦ Muy pronto»* para rubros en preparación y banner informativo de actualización continua.
+- **v1.2.0 — SEO Técnico y Rediseño Editorial:**
+  - Implementación de JSON-LD, Open Graph, Twitter Cards, `sitemap.xml`, `robots.txt` y `css/landing.css`.
+- **v1.1.1 — Sección Audiovisual Tardes de Novios:**
+  - Integración del reproductor de video con control de audio e intersección de pantalla.
