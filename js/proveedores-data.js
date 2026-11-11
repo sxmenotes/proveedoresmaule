@@ -202,7 +202,7 @@ const PROVEEDORES = [
     nombre: 'Gacitúa Producciones y Eventos',
     rubro: 'infraestructura',
     desc: 'Producción integral, banquetería y arriendo de implementación para matrimonios: carpas, mobiliario, vajilla y cristalería con planificación completa de principio a fin.',
-    descLarga: 'Gacitúa Producciones y Eventos SpA ofrece soluciones integrales para la realización de matrimonios y celebraciones, acompañando a cada pareja desde la planificación inicial hasta el montaje y ejecución completa del evento.\n\nContamos con tres líneas de servicio que pueden contratarse de forma integrada o independiente: organización y producción completa del evento, servicio de banquetería de alta gastronomía y arriendo de implementación (carpas, mesas de madera y vestidas, sillas, vajilla, cristalería y equipamiento completo para eventos).',
+    descLarga: 'Gacitúa Producciones y Eventos SpA ofrece soluciones integrales para la realización de matrimonios y celebraciones, acompañando a cada pareja desde la planificación inicial hasta el montaje y ejecución completa del evento.\n\nContamos con tres líneas de servicio que pueden contratarse de forma integrada o independiente: organización y producción completa del evento, servicio de banquetería de alta gastronomía y arriendo de implementación (carpas, mesas de madera y vestidas, sillas, vajilla, cristalería y equipamiento completo para eventos, con proveedores asociados).',
     imagen: 'assets/proveedores/fotos/gacitua-producciones-1.jpg',
     fotos: [
       'assets/proveedores/fotos/gacitua-producciones-1.jpg',
