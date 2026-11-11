@@ -214,7 +214,6 @@ const PROVEEDORES = [
     servicios: [
       'Organización, planificación y producción integral de eventos',
       'Servicio de banquetería, asados y mesas de postres',
-      'Arriendo de carpas y montaje de salones',
       'Arriendo de mobiliario (mesas rústicas, vestidas y sillas)',
       'Arriendo de vajilla, cristalería y mantelería completa'
     ],
