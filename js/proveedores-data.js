@@ -23,7 +23,7 @@
 const RUBROS = [
   { id: 'infraestructura', img: 'assets/infraestructura.jpeg', desc: 'Centros de eventos, viñedos, producción integral, wedding planners y arriendo de carpas y mobiliario.', nombre: 'Producción, Locaciones e Implementación', icon: 'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4' },
   { id: 'moda', img: 'assets/moda.jpeg', desc: 'Alta costura, trajes de sastre, orfebrería en argollas, estilismo de maquillaje y peinado profesional.', nombre: 'Moda, Estética y Joyería', icon: 'M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z' },
-  { id: 'produccion', img: 'assets/gallery/gal-76.jpg', desc: 'Amplificación, iluminación perimetral, pistas LED y música en vivo para el protocolo.', nombre: 'Producción Técnica y Audio', icon: 'M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3' },
+  { id: 'produccion', img: 'assets/gallery/gal-76.jpg', desc: 'Música en vivo para la ceremonia, cóctel y recepción, amplificación, iluminación perimetral y pistas LED.', nombre: 'Música en vivo y Producción Técnica', icon: 'M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3' },
   { id: 'audiovisual', img: 'assets/audiovisual.jpeg', desc: 'Fotografía documental, fotorreportaje artístico, videografía cinematográfica y tomas aéreas.', nombre: 'Registro Audiovisual', icon: 'M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9zM15 13a3 3 0 11-6 0 3 3 0 016 0z' },
   { id: 'diseno', img: 'assets/diseno.jpeg', desc: 'Diseño editorial, papelería fina y decoración ecológica o floral sustentable.', nombre: 'Diseño y Ambientación', icon: 'M12 15a3 3 0 1 0 0-6 3 3 0 1 0 0 6zM12 9a3 3 0 1 0 0-6 3 3 0 1 0 0 6zM12 21a3 3 0 1 0 0-6 3 3 0 1 0 0 6zM9 12a3 3 0 1 0-6 0 3 3 0 1 0 6 0zM21 12a3 3 0 1 0-6 0 3 3 0 1 0 6 0z' },
   { id: 'gastronomia', img: 'assets/gallery/gal-77.jpg', desc: 'Banquetería de alta gama, barras móviles de coctelería premium y viñedos locales para catas.', nombre: 'Gastronomía y Vitivinicultura', icon: 'M21 15.546c-.523 0-1.046.151-1.5.454a2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.701 2.701 0 00-1.5-.454M9 6v2m3-2v2m3-2v2M9 3h.01M12 3h.01M15 3h.01M21 21v-7a2 2 0 00-2-2H5a2 2 0 00-2 2v7h18zm-3-9v-2a2 2 0 00-2-2H8a2 2 0 00-2 2v2h12z' },
@@ -167,6 +167,31 @@ const PROVEEDORES = [
     web: 'https://calendar.app.google/9U5mZ2zy6AZUbMmS6'
   },
   {
+    id: 'TjscfiSUERNtxxGqIBTHlyWAzRh2',
+    nombre: 'Centro de Eventos Olimpo',
+    rubro: 'infraestructura',
+    desc: 'Complejo integral compuesto por tres salones versátiles adaptables a cualquier capacidad y estilo, amplias áreas verdes y Apart Hotel para la comodidad de usted y sus invitados.',
+    descLarga: '¡Donde cada celebración cobra vida!\n\nExperimente la fusión de la elegancia clásica y la energía contemporánea en el centro de eventos más exclusivo de Curicó. Descubra nuestro complejo integral diseñado para superar sus expectativas. Un centro de eventos inigualable compuesto por tres salones versátiles adaptables a cualquier capacidad y estilo, amplias áreas verdes, y nuestro exclusivo Apart Hotel para brindar comodidad total a usted y sus invitados.',
+    imagen: 'assets/proveedores/fotos/centro-de-eventos-olimpo-4.jpg',
+    fotos: [
+      'assets/proveedores/fotos/centro-de-eventos-olimpo-4.jpg',
+      'assets/proveedores/fotos/centro-de-eventos-olimpo-2.jpg',
+      'assets/proveedores/fotos/centro-de-eventos-olimpo-1.jpg',
+      'assets/proveedores/fotos/centro-de-eventos-olimpo-3.jpg',
+      'assets/proveedores/fotos/centro-de-eventos-olimpo-5.jpg'
+    ],
+    servicios: [
+      'Gastronomía',
+      'Ambientación',
+      'Jefa de protocolo',
+      'Wedding planner'
+    ],
+    whatsapp: '56978600627',
+    instagram: 'eventosolimpocurico',
+    facebook: 'https://facebook.com/centtodeeventosolimpo',
+    web: 'http://olimpocentrodeeventoscurico.cl'
+  },
+  {
     id: 'Ob31ezBi2LdhSaw6DMtAyRWaSM33',
     nombre: 'Edo Gonzalez',
     rubro: 'audiovisual',
@@ -221,6 +246,57 @@ const PROVEEDORES = [
     instagram: 'gacituaproduccionesyeventos'
   },
   {
+    id: 'aw4bvLHiYNNERGou18JXlNsOt3I2',
+    nombre: 'Kintu, detalles con alma',
+    rubro: 'diseno',
+    desc: 'Empresa familiar con 20 años de experiencia y trayectoria en el rubro del diseño, papelería y decoración de bodas y eventos: papelería inicial (invitaciones), papelería complementaria, recuerdos y complementos decorativos.',
+    descLarga: 'Kintu es una empresa familiar de la Región del Maule con 20 años de experiencia y trayectoria en el rubro del diseño, papelería y decoración de Bodas y eventos. Con nosotros encontrarás desde tu papelería inicial (invitaciones), papelería complementaria, recuerdos y mucho más.',
+    imagen: 'assets/proveedores/fotos/kintu-1.jpg',
+    fotos: [
+      'assets/proveedores/fotos/kintu-1.jpg',
+      'assets/proveedores/fotos/kintu-2.jpg',
+      'assets/proveedores/fotos/kintu-3.jpg',
+      'assets/proveedores/fotos/kintu-4.jpg',
+      'assets/proveedores/fotos/kintu-5.jpg'
+    ],
+    servicios: [
+      'Invitaciones',
+      'Recuerdos',
+      'Papelería complementaria',
+      'Complementos decorativos'
+    ],
+    whatsapp: '56932140127',
+    instagram: 'kintudetallesconalma',
+    facebook: 'https://facebook.com/kintudetallesconalma',
+    tiktok: 'http://tiktok.com/kintudetallesconalma',
+    web: 'http://kintu-red.vercel.app'
+  },
+  {
+    id: 'eN4rr1fzZBgQNKk9VVbFn03ITcB3',
+    nombre: 'M&P Eventos',
+    rubro: 'animacion',
+    desc: 'Empresa dedicada a la entretención para matrimonios, cumpleaños, aniversarios y celebraciones, con experiencias y servicios tecnológicos como Magic Mirror, Álbum de Recuerdos, plataforma 360°, audio guestbook y chispas frías.',
+    descLarga: 'M&P Eventos es una empresa de Constitución dedicada a la entretención, especialmente en hacer eternos momentos inolvidables a través de recuerdos que quedarán plasmados gracias a nuestros productos. Ofrece experiencias innovadoras y servicios tecnológicos como Magic Mirror, Álbum de Recuerdos, plataforma 360°, audio guestbook y chispas frías para matrimonios, cumpleaños, aniversarios y otras celebraciones, creando momentos únicos e inolvidables.\n\nM&P Eventos facilita la organización y el entretenimiento de celebraciones, ofreciendo servicios personalizados que permiten disfrutar de cada momento sin preocupaciones. Además, ayuda a transformar las fotografías, mensajes y experiencias de los invitados en recuerdos físicos y digitales que perduran en el tiempo.\n\nSu propósito es convertir cada celebración en una experiencia única, combinando tecnología, creatividad, elegancia y recuerdos inolvidables.',
+    imagen: 'assets/proveedores/fotos/myp-eventos-2.jpg',
+    fotos: [
+      'assets/proveedores/fotos/myp-eventos-2.jpg',
+      'assets/proveedores/fotos/myp-eventos-1.jpg',
+      'assets/proveedores/fotos/myp-eventos-3.jpg',
+      'assets/proveedores/fotos/myp-eventos-4.jpg',
+      'assets/proveedores/fotos/myp-eventos-5.jpg'
+    ],
+    servicios: [
+      'Magic Mirror: espejo interactivo para capturar fotografías de los invitados',
+      'Álbum de recuerdos: libro personalizado para pegar fotos del Magic Mirror y escribir mensajes y dedicatorias',
+      'Plataforma 360°: videos dinámicos y entretenidos desde distintos ángulos',
+      'Audio Guestbook: teléfono para grabar mensajes de voz y saludos',
+      'Chispas frías: efectos visuales para destacar momentos especiales'
+    ],
+    whatsapp: '56996955131',
+    instagram: 'myp.eventoss',
+    facebook: 'https://www.facebook.com/share/1JmPRBu5cZ/?mibextid=wwXIfr'
+  },
+  {
     id: 'e803xTJNIteJKg9eDlvvnalDf9z1',
     nombre: 'Paola Herbust',
     rubro: 'diseno',
@@ -244,6 +320,33 @@ const PROVEEDORES = [
     whatsapp: '56972024715',
     instagram: 'paola.herbust',
     facebook: 'https://www.facebook.com/paola.herbust.7'
+  },
+  {
+    id: '4YUSDv0YR8MsCOIJwsRoUpDaYMI3',
+    nombre: 'Photo Click',
+    rubro: 'animacion',
+    desc: 'Entretenimiento, experiencias y momentos inolvidables para matrimonios, cumpleaños, graduaciones, eventos corporativos y fiestas especiales, con distintas alternativas para que tus invitados disfruten y participen.',
+    descLarga: '¡Creamos experiencias para celebrar juntos!\nEn Photo Click llevamos entretenimiento, experiencias y momentos inolvidables a todo tipo de celebraciones.\n\nYa sea un matrimonio, cumpleaños, graduación, evento corporativo o una fiesta especial, contamos con distintas alternativas para que tus invitados disfruten, participen y se lleven un recuerdo increíble.',
+    imagen: 'assets/proveedores/fotos/photo-click-1.jpg',
+    fotos: [
+      'assets/proveedores/fotos/photo-click-1.jpg',
+      'assets/proveedores/fotos/photo-click-2.jpg',
+      'assets/proveedores/fotos/photo-click-3.jpg',
+      'assets/proveedores/fotos/photo-click-4.jpg',
+      'assets/proveedores/fotos/photo-click-5.jpg'
+    ],
+    servicios: [
+      'Cabina Fotográfica / Cámara 360 / Black & White',
+      'Glitter Bar / VideoBook / AudioBook',
+      'Mirror Men / Robots Led',
+      'Baile de Novios / Pistolas CO2',
+      'Cabezones Show / Ted y Simi / VS Reggaeton / Casa de Papel'
+    ],
+    whatsapp: '56952350177',
+    instagram: 'photoclickchile',
+    facebook: 'https://www.facebook.com/photoclickchile/',
+    tiktok: 'https://www.tiktok.com/@photoclickchile',
+    web: 'https://photoclick.cl/'
   },
   {
     id: 'HsyRWLOnLHagX7tZ1xeOWSZuzuP2',
@@ -270,5 +373,54 @@ const PROVEEDORES = [
     instagram: 'relojeriayjoyerianeny',
     facebook: 'https://www.facebook.com/joyasneny',
     web: 'https://www.joyeriayrelojerianeny.cl'
+  },
+  {
+    id: 'YDF6JAEkK2MQSiRCU78Fe9nbnph1',
+    nombre: 'Torrealba joyas',
+    rubro: 'moda',
+    desc: 'Jean Torrealba, joyero, orfebre y profesor con más de 24 años dedicados a la alta joyería: creación y fabricación de argollas de matrimonio, anillos de compromiso, y clases y talleres de joyería.',
+    descLarga: 'Soy Jean Torrealba, joyero, orfebre y profesor. Con más de 24 años dedicados al mundo de la alta joyería, mi vida es el noble oficio de la orfebrería. Mi trabajo abarca la creación, fabricación y enseñanza, donde cada día es una oportunidad para transformar metales puros en obras de arte eternas.',
+    imagen: 'assets/proveedores/fotos/torrealba-joyas-5.jpg',
+    fotos: [
+      'assets/proveedores/fotos/torrealba-joyas-5.jpg',
+      'assets/proveedores/fotos/torrealba-joyas-3.jpg',
+      'assets/proveedores/fotos/torrealba-joyas-1.jpg',
+      'assets/proveedores/fotos/torrealba-joyas-2.jpg',
+      'assets/proveedores/fotos/torrealba-joyas-4.jpg'
+    ],
+    servicios: [
+      'Argollas de matrimonio',
+      'Anillos de compromiso',
+      'Clases y talleres de joyería'
+    ],
+    whatsapp: '56950082045',
+    instagram: 'torrealbajoyas',
+    facebook: 'https://facebook.com/torrealbajoyas',
+    web: 'https://www.torrealbajoyas.cl'
+  },
+  {
+    id: 'QdVDj1bppKNpqp6OwNXMvFmV3JI3',
+    nombre: 'Víctor saxofonista',
+    rubro: 'produccion',
+    desc: 'Víctor Aguayo, saxofonista profesional: música en vivo con un repertorio versátil para matrimonios, ceremonias, cócteles, recepciones, eventos corporativos y celebraciones especiales.',
+    descLarga: 'VÍCTOR AGUAYO — SAXOFONISTA PROFESIONAL\n\nLa música que transforma momentos en recuerdos inolvidables.\n\nDisfruta de una experiencia musical única con Víctor Aguayo, saxofonista profesional, quien lleva la magia y elegancia del saxofón a todo tipo de celebraciones y eventos.\n\nCon un repertorio versátil y una interpretación llena de emoción, cada presentación está pensada para crear ambientes especiales, sorprender a tus invitados y convertir cada ocasión en un momento inolvidable.\n\nTu celebración merece una banda sonora especial. Disfruta de la interpretación en vivo de Víctor Aguayo y entrega a tus invitados una experiencia musical diferente, elegante y llena de emociones.',
+    imagen: 'assets/proveedores/fotos/victor-saxofonista-5.jpg',
+    fotos: [
+      'assets/proveedores/fotos/victor-saxofonista-5.jpg',
+      'assets/proveedores/fotos/victor-saxofonista-2.jpg',
+      'assets/proveedores/fotos/victor-saxofonista-3.jpg',
+      'assets/proveedores/fotos/victor-saxofonista-4.jpg',
+      'assets/proveedores/fotos/victor-saxofonista-1.jpg'
+    ],
+    servicios: [
+      'Matrimonios y ceremonias',
+      'Cumpleaños y aniversarios',
+      'Eventos corporativos y empresariales',
+      'Cócteles y recepciones',
+      'Celebraciones familiares, graduaciones y eventos especiales'
+    ],
+    whatsapp: '56958778298',
+    instagram: 'saxofonistavictor',
+    facebook: 'https://www.facebook.com/share/1V7rjVduBU/?mibextid=wwXIfr'
   }
 ];

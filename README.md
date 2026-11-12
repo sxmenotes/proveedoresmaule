@@ -74,7 +74,7 @@ Definidos en [`js/proveedores-data.js`](js/proveedores-data.js):
 
 1. **`infraestructura`** — *Producción, Locaciones e Implementación*: Centros de eventos, viñedos, producción integral, *wedding planners* y arriendo de carpas y mobiliario.
 2. **`moda`** — *Moda, Estética y Joyería*: Alta costura, arriendo de vestidos, orfebrería en argollas, estilismo y experiencias de joyería en vivo.
-3. **`produccion`** — *Producción Técnica y Audio*: Amplificación, iluminación perimetral, pistas LED y música en vivo para el protocolo.
+3. **`produccion`** — *Música en vivo y Producción Técnica*: Música en vivo para la ceremonia, cóctel y recepción, amplificación, iluminación perimetral y pistas LED.
 4. **`audiovisual`** — *Registro Audiovisual*: Fotografía documental, fotorreportaje artístico, videografía cinematográfica y tomas aéreas.
 5. **`diseno`** — *Diseño y Ambientación*: Diseño floral de autor, ambientación de ceremonias/salones y papelería fina para bodas.
 6. **`gastronomia`** — *Gastronomía y Vitivinicultura*: Banquetería de alta gama, barras móviles de coctelería premium y viñedos locales.
@@ -88,14 +88,20 @@ Definidos en [`js/proveedores-data.js`](js/proveedores-data.js):
 | Proveedor | Rubro (`id`) | Especialidad Principal |
 | :--- | :--- | :--- |
 | **Agencia de Bodas** | `infraestructura` | *Wedding Planner*, coordinación del gran día, ceremonias simbólicas, asistente de novia y niñera de bodas |
-| **Gacitúa Producciones y Eventos** | `infraestructura` | Organización y producción integral de eventos, banquetería y arriendo de carpas, mobiliario y vajilla |
+| **Centro de Eventos Olimpo** | `infraestructura` | Tres salones versátiles, amplias áreas verdes, Apart Hotel, gastronomía, ambientación, jefa de protocolo y *wedding planner* |
+| **Gacitúa Producciones y Eventos** | `infraestructura` | Organización y producción integral de eventos, banquetería y arriendo de mobiliario y vajilla |
 | **ANTü enfermería integral** | `moda` | Estación de *Piercing Party* en vivo con perforación humanizada y enfoque clínico |
 | **CeleDress** | `moda` | Moda circular: arriendo de vestidos de fiesta y novia civil (XS a XXL), accesorios y colorimetría |
 | **Relojería y Joyería Neny** | `moda` | Argollas de matrimonio, anillos de compromiso, ilusiones, joyas finas y relojería |
+| **Torrealba joyas** | `moda` | Orfebrería y alta joyería: argollas de matrimonio, anillos de compromiso, clases y talleres de joyería |
+| **Víctor saxofonista** | `produccion` | Saxofonista profesional en vivo para matrimonios, ceremonias, cócteles, recepciones y celebraciones |
 | **Edo Gonzalez** | `audiovisual` | Fotografía documental de bodas sin poses forzadas, pre-boda y post-boda |
+| **Kintu, detalles con alma** | `diseno` | Diseño, papelería y decoración de bodas y eventos: invitaciones, papelería complementaria, recuerdos y complementos decorativos |
 | **Paola Herbust** | `diseno` | Diseño floral para novias, decoración de iglesias/altares, ambientación de bodas y papelería |
 | **Arriendo Clásicos Colchagua** | `traslados` | Colección original de autos Ford Modelo A (años 30) con chofer de etiqueta y brindis |
 | **Batucada Euforia** | `animacion` | Espectáculo de carnaval brasileño en vivo: percusión, bailarines, capoeira y zanquistas |
+| **M&P Eventos** | `animacion` | *Magic Mirror*, álbum de recuerdos, plataforma 360°, *audio guestbook* y chispas frías |
+| **Photo Click** | `animacion` | Cabina fotográfica, cámara 360, *Glitter Bar*, *VideoBook*, *AudioBook*, *Mirror Men*, robots LED y shows temáticos |
 
 ### 4.3. Lineamientos de Diseño de las Vitrinas
 Para mantener una experiencia limpia y consistente en todas las tarjetas:
