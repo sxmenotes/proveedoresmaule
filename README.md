@@ -89,8 +89,9 @@ Definidos en [`js/proveedores-data.js`](js/proveedores-data.js):
 | :--- | :--- | :--- |
 | **Agencia de Bodas** | `infraestructura` | *Wedding Planner*, coordinación del gran día, ceremonias simbólicas, asistente de novia y niñera de bodas |
 | **Centro de Eventos Olimpo** | `infraestructura` | Tres salones versátiles, amplias áreas verdes, Apart Hotel, gastronomía, ambientación, jefa de protocolo y *wedding planner* |
-| **Gacitúa Producciones y Eventos** | `infraestructura` | Organización y producción integral de eventos, banquetería y arriendo de mobiliario y vajilla |
+| **Entre platos y Momentos** | `infraestructura` | Organización y producción integral de eventos, banquetería y arriendo de mobiliario y vajilla |
 | **ANTü enfermería integral** | `moda` | Estación de *Piercing Party* en vivo con perforación humanizada y enfoque clínico |
+| **Aurus Joyería** | `moda` | Línea NOVIOS AURUS para elección de argollas, red de 76 tiendas en Chile, lingotes y monedas de oro |
 | **CeleDress** | `moda` | Moda circular: arriendo de vestidos de fiesta y novia civil (XS a XXL), accesorios y colorimetría |
 | **Relojería y Joyería Neny** | `moda` | Argollas de matrimonio, anillos de compromiso, ilusiones, joyas finas y relojería |
 | **Torrealba joyas** | `moda` | Orfebrería y alta joyería: argollas de matrimonio, anillos de compromiso, clases y talleres de joyería |
@@ -98,6 +99,7 @@ Definidos en [`js/proveedores-data.js`](js/proveedores-data.js):
 | **Edo Gonzalez** | `audiovisual` | Fotografía documental de bodas sin poses forzadas, pre-boda y post-boda |
 | **Kintu, detalles con alma** | `diseno` | Diseño, papelería y decoración de bodas y eventos: invitaciones, papelería complementaria, recuerdos y complementos decorativos |
 | **Paola Herbust** | `diseno` | Diseño floral para novias, decoración de iglesias/altares, ambientación de bodas y papelería |
+| **Dulces y Copas** | `gastronomia` | Bar móvil de coctelería premium tradicional y de autor (con y sin alcohol), charcutería, snacks dulces y salados, y concursos |
 | **Arriendo Clásicos Colchagua** | `traslados` | Colección original de autos Ford Modelo A (años 30) con chofer de etiqueta y brindis |
 | **Batucada Euforia** | `animacion` | Espectáculo de carnaval brasileño en vivo: percusión, bailarines, capoeira y zanquistas |
 | **M&P Eventos** | `animacion` | *Magic Mirror*, álbum de recuerdos, plataforma 360°, *audio guestbook* y chispas frías |

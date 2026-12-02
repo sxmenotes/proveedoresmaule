@@ -112,6 +112,33 @@ const PROVEEDORES = [
     web: 'https://www.llegolanovia.cl'
   },
   {
+    id: '0KqRlwQJCxXT4JSEOiQqKPMHNkv2',
+    nombre: 'Aurus Joyería',
+    rubro: 'moda',
+    desc: 'Joyería con red de 76 tiendas a nivel nacional y línea NOVIOS AURUS enfocada en el acompañamiento de las parejas para elegir sus argollas de matrimonio, además de fabricación de lingotes y comercialización de monedas de oro.',
+    descLarga: 'Aurus Joyería es una empresa en Chile, parte de Farallones Holding, con una red de 76 tiendas a nivel nacional. Además, somos fabricantes de lingotes de oro de inversión y comercializamos monedas de oro. Por nuestra cobertura y trayectoria, somos la joyería con mayor presencia en Chile.\n\nNuestra línea NOVIOS AURUS se encarga del acompañamiento de las parejas en la elección de sus argollas. El matrimonio marca el comienzo de una nueva etapa y cada detalle merece ser elegido con tiempo, dedicación y cariño. Entendemos que cada pareja es la representación de un amor único y especial por lo que queremos que cada pareja tenga las argollas de sus sueños, unas argollas que los represente y sean el vínculo sempiterno de un amor sin límites.',
+    imagen: 'assets/proveedores/fotos/aurus-joyeria-2.jpg',
+    fotos: [
+      'assets/proveedores/fotos/aurus-joyeria-2.jpg',
+      'assets/proveedores/fotos/aurus-joyeria-1.jpg',
+      'assets/proveedores/fotos/aurus-joyeria-3.jpg',
+      'assets/proveedores/fotos/aurus-joyeria-4.jpg',
+      'assets/proveedores/fotos/aurus-joyeria-5.jpg'
+    ],
+    servicios: [
+      'Línea NOVIOS AURUS: acompañamiento a parejas en la elección de sus argollas',
+      'Argollas de matrimonio',
+      'Red de 76 tiendas a nivel nacional',
+      'Fabricación de lingotes de oro de inversión',
+      'Comercialización de monedas de oro'
+    ],
+    whatsapp: '56712616341',
+    instagram: 'aurusjoyeria',
+    facebook: 'https://www.facebook.com/Aurusjoyeria/?locale=es_LA',
+    tiktok: 'https://www.tiktok.com/@aurusjoyeriacl',
+    web: 'https://www.aurusjoyeria.cl/'
+  },
+  {
     id: '2L86sDTifQMkZO0uXmuoNSEeci33',
     nombre: 'Batucada Euforia',
     rubro: 'animacion',
@@ -192,6 +219,31 @@ const PROVEEDORES = [
     web: 'http://olimpocentrodeeventoscurico.cl'
   },
   {
+    id: 'T621blCd6ePIJtM4Nne9kpaCoL92',
+    nombre: 'Dulces y Copas',
+    rubro: 'gastronomia',
+    desc: 'Bar móvil maulino con servicio personalizado de coctelería premium tradicional y de autor, con y sin alcohol (mocktails y jugos), charcutería, snacks dulces y salados, y concursos para niñas, niños, adolescentes y adultos.',
+    descLarga: 'Somos un bar móvil maulino que ofrece un nuevo concepto para las celebraciones, donde podrás disfrutar de un servicio personalizado de coctelería, charcutería, snacks dulces y salados como nunca antes lo has vivido.\n\nNos destacamos por entregar una atención cercana, pero con estándares internacionales. Elevamos tu experiencia y la de tus invitados al más alto nivel. Todos disfrutan por igual: niñas, niños, adolescentes y adultos!',
+    logo: 'assets/proveedores/fotos/dulces-y-copas-4.jpg',
+    imagen: 'assets/proveedores/fotos/dulces-y-copas-2.jpg',
+    fotos: [
+      'assets/proveedores/fotos/dulces-y-copas-2.jpg',
+      'assets/proveedores/fotos/dulces-y-copas-1.jpg',
+      'assets/proveedores/fotos/dulces-y-copas-3.jpg',
+      'assets/proveedores/fotos/dulces-y-copas-5.jpg',
+      'assets/proveedores/fotos/dulces-y-copas-4.jpg'
+    ],
+    servicios: [
+      'Servicio personalizado de coctelería premium tradicional y de autor',
+      'Opciones con y sin alcohol (mocktails y jugos)',
+      'Charcutería',
+      'Snacks dulces y salados',
+      'Concursos'
+    ],
+    whatsapp: '56982200549',
+    instagram: 'dulcesycopas'
+  },
+  {
     id: 'Ob31ezBi2LdhSaw6DMtAyRWaSM33',
     nombre: 'Edo Gonzalez',
     rubro: 'audiovisual',
@@ -224,10 +276,10 @@ const PROVEEDORES = [
   },
   {
     id: 'uu6B9X2I3WcNtP8Vh2mn2sHyqyq2',
-    nombre: 'Gacitúa Producciones y Eventos',
+    nombre: 'Entre platos y Momentos',
     rubro: 'infraestructura',
     desc: 'Producción integral, banquetería y arriendo de implementación para matrimonios: carpas, mobiliario, vajilla y cristalería con planificación completa de principio a fin.',
-    descLarga: 'Gacitúa Producciones y Eventos SpA ofrece soluciones integrales para la realización de matrimonios y celebraciones, acompañando a cada pareja desde la planificación inicial hasta el montaje y ejecución completa del evento.\n\nContamos con tres líneas de servicio que pueden contratarse de forma integrada o independiente: organización y producción completa del evento, servicio de banquetería de alta gastronomía y arriendo de implementación (carpas, mesas de madera y vestidas, sillas, vajilla, cristalería y equipamiento completo para eventos, con proveedores asociados).',
+    descLarga: 'Entre platos y Momentos ofrece soluciones integrales para la realización de matrimonios y celebraciones, acompañando a cada pareja desde la planificación inicial hasta el montaje y ejecución completa del evento.\n\nContamos con tres líneas de servicio que pueden contratarse de forma integrada o independiente: organización y producción completa del evento, servicio de banquetería de alta gastronomía y arriendo de implementación (carpas, mesas de madera y vestidas, sillas, vajilla, cristalería y equipamiento completo para eventos, con proveedores asociados).',
     imagen: 'assets/proveedores/fotos/gacitua-producciones-1.jpg',
     fotos: [
       'assets/proveedores/fotos/gacitua-producciones-1.jpg',
@@ -243,7 +295,7 @@ const PROVEEDORES = [
       'Arriendo de vajilla, cristalería y mantelería completa'
     ],
     whatsapp: '56959088421',
-    instagram: 'gacituaproduccionesyeventos'
+    instagram: 'entreplatosymomentos'
   },
   {
     id: 'aw4bvLHiYNNERGou18JXlNsOt3I2',
@@ -325,6 +377,7 @@ const PROVEEDORES = [
     id: '4YUSDv0YR8MsCOIJwsRoUpDaYMI3',
     nombre: 'Photo Click',
     rubro: 'animacion',
+    destacado: true,
     desc: 'Entretenimiento, experiencias y momentos inolvidables para matrimonios, cumpleaños, graduaciones, eventos corporativos y fiestas especiales, con distintas alternativas para que tus invitados disfruten y participen.',
     descLarga: '¡Creamos experiencias para celebrar juntos!\nEn Photo Click llevamos entretenimiento, experiencias y momentos inolvidables a todo tipo de celebraciones.\n\nYa sea un matrimonio, cumpleaños, graduación, evento corporativo o una fiesta especial, contamos con distintas alternativas para que tus invitados disfruten, participen y se lleven un recuerdo increíble.',
     imagen: 'assets/proveedores/fotos/photo-click-1.jpg',

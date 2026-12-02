@@ -113,7 +113,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const totalInRubro = count(rubro.id);
     const dir = state.orden === 'za' ? -1 : 1;
     const filtered = PROVEEDORES.filter(matches)
-      .sort((a, b) => dir * a.nombre.localeCompare(b.nombre, 'es', { sensitivity: 'base' }));
+      .sort((a, b) => {
+        if (!!a.destacado !== !!b.destacado) return a.destacado ? -1 : 1;
+        return dir * a.nombre.localeCompare(b.nombre, 'es', { sensitivity: 'base' });
+      });
     document.getElementById('pv-result-count').textContent =
       `${filtered.length} ${filtered.length === 1 ? 'proveedor' : 'proveedores'}`;
     container.innerHTML = filtered.length ? `<div class="pv-grid">${filtered.map(card).join('')}</div>` : '';
