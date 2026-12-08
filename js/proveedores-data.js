@@ -170,6 +170,31 @@ const PROVEEDORES = [
     tiktok: 'https://www.tiktok.com/@euforiabatucada'
   },
   {
+    id: 'T8RtnKm0PqejN83wNnNCzM2Gk853',
+    nombre: 'BEZUVA',
+    rubro: 'diseno',
+    desc: 'Empresa familiar con 6 años de experiencia dedicada a crear detalles únicos y personalizados para matrimonios y todo tipo de celebraciones: diseño y elaboración de invitaciones, souvenirs, recuerdos personalizados y detalles especiales.',
+    descLarga: 'Bezuva es una empresa familiar con 6 años de experiencia dedicados a crear detalles únicos y personalizados para matrimonios y todo tipo de celebraciones.\n\nNuestro trabajo nace de la pasión por crear, la dedicación y el cariño que ponemos en cada proyecto, cuidando cada detalle para entregar productos que reflejen la identidad, los sueños y el estilo de cada cliente.\n\nA lo largo de estos seis años hemos crecido como emprendimiento, llevando nuestras creaciones a distintas ciudades de la Región del Maule y extendiendo nuestro servicio a todo Chile mediante envíos a otras regiones.\n\nNos enorgullece ser parte de historias especiales, aportar creatividad a cada celebración y demostrar que detrás de cada detalle existe una familia que trabaja con compromiso y amor.',
+    imagen: 'assets/proveedores/fotos/bezuva-4.jpg',
+    fotos: [
+      'assets/proveedores/fotos/bezuva-4.jpg',
+      'assets/proveedores/fotos/bezuva-2.jpg',
+      'assets/proveedores/fotos/bezuva-1.jpg',
+      'assets/proveedores/fotos/bezuva-3.jpg',
+      'assets/proveedores/fotos/bezuva-5.jpg'
+    ],
+    servicios: [
+      'Diseño y elaboración de invitaciones',
+      'Souvenirs',
+      'Recuerdos personalizados',
+      'Detalles especiales para matrimonios y celebraciones',
+      'Envíos a todo Chile'
+    ],
+    whatsapp: '56958472604',
+    instagram: 'bezuva.desing',
+    facebook: 'https://www.facebook.com/share/1ELxeqYB4c/'
+  },
+  {
     id: 'ervJzXVALMOQD79ST9uyapbCIUF2',
     nombre: 'CeleDress',
     rubro: 'moda',

@@ -97,6 +97,7 @@ Definidos en [`js/proveedores-data.js`](js/proveedores-data.js):
 | **Torrealba joyas** | `moda` | Orfebrería y alta joyería: argollas de matrimonio, anillos de compromiso, clases y talleres de joyería |
 | **Víctor saxofonista** | `produccion` | Saxofonista profesional en vivo para matrimonios, ceremonias, cócteles, recepciones y celebraciones |
 | **Edo Gonzalez** | `audiovisual` | Fotografía documental de bodas sin poses forzadas, pre-boda y post-boda |
+| **BEZUVA** | `diseno` | Diseño y elaboración de invitaciones, souvenirs, recuerdos personalizados y detalles especiales |
 | **Kintu, detalles con alma** | `diseno` | Diseño, papelería y decoración de bodas y eventos: invitaciones, papelería complementaria, recuerdos y complementos decorativos |
 | **Paola Herbust** | `diseno` | Diseño floral para novias, decoración de iglesias/altares, ambientación de bodas y papelería |
 | **Dulces y Copas** | `gastronomia` | Bar móvil de coctelería premium tradicional y de autor (con y sin alcohol), charcutería, snacks dulces y salados, y concursos |
