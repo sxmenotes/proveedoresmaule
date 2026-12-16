@@ -96,12 +96,16 @@ Definidos en [`js/proveedores-data.js`](js/proveedores-data.js):
 | **Relojería y Joyería Neny** | `moda` | Argollas de matrimonio, anillos de compromiso, ilusiones, joyas finas y relojería |
 | **Torrealba joyas** | `moda` | Orfebrería y alta joyería: argollas de matrimonio, anillos de compromiso, clases y talleres de joyería |
 | **Víctor saxofonista** | `produccion` | Saxofonista profesional en vivo para matrimonios, ceremonias, cócteles, recepciones y celebraciones |
+| **Cristián Devia Fotografía** | `audiovisual` | Fotografía, video, Dron y Photobook para matrimonios de alto perfil, ganador del Wedding Award |
 | **Edo Gonzalez** | `audiovisual` | Fotografía documental de bodas sin poses forzadas, pre-boda y post-boda |
+| **KR Fotografía** | `audiovisual` | Fotografía documental de bodas con más de 10 años de experiencia y paquetes Full Boda, Premium y Civil |
 | **BEZUVA** | `diseno` | Diseño y elaboración de invitaciones, souvenirs, recuerdos personalizados y detalles especiales |
 | **Kintu, detalles con alma** | `diseno` | Diseño, papelería y decoración de bodas y eventos: invitaciones, papelería complementaria, recuerdos y complementos decorativos |
 | **Paola Herbust** | `diseno` | Diseño floral para novias, decoración de iglesias/altares, ambientación de bodas y papelería |
+| **Ceviches don ceviche** | `gastronomia` | Carro móvil de ceviches, barra de ceviches, shots de ceviche y estaciones gastronómicas de Gohan |
 | **Dulces y Copas** | `gastronomia` | Bar móvil de coctelería premium tradicional y de autor (con y sin alcohol), charcutería, snacks dulces y salados, y concursos |
 | **Arriendo Clásicos Colchagua** | `traslados` | Colección original de autos Ford Modelo A (años 30) con chofer de etiqueta y brindis |
+| **A7PRO PRODUCCIONES** | `animacion` | DJ, sonido, iluminación, animación, Plataforma Infinity 360, Espejo Mágico, Fotocabina Premium, Robots LED, Fiesta Flúor y efectos especiales |
 | **Batucada Euforia** | `animacion` | Espectáculo de carnaval brasileño en vivo: percusión, bailarines, capoeira y zanquistas |
 | **M&P Eventos** | `animacion` | *Magic Mirror*, álbum de recuerdos, plataforma 360°, *audio guestbook* y chispas frías |
 | **Photo Click** | `animacion` | Cabina fotográfica, cámara 360, *Glitter Bar*, *VideoBook*, *AudioBook*, *Mirror Men*, robots LED y shows temáticos |
@@ -109,7 +113,10 @@ Definidos en [`js/proveedores-data.js`](js/proveedores-data.js):
 ### 4.3. Lineamientos de Diseño de las Vitrinas
 Para mantener una experiencia limpia y consistente en todas las tarjetas:
 - **Sin etiquetas geográficas:** No se muestran etiquetas de ciudad o nodo en las tarjetas ni en las fichas modales.
-- **Tarjeta de vista previa (`.pv-card`):** Muestra únicamente la fotografía de portada (con insignia de logo opcional), el rubro, el nombre del proveedor, una **descripción breve curada (`desc`)** y el llamado a la acción `Abrir vitrina →`.
+- **Tarjeta de vista previa (`.pv-card`):**
+  - **Foto siempre horizontal (`aspect-ratio: 16 / 10`):** Recorte uniforme con `object-fit: cover` para que todas las portadas mantengan proporción horizontal idéntica, sin importar la orientación original de la fotografía.
+  - **Largo uniforme y puntos suspensivos:** Todas las tarjetas de la grilla comparten la misma altura (`grid-auto-rows: 1fr`); el título se reserva a 2 líneas y la descripción previa (`desc`) se recorta automáticamente a 3 líneas con puntos suspensivos (`...`), reservando el texto completo (`descLarga`) y los servicios únicamente para el modal al abrir la vitrina.
+  - Incluye el nombre del proveedor, la descripción previa y el llamado a la acción `Abrir vitrina →`.
 - **Ficha Modal (`.pv-modal`):** Al abrir la vitrina se despliega:
   - Carrusel interactivo con miniaturas (hasta 10 fotos, navegable por clic o teclado `←` / `→`).
   - Historia y propuesta completa del proveedor (`descLarga`).

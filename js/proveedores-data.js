@@ -34,6 +34,33 @@ const RUBROS = [
 
 const PROVEEDORES = [
   {
+    id: 'PI3l47cAzjOrLlgv26jtNIfDwFI2',
+    nombre: 'A7PRO PRODUCCIONES',
+    rubro: 'animacion',
+    desc: 'Empresa dedicada a la producción, entretenimiento y ambientación de eventos: DJ, sonido e iluminación profesional, animación y conducción, Plataforma Infinity 360, Espejo Mágico, Fotocabina Premium, Robots LED, Fiesta Flúor y efectos especiales.',
+    descLarga: 'A7Pro Producciones | Creamos experiencias, producimos emociones.\n\nSomos A7Pro Producciones, una empresa dedicada a la producción, entretenimiento y ambientación de eventos, especializada en transformar celebraciones en experiencias memorables. Nos apasiona crear momentos únicos, combinando tecnología, creatividad, música y efectos visuales para que cada evento tenga su propia identidad y se convierta en un recuerdo inolvidable.\n\nContamos con experiencia en el rubro del entretenimiento y producción de eventos, ofreciendo soluciones innovadoras y servicios que se adaptan a las necesidades de cada cliente. Nuestro compromiso es entregar una atención cercana, profesional y personalizada, cuidando cada detalle desde la planificación hasta la ejecución, para que nuestros clientes disfruten con tranquilidad y confianza.\n\nNos distinguimos por integrar servicios de entretenimiento, producción audiovisual, iluminación, sonido y experiencias interactivas, aportando dinamismo, elegancia y originalidad a cada celebración. Trabajamos con equipamiento especializado y propuestas que combinan impacto visual, diversión y calidad, buscando siempre superar las expectativas.\n\nParticipamos en matrimonios, fiestas de 15 años, graduaciones, galas, cumpleaños, eventos corporativos, celebraciones institucionales y actividades especiales, adaptando nuestros servicios a distintos estilos, públicos y presupuestos.\n\nEn A7Pro creemos que cada celebración merece brillar. Por eso, más que ofrecer servicios, diseñamos experiencias que conectan personas, generan emociones y crean recuerdos que permanecen en el tiempo. En A7Pro puedes contratar servicios individuales o combinarlos en paquetes personalizados para lograr una celebración a tu medida.',
+    imagen: 'assets/proveedores/fotos/a7pro-producciones-1.jpg',
+    fotos: [
+      'assets/proveedores/fotos/a7pro-producciones-1.jpg',
+      'assets/proveedores/fotos/a7pro-producciones-2.jpg',
+      'assets/proveedores/fotos/a7pro-producciones-3.jpg',
+      'assets/proveedores/fotos/a7pro-producciones-4.jpg',
+      'assets/proveedores/fotos/a7pro-producciones-5.jpg'
+    ],
+    servicios: [
+      'DJ, sonido e iluminación profesional y Fiesta Flúor',
+      'Animación y conducción de eventos con dinámicas participativas',
+      'Plataforma Infinity 360: videos Full HD, cámara lenta y entrega por QR',
+      'Espejo Mágico Fotográfico y Fotocabina Premium con recuerdos e impresiones',
+      'Show de Robots LED, máquinas de chispa fría, producción y asesoría'
+    ],
+    whatsapp: '56998975599',
+    instagram: 'a7pro.cl',
+    facebook: 'https://www.facebook.com/a7pro.cl',
+    tiktok: 'https://www.tiktok.com/a7pro.cl',
+    web: 'https://www.a7pro.cl'
+  },
+  {
     id: 'qdC4lSChhoT86MlkFhq8JU0OpQF2',
     nombre: 'Agencia de Bodas',
     rubro: 'infraestructura',
@@ -244,6 +271,53 @@ const PROVEEDORES = [
     web: 'http://olimpocentrodeeventoscurico.cl'
   },
   {
+    id: 'kt6NOCMMSgZRdyxXK27Jvfa7nFw1',
+    nombre: 'Ceviches don ceviche',
+    rubro: 'gastronomia',
+    desc: 'Emprendimiento gastronómico con 10 años de experiencia dedicado a ceviches frescos, bowls, gohan y ensaladas, llevando a celebraciones y eventos su carro móvil de ceviches, barra y shots de ceviche.',
+    descLarga: 'Ceviches Don Ceviche es un emprendimiento gastronómico con 10 años de experiencia, dedicado a ofrecer ceviches frescos, bowls, gohan y ensaladas, preparados con ingredientes de calidad y mucho sabor. Nos especializamos en comida rápida, saludable y deliciosa.\n\nAdemás, llevamos nuestra experiencia a celebraciones y eventos con nuestro carro móvil de ceviches y shots de ceviche, ofreciendo una propuesta original, fresca y sofisticada para hacer de cada ocasión un momento especial. Realizamos servicios para matrimonios, cumpleaños, bautizos, baby showers y eventos corporativos.',
+    imagen: 'assets/proveedores/fotos/ceviches-don-ceviche-2.jpg',
+    fotos: [
+      'assets/proveedores/fotos/ceviches-don-ceviche-2.jpg',
+      'assets/proveedores/fotos/ceviches-don-ceviche-1.jpg',
+      'assets/proveedores/fotos/ceviches-don-ceviche-3.jpg',
+      'assets/proveedores/fotos/ceviches-don-ceviche-4.jpg'
+    ],
+    servicios: [
+      'Carro móvil de ceviches: estación de preparación y servicio en vivo',
+      'Barra de ceviches: variedad de sabores y combinaciones',
+      'Shots de ceviche: porciones individuales ideales para cócteles y celebraciones',
+      'Estaciones gastronómicas: propuestas de Gohan y otras alternativas frescas',
+      'Servicios para matrimonios, cumpleaños, bautizos, baby showers y eventos corporativos'
+    ],
+    whatsapp: '56993240990',
+    instagram: 'ceviches_don_ceviche'
+  },
+  {
+    id: 'i7qJOfIetaXdA71pswHNnHkDtJB2',
+    nombre: 'Cristián Devia Fotografía',
+    rubro: 'audiovisual',
+    desc: 'Fotografía, video, Dron y Photobook para matrimonios. Más de 120 bodas de experiencia con equipo de hasta cinco personas, 10 horas de trabajo, 9 años de trayectoria y ganador del Wedding Award.',
+    descLarga: 'Fotografía, video, Dron y Photobook. Más de 120 matrimonios de experiencia fotografiando grandes bodas en las viñas, hoteles, haciendas y centros de eventos más exclusivos y renombrados del valle de Colchagua y toda la sexta región, incluyendo también el valle del Cachapoal y Maipo, y desde 2026, Maule.\n\nOfrecemos fotografía y video con equipo de hasta cinco personas, 10 horas de trabajo, servicio de alto nivel en todo ámbito, 9 años de experiencia y grandes resultados, dirigido mayoritariamente a matrimonios de alto perfil. Ganador del Wedding Award.',
+    imagen: 'assets/proveedores/fotos/cristian-devia-1.jpg',
+    fotos: [
+      'assets/proveedores/fotos/cristian-devia-1.jpg',
+      'assets/proveedores/fotos/cristian-devia-2.jpg',
+      'assets/proveedores/fotos/cristian-devia-3.jpg',
+      'assets/proveedores/fotos/cristian-devia-4.jpg',
+      'assets/proveedores/fotos/cristian-devia-5.jpg'
+    ],
+    servicios: [
+      'Fotografía y video con equipo de hasta cinco personas',
+      '10 horas de trabajo en matrimonios',
+      'Tomas aéreas con Dron',
+      'Photobook incluido',
+      '9 años de experiencia y más de 120 matrimonios (Ganador del Wedding Award)'
+    ],
+    whatsapp: '56935815346',
+    instagram: 'cristian.devia.bodas'
+  },
+  {
     id: 'T621blCd6ePIJtM4Nne9kpaCoL92',
     nombre: 'Dulces y Copas',
     rubro: 'gastronomia',
@@ -347,6 +421,31 @@ const PROVEEDORES = [
     facebook: 'https://facebook.com/kintudetallesconalma',
     tiktok: 'http://tiktok.com/kintudetallesconalma',
     web: 'http://kintu-red.vercel.app'
+  },
+  {
+    id: 'ZVU0hw7qOQYMEF9ZUzPXXSqfakS2',
+    nombre: 'KR Fotografía',
+    rubro: 'audiovisual',
+    desc: 'Jorge Carriel, fotógrafo de bodas con más de 10 años de experiencia documentando emociones auténticas, miradas reales y momentos espontáneos desde los preparativos hasta la fiesta, con paquetes Full Boda, Premium y Civil.',
+    descLarga: 'Hola, soy Jorge Carriel, fotógrafo de Bodas, con más de 10 años de experiencia. Mi trabajo se centra en capturar emociones auténticas, miradas reales y momentos que cuentan historias.\n\nCada boda es irrepetible; mi objetivo es documentarlas de forma auténtica, capturando emociones, detalles y momentos espontáneos desde el inicio hasta el final. Cada imagen está pensada para contar la historia auténtica de tu boda, con toda la emoción, naturalidad y sensibilidad que merece. Desde los preparativos hasta el último abrazo, acompaño cada momento con discreción y una mirada atenta.\n\nCuento con 3 paquetes fotográficos que se pueden adaptar a tus necesidades:\n• Full Boda: Cobertura completa (Getting ready, Ceremonia, Sesión familiar, Sesión novios y Fiesta hasta las 01:00 am), 350 fotografías editadas en Google Drive, Photobook Novios 30x30 cm de 70 páginas, video horizontal (4 a 6 min) y extractos de video sin editar (entrega de 3 a 4 semanas).\n• Premium: Cobertura completa (Ceremonia, Sesión familiar, Sesión novios y Fiesta hasta las 01:00 am), 250 fotografías editadas en Google Drive, Photobook Novios 30x30 cm de 50 páginas, video horizontal (4 a 6 min) y extractos de video sin editar (entrega de 3 a 4 semanas).\n• Civil: Cobertura del Civil, sesión de recién casados y familiar a la salida, 50 fotografías editadas en alta resolución vía Google Drive (entrega en 2 semanas).',
+    imagen: 'assets/proveedores/fotos/kr-fotografia-2.jpg',
+    fotos: [
+      'assets/proveedores/fotos/kr-fotografia-2.jpg',
+      'assets/proveedores/fotos/kr-fotografia-1.jpg',
+      'assets/proveedores/fotos/kr-fotografia-3.jpg',
+      'assets/proveedores/fotos/kr-fotografia-4.jpg',
+      'assets/proveedores/fotos/kr-fotografia-5.jpg'
+    ],
+    servicios: [
+      'Paquete Full Boda: cobertura desde getting ready hasta fiesta (01:00 am), 350 fotos y Photobook 70 págs.',
+      'Paquete Premium: ceremonia, sesiones y fiesta (01:00 am), 250 fotos y Photobook 50 págs.',
+      'Paquete Civil: cobertura de ceremonia civil, sesión recién casados/familiar y 50 fotos editadas',
+      'Video horizontal de la boda (4 a 6 minutos) y extractos de video sin editar (Full Boda y Premium)',
+      'Entrega digital vía Google Drive en alta resolución'
+    ],
+    whatsapp: '56957933548',
+    instagram: 'kou_raw',
+    web: 'https://kourawfotografia.my.canva.site/'
   },
   {
     id: 'eN4rr1fzZBgQNKk9VVbFn03ITcB3',

@@ -644,6 +644,54 @@ a.pv-rubro-card { text-decoration: none; color: inherit; cursor: pointer; }
 .pv-card-cta span { display: inline-block; transition: transform 0.3s ease; }
 .pv-card:hover .pv-card-cta span { transform: translateX(5px); }
 
+/* Estándar uniforme para tarjetas previas en todos los rubros:
+   foto siempre horizontal (16:10), largo idéntico y puntos suspensivos en texto */
+.pv-grid {
+  grid-auto-rows: 1fr;
+  align-items: stretch;
+}
+.pv-card {
+  height: 100%;
+}
+.pv-cover {
+  aspect-ratio: 16 / 10;
+  width: 100%;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.pv-cover > img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+}
+.pv-card .pv-body {
+  flex: 1 1 auto;
+}
+.pv-card .pv-body > h3 {
+  line-height: 1.25;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-height: 2.5em;
+}
+.pv-card .pv-body > p {
+  flex-grow: 0;
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-height: calc(1.6em * 3);
+}
+
 /* El modal se anima con GSAP: se anulan las transiciones CSS previas */
 .pv-modal { opacity: 1; transition: none; }
 .pv-modal-card { transform: none; transition: none; }
