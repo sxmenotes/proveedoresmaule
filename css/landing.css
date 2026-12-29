@@ -8,6 +8,49 @@
 .landing .btn-primary, .landing .btn-secondary { min-height: 48px; box-sizing: border-box; gap: 16px; line-height: 1.6; }
 .landing a:focus-visible, .landing button:focus-visible { outline: 2px solid var(--color-neutral); outline-offset: 5px; }
 .landing main > .hero-section { padding-top: calc(var(--header-height) + 80px); padding-bottom: 64px; }
+.landing main > .promo-banner-section { padding-block: 0 clamp(24px, 3vw, 40px); }
+.tarde-banner-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 18px 44px -18px rgba(44, 38, 35, 0.25);
+}
+.tarde-banner-wrap picture,
+.tarde-banner-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.tarde-banner-cta {
+  position: absolute;
+  left: 81.56%;
+  top: 47.78%;
+  width: 13.75%;
+  height: 10.67%;
+  display: block;
+  cursor: pointer;
+  border-radius: 2px;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+.tarde-banner-cta:hover {
+  background-color: rgba(212, 175, 55, 0.16);
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.85);
+}
+.tarde-banner-cta:focus-visible {
+  outline: 2px solid #d4af37;
+  outline-offset: 2px;
+}
+@media (max-width: 768px) {
+  .tarde-banner-cta {
+    left: 6.50%;
+    top: 89.00%;
+    width: 30.12%;
+    height: 5.30%;
+  }
+}
+.events-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 8px; }
+.events-actions .btn-secondary { margin-top: 0; }
 .hero-copy, .editorial-copy { min-width: 0; }
 .hero-copy h1 { font-size: clamp(44px, 4.6vw, 66px); color: var(--color-primary); line-height: 1.06; margin-bottom: 28px; }
 .hero-copy h1 em { font-weight: 600; }
