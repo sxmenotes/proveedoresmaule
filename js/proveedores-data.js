@@ -294,6 +294,30 @@ const PROVEEDORES = [
     instagram: 'ceviches_don_ceviche'
   },
   {
+    id: 'H7LYMordFvfsFQfD63Xcgr1PAR63',
+    nombre: 'CMora Estilista',
+    rubro: 'moda',
+    desc: 'Estilista profesional con más de 10 años de experiencia en el mundo de la belleza, ofreciendo servicio exclusivo a domicilio en peinados, maquillaje, uñas y coloración.',
+    descLarga: 'Soy estilista profesional con más de 10 años de experiencia en el mundo de la belleza, ofreciendo un servicio exclusivo a domicilio para brindar comodidad y una atención personalizada a cada clienta.\n\nMi pasión es realzar la belleza natural de cada persona, cuidando cada detalle y creando estilos únicos para cada ocasión. Me diferencia la dedicación, el compromiso y el amor por mi trabajo, entregando una experiencia de belleza profesional en la comodidad de tu hogar.\n\nMe especializo en peinados, maquillaje, uñas y coloración, entre otros servicios.',
+    imagen: 'assets/proveedores/fotos/cmora-estilista-1.jpg',
+    fotos: [
+      'assets/proveedores/fotos/cmora-estilista-1.jpg',
+      'assets/proveedores/fotos/cmora-estilista-3.jpg',
+      'assets/proveedores/fotos/cmora-estilista-2.jpg',
+      'assets/proveedores/fotos/cmora-estilista-4.jpg',
+      'assets/proveedores/fotos/cmora-estilista-5.jpg'
+    ],
+    servicios: [
+      'Peinados',
+      'Maquillaje',
+      'Uñas',
+      'Coloración',
+      'Servicio exclusivo a domicilio con atención personalizada'
+    ],
+    whatsapp: '56984454794',
+    instagram: 'cmora.estilista'
+  },
+  {
     id: 'i7qJOfIetaXdA71pswHNnHkDtJB2',
     nombre: 'Cristián Devia Fotografía',
     rubro: 'audiovisual',

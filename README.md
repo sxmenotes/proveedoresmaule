@@ -93,6 +93,7 @@ Definidos en [`js/proveedores-data.js`](js/proveedores-data.js):
 | **ANTü enfermería integral** | `moda` | Estación de *Piercing Party* en vivo con perforación humanizada y enfoque clínico |
 | **Aurus Joyería** | `moda` | Línea NOVIOS AURUS para elección de argollas, red de 76 tiendas en Chile, lingotes y monedas de oro |
 | **CeleDress** | `moda` | Moda circular: arriendo de vestidos de fiesta y novia civil (XS a XXL), accesorios y colorimetría |
+| **CMora Estilista** | `moda` | Estilista profesional a domicilio con más de 10 años de experiencia: peinados, maquillaje, uñas y coloración |
 | **Relojería y Joyería Neny** | `moda` | Argollas de matrimonio, anillos de compromiso, ilusiones, joyas finas y relojería |
 | **Torrealba joyas** | `moda` | Orfebrería y alta joyería: argollas de matrimonio, anillos de compromiso, clases y talleres de joyería |
 | **Víctor saxofonista** | `produccion` | Saxofonista profesional en vivo para matrimonios, ceremonias, cócteles, recepciones y celebraciones |
